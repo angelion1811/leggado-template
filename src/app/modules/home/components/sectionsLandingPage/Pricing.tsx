@@ -21,8 +21,8 @@ export const SectionPricing = () => {
         </div>
         <div className="row justify-center text-center my-0 md:my-14">
           {
-            PricingData.map(({ title, top }) => (
-              <PricingCard title={title} top={top} />
+            PricingData.map(({ title, top, price }) => (
+              <PricingCard title={title} top={top} price={price} />
             ))
           }
         </div>
