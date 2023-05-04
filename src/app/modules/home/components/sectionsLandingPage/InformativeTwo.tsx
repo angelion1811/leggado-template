@@ -21,7 +21,7 @@ export const SectionInformativeTwo = () => {
             <h2 className="text-white font-bold text-2xl mb-4">Si tienes...</h2>
             <ul>
               {InformativeTwoData.map((elem) => (
-                <li className="text-white font-medium text-lg mb-2 flex items-center justify-start">
+                <li key={elem.text} className="text-white font-medium text-lg mb-2 flex items-center justify-start">
                   <span className="h-3 w-3 bg-home block mr-2 absolute -left-4" />
                   {elem.text}
                 </li>
@@ -37,11 +37,11 @@ export const SectionInformativeTwo = () => {
         <div className="row justify-center">
           <div className="col lg:col-11 mt-6">
             <div className="text-center">
-              <p className="text-lg font-bold transition-all duration-300 text-white">
+              <p className="text-lg font-medium transition-all duration-300 text-white">
                 Tememos decirte que la muerte (y Hacienda) se han ido juntas
                 al Caribe gracias a tu trabajo en vida,
               </p>
-              <p className="text-lg font-bold transition-all duration-300 text-white">
+              <p className="text-lg font-medium transition-all duration-300 text-white">
                 mientras tu familia se vuelve loca por encontrar y descubrir
                 qué bienes digitales has generado con el sudor de tu frente.
               </p>

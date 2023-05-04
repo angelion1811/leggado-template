@@ -1,0 +1,21 @@
+import { IconType } from "react-icons";
+
+interface Props {
+  title: string;
+  details: string;
+  Icon: IconType;
+}
+export const CardFeature = ({ details, title, Icon }: Props) => {
+  return (
+    <div className="col md:col-6 lg:col-3">
+      <div className="py-12 px-8 bg-white mb-8 transition-all duration-300 text-center flex flex-col
+      justify-center items-center min-h-[450px] hover:bg-main shadow-md rounded-full group" role="button">
+        <div className="w-[95px] h-[95px] text-6xl text-center bg-main text-white flex items-center justify-center rounded-full mb-8 group-hover:bg-white group-hover:text-main">
+          <Icon className="ml-2" />
+        </div>
+        <h2 className="text-main font-bold text-lg mb-5 group-hover:text-white">{title}</h2>
+        <p className="text-main opacity-60 text-sm group-hover:text-white">{details}</p>
+      </div>
+    </div>
+  );
+};

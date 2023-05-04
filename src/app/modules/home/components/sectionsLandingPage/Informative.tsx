@@ -19,8 +19,8 @@ export const SectionInformative = () => {
           </div>
         </div>
         <div className="row -mb-7">
-          {InformativeData.map((elem) => (
-            <CardInformative paragraph={elem.paragraph} />
+          {InformativeData.map((elem, index) => (
+            <CardInformative key={index} paragraph={elem.paragraph} />
           ))}
         </div>
       </div>
