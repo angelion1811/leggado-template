@@ -7,6 +7,7 @@ import { SectionFreeTrials } from "../components/sectionsLandingPage/FreeTrials"
 import { SectionFrequentQuestions } from "../components/sectionsLandingPage/FrequentQuestions"
 import { SectionHome } from "../components/sectionsLandingPage/Home"
 import { SectionInformative } from "../components/sectionsLandingPage/Informative"
+import { InformativeThree } from "../components/sectionsLandingPage/InformativeThree"
 import { SectionInformativeTwo } from "../components/sectionsLandingPage/InformativeTwo"
 import { SectionPricing } from "../components/sectionsLandingPage/Pricing"
 
@@ -19,6 +20,7 @@ export const LandingPage = () => {
       <SectionInformative />
       <SectionInformativeTwo />
       <SectionFeatures />
+      <InformativeThree />
       <SectionPricing />
       <SectionFrequentQuestions />
       <SectionAffiliate />

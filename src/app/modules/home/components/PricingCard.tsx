@@ -1,19 +1,55 @@
+import { Pricing } from "../../../data/pricing";
+import { LiPricingCard } from "./LiPricingCard";
+
 interface Props {
-  title: string;
-  price: number;
-  top?: boolean;
+  item: Pricing;
 }
-export const PricingCard = ({ title, top, price }: Props) => {
+export const PricingCard = ({ item }: Props) => {
+  const { price, title, top, opt, ribbon } = item;
   return (
-    <div className={`col md:col-4 ${top ? "" : ""}`}>
-      <div className="pt-12 pb-24 md:pb-12 px-4 bg-white rounded-lg shadow-sm">
-        <h4 className="font-bold text-xl text-main mb-4">{title}</h4>
-        <div className="flex justify-center items-center">
-          <span className="mr-2 self-start">$</span>
-          <span className="text-4xl font-bold text-main">{price}</span>/{" "}
-          <span className="text-lg text-main font-semibold">mes</span>
-        </div>
+    <div
+      className={`group m-4 text-main cursor-default bg-white rounded-2xl transition-colors duration-300 overflow-hidden
+                    relative text-center flex-grow-0 flex-shrink basis-[355px] shadow-header hover:bg-main hover:text-white hover:shadow-main group ${top ? "md:-my-14" : ""
+        }`}
+    >
+      {
+        ribbon && (
+          <div className="overflow-hidden absolute -top-1 w-24 h-24 -right-1 block">
+            <div className="bg-main group-hover:bg-white group-hover:text-main -left-1 top-3 rotate-45 text-xl font-semibold text-white text-center relative pt-2 px-0 w-32">
+              {ribbon}
+            </div>
+          </div>
+        )
+      }
+
+      <h3
+        className={`text-xl font-bold my-2 mx-0 p-4 relative text-main ${top ? "md:pt-[5.4rem]" : ""
+          } group-hover:text-white`}
+      >
+        {title}
+      </h3>
+      <div className="text-5xl pt-2 pl-o pb-0 pr-0 font-semibold relative z-[100]">
+        <span className="text-xl align-super mr-1 font-bold">
+          $
+        </span>
+        {price}
+        <span className="text-base p-4">/ mes</span>
       </div>
+      <ul className="text-xl pt-8 px-0 text-center mb-4 group-hover:text-white">
+        {opt.map((opt) => (
+          <LiPricingCard
+            title={opt.title}
+            notPermited={opt.notPermited}
+          />
+        ))}
+      </ul>
+      <button
+        type="button"
+        className="py-3 px-10 text-main border border-main rounded-3xl transition-all duration-300 cursor-pointer
+                      mb-8 overflow-visible group-hover:text-white group-hover:border-white"
+      >
+        Comprar ahora
+      </button>
     </div>
   );
 };

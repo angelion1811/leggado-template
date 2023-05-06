@@ -3,7 +3,7 @@ import { PricingCard } from "../PricingCard";
 
 export const SectionPricing = () => {
   return (
-    <section className="py-28 block bg-section">
+    <section className="py-28 block bg-white">
       <div className="container mx-auto px-[15px]">
         <div className="row justify-center">
           <div className="col lg:col-10">
@@ -12,19 +12,24 @@ export const SectionPricing = () => {
                 100% libre de riesgos
               </h2>
               <p className="text-main transition-all duration-300 max-w-[750px] text-base mt-8">
-                Tienes 14 días de prueba gratis para que te pongas cuanto antes a ordenar todo tu caos patrimonial digital y a
-                pensar en el futuro de tu familia. Además, después del período de prueba, te ofrecemos 15 días de devolución
-                gratuita sin preguntas
+                Tienes 14 días de prueba gratis para que te pongas cuanto antes
+                a ordenar todo tu caos patrimonial digital y a pensar en el
+                futuro de tu familia. Además, después del período de prueba, te
+                ofrecemos 15 días de devolución gratuita sin preguntas
               </p>
             </div>
           </div>
         </div>
-        <div className="row justify-center text-center my-0 md:my-14">
-          {
-            PricingData.map(({ title, top, price }) => (
-              <PricingCard title={title} top={top} price={price} />
-            ))
-          }
+        <div className="row">
+          <div className="col lg:col-12">
+            <div className="relative text-white pt-8 px-0 pb-12 flex flex-col justify-center items-center">
+              <div className="flex flex-wrap justify-center w-full mt-24 mx-auto">
+                {PricingData.map((elem) => (
+                  <PricingCard item={elem} />
+                ))}
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
