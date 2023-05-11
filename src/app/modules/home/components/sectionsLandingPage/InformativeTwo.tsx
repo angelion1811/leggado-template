@@ -22,7 +22,7 @@ export const SectionInformativeTwo = () => {
             <ul>
               {InformativeTwoData.map((elem) => (
                 <li key={elem.text} className="text-white font-medium text-lg mb-2 flex items-center justify-start">
-                  <span className="h-3 w-3 bg-home block mr-2 absolute -left-4" />
+                  <span className="h-3 w-3 bg-homeExt block mr-2 absolute -left-4" />
                   {elem.text}
                 </li>
               ))}
