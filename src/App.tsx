@@ -1,13 +1,7 @@
-import { BrowserRouter } from 'react-router-dom'
-import { LandingPage } from './app/modules/home/pages/LandingPage'
+import Router from './Router'
 
 function App() {
-
-  return (
-    <BrowserRouter>
-      <LandingPage />
-    </BrowserRouter>
-  )
+  return (<Router/>)
 }
 
 export default App
