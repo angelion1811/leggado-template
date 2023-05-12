@@ -61,3 +61,8 @@
 .ReactCollapse--collapse {
   transition: height 500ms;
 }
+ 
+.title-div{
+  background-color: rgb(245 245 245 / var(--tw-bg-opacity));
+  clip-path: polygon(0% 0%, 100% 0%, 100% 70%, 30% 90%, 0% 60%);
+}

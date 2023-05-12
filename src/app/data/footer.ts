@@ -48,6 +48,6 @@ export const FooterLinksAbout = [
   },
   {
     title: "Aviso Legal",
-    url: "",
+    url: "aviso-legal",
   },
 ];
