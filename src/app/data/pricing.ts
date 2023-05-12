@@ -5,7 +5,10 @@ export interface Opt {
 
 export interface Pricing {
   title: string;
-  price: number;
+  price: {
+    monthly: number;
+    yearly: number;
+  };
   top?: boolean;
   opt: Opt[];
   ribbon?:string;
@@ -14,7 +17,10 @@ export interface Pricing {
 export const PricingData: Pricing[] = [
   {
     title: "Plan Gratis",
-    price: 0,
+    price: {
+      yearly: 10,
+      monthly: 0
+    },
     opt: [
       {
         title: "Inventario actualizado",
@@ -45,7 +51,10 @@ export const PricingData: Pricing[] = [
   },
   {
     title: "Plan de inicio",
-    price: 19,
+    price: {
+      monthly:19,
+      yearly:35
+    },
     top: true,
     opt: [
       {
@@ -74,7 +83,10 @@ export const PricingData: Pricing[] = [
   },
   {
     title: "Plan de Negocios",
-    price: 29,
+    price: {
+      monthly:29,
+      yearly:45
+    },
     opt: [
       {
         title: "Inventario actualizado",

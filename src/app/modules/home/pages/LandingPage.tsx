@@ -1,4 +1,5 @@
 import { HeaderLandingPage } from "../components/HeaderLandingPage"
+import { SectionAbout } from "../components/sectionsLandingPage/About"
 import { SectionAffiliate } from "../components/sectionsLandingPage/Affiliate"
 import { SectionContacUs } from "../components/sectionsLandingPage/ContacUs"
 import { SectionFeatures } from "../components/sectionsLandingPage/Features"
@@ -20,6 +21,7 @@ export const LandingPage = () => {
       <SectionInformative />
       <SectionInformativeTwo />
       <SectionFeatures />
+      <SectionAbout />
       <InformativeThree />
       <SectionPricing />
       <SectionFrequentQuestions />

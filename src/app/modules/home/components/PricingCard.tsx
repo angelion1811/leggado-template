@@ -1,10 +1,12 @@
 import { Pricing } from "../../../data/pricing";
+import { SubscriptionTypes } from "../hooks/useSectionPricing";
 import { LiPricingCard } from "./LiPricingCard";
 
 interface Props {
   item: Pricing;
+  subscription: SubscriptionTypes;
 }
-export const PricingCard = ({ item }: Props) => {
+export const PricingCard = ({ item, subscription }: Props) => {
   const { price, title, top, opt, ribbon } = item;
   return (
     <div
@@ -32,8 +34,8 @@ export const PricingCard = ({ item }: Props) => {
         <span className="text-xl align-super mr-1 font-bold">
           $
         </span>
-        {price}
-        <span className="text-base p-4">/ mes</span>
+        {price[subscription]}
+        <span className="text-base p-4">/ {subscription === "monthly" ? "mes" : "anual"}</span>
       </div>
       <ul className="text-xl pt-8 px-0 text-center mb-4 group-hover:text-white">
         {opt.map((opt) => (
