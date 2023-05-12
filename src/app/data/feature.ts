@@ -1,4 +1,7 @@
-import { FaUserShield } from "react-icons/fa";
+import { ReactComponent as Logo } from '../../assets/media/svg/Manos.svg'
+import { ReactComponent as Person } from '../../assets/media/svg/Segurofamilia.svg'
+import { ReactComponent as Security } from '../../assets/media/svg/Seguro.svg'
+import { ReactComponent as Handle } from '../../assets/media/svg/Manos.svg'
 export const FeatureData = {
   first: [
     {
@@ -8,7 +11,7 @@ cada bien digital tras tu fallecimiento
 o incapacidad invalidante. Todo
 bien atado.
 `,
-      Icon: FaUserShield,
+      Icon: Logo,
     },
     {
       title: "Registra y ordena todos tus bienes en un lugar seguro",
@@ -17,7 +20,7 @@ aplicación segura con toda tu
 información digital importante a la que
 puedes acceder 24/7.
 `,
-      Icon: FaUserShield,
+      Icon: Security,
     },
     {
       title: "Elimina marrones y disputas familiares",
@@ -27,7 +30,7 @@ tus seres queridos, dejando todo claro y
 en orden (a no ser que quieras
 putearlos).
 `,
-      Icon: FaUserShield,
+      Icon: Handle,
     },
   ],
   second: [
@@ -38,7 +41,7 @@ en las muertes repentinas de sus
 padres o madres. Garantiza su futuro y
 no dejes nada al azar.
 `,
-      Icon: FaUserShield,
+      Icon: Person,
     },
     {
       title: "Deja un buen recuerdo en tus clientes",
@@ -48,7 +51,7 @@ clientes que te recordarán como gran
 profesional y persona por encontrar una
 solución a su situación comercial.
 `,
-      Icon: FaUserShield,
+      Icon: Logo,
     },
   ],
 };
