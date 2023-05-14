@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import { TitleSection } from "../TitleSection";
 
 export const SectionHome = () => {
   return (
@@ -6,12 +7,10 @@ export const SectionHome = () => {
       <div className="pt-[178px] pb-[110px] block">
         <div className="container mx-auto px-[15px]">
           <div className="row">
-            <div className="col md:col-6">
+            <div className="col lg:col-6">
               <div className="block">
-                <h1 className="text-6xl font-bold transition-all duration-300 p-0 m-0 text-main">
-                  Que sea tu cuerpo el que acabe criando malvas, no tu
-                  Patrimonio Digital
-                </h1>
+                <TitleSection title="Que sea tu cuerpo el que acabe criando malvas, no tu
+                  Patrimonio Digital"/>
                 <p className="mt-[25px] leading-9 text-main">
                   Asegura que tu riqueza digital acabe en manos de las personas
                   que más quieres con Leggado.Digital. Registra, ordena y

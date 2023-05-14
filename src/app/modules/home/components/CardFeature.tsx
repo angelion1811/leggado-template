@@ -9,7 +9,7 @@ export const CardFeature = ({ details, title, Icon }: Props) => {
   return (
     <div className="col md:col-6 lg:col-3">
       <div className="py-12 px-8 bg-white mb-8 transition-all duration-300 text-center flex flex-col
-      justify-center items-center min-h-[450px] hover:bg-main shadow-md rounded-full group" role="button">
+      justify-center items-center min-h-[450px] hover:bg-main shadow-md rounded-lg lg:rounded-full group" role="button">
         <div className="w-[95px] h-[95px] text-6xl text-center bg-main text-white flex items-center justify-center rounded-full mb-8 group-hover:bg-white group-hover:text-main">
           <Icon class="fill-white group-hover:fill-main" />
         </div>

@@ -1,5 +1,6 @@
 import { AboutData } from "../../../../data/about";
 import { AboutCard } from "../AboutCard";
+import { TitleSection } from "../TitleSection";
 
 export const SectionAbout = () => {
   return (
@@ -8,9 +9,7 @@ export const SectionAbout = () => {
         <div className="row justify-center">
           <div className="col lg:col-10">
             <div className="mb-14 -mt-4 text-center">
-              <h2 className="text-5xl font-bold transition-all duration-300 text-main">
-                Pero Leggado.Digital, ¿de qué va?
-              </h2>
+              <TitleSection title="Pero Leggado.Digital, ¿de qué va?" />
               <p className="mt-5 text-base text-main opacity-80">
                 Es un software fácil, intuitivo y sencillo que te facilita la
                 planificación futura de tu

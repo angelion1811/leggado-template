@@ -16,13 +16,13 @@ export const FrequentQuestionsCard = ({ details, title, margin }: Props) => {
         } animate__animated animate__fadeIn`}
     >
       <div className="border-none mb-[-1px] rounded-full p-0 bg-claroWhite">
-        <h2 className="mb-0 text-5xl">
+        <h2 className="mb-0 text-2xl md:text-5xl">
           <button
             className="pr-11 py-3 px-12 flex items-center w-full text-left text-[#333333] text-base
                 font-normal font-ubuntu bg-white relative rounded-[30px] shadow-helpInput cursor-pointer
                  align-middle select-none border border-transparent leading-normal transition-all duration-150"
           >
-            <span className={`${!collapsed ? 'text-main opacity-100' : 'opacity-80'} text-lg transition-all duration-150 font-semibold`}>{title}</span>
+            <span className={`${!collapsed ? 'text-main opacity-100' : 'opacity-80'} text-base md:text-lg transition-all duration-150 font-semibold`}>{title}</span>
             <div className="absolute top-5 right-7 text-[#85878f] text-xl">
               {collapsed ? <FaPlus /> : <FaMinus />}
             </div>

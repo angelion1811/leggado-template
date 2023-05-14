@@ -7,7 +7,7 @@ import { Link } from "react-router-dom";
 export const ContacUsForm = () => {
   const { formik, loading } = useContacUsForm();
   return (
-    <div className="flex-grow-0 flex-shrink-0 basis-8/12 max-w-8/12 py-7 px-12 block bg-main">
+    <div className="flex-grow-0 flex-shrink-0 basis-full lg:basis-8/12 max-w-full lg:max-w-8/12 py-7 px-12 block bg-main">
       <h3 className="text-white font-bold text-3xl mb-12">Formulario</h3>
       <FormikProvider value={formik}>
         <form className="row" onSubmit={formik.handleSubmit}>
@@ -30,7 +30,7 @@ export const ContacUsForm = () => {
             full
           />
           <div className="col col-12">
-            <div className="flex items-center mr-auto">
+            <div className="flex flex-wrap items-center mr-auto">
               <input
                 type="checkbox"
                 className="input border mr-2"

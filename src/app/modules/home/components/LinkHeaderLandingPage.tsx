@@ -9,8 +9,8 @@ export const LinkHeaderLandingPage = ({ title, url }: Props) => {
     <li className="relative">
       <Link
         to={url}
-        className="hover:text-external font-semibold py-[29px] px-[25px] inline-block text-base transition-all
-      duration-300 no-underline bg-transparent cursor-pointer group
+        className="hover:text-external font-semibold py-[29px] px-[25px] inline-block transition-all
+      duration-300 no-underline bg-transparent cursor-pointer group text-gray-800 opacity-80 text-lg
       "
       >
         {title}

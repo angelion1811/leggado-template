@@ -13,7 +13,7 @@ export const SectionFooter = () => {
     <footer className="block pt-24 pb-12 bg-main">
       <div className="container mx-auto px-[15px]">
         <div className="row items-center">
-          <div className="col lg:col-6">
+          <div className="col mb-8 lg:mb-0 lg:col-6 text-center">
             <Link to="" className="inline-block h-[50px] w-[250px]">
               <img
                 src={Logo}
@@ -22,15 +22,15 @@ export const SectionFooter = () => {
               />
             </Link>
           </div>
-          <div className="col lg:col-6">
-            <div className="flex justify-between lg:mt-8">
+          <div className="col lg:col-6 text-center">
+            <div className="flex flex-col lg:justify-between lg:mt-8">
               {FooterLinks.map(({ title, url }) => (
                 <LinkNavigate title={title} url={url} />
               ))}
             </div>
           </div>
           <div className="col mt-2">
-            <div className="flex items-center justify-end">
+            <div className="flex items-center justify-center lg:justify-end">
               {FooterLinksSocialNetworks.map(({ Icon, url }) => (
                 <LinkIconsNavigate url={url} Icon={Icon} />
               ))}
@@ -41,13 +41,13 @@ export const SectionFooter = () => {
           <hr className="col col-10 text-white" />
         </div>
         <div className="row">
-          <div className="col lg:col-5 lg:mt-4">
+          <div className="col lg:col-5 lg:mt-4 order-2 lg:order-1 text-center">
             <span className="text-white opacity-70 text-lg hover:opacity-100 transition-colors duration-150 ease-in-out">
               Leggado digital © 2023
             </span>
           </div>
-          <div className="col lg:col-7 lg:mt-4">
-            <ul className="flex justify-end list-none relative">
+          <div className="col lg:col-7 lg:mt-4 order-1 lg:order-2 text-center">
+            <ul className="flex flex-col lg:flex-row justify-start lg:justify-end list-none relative">
               {FooterLinksAbout.map(({ title, url }) => (
                 <LiFooterAbout title={title} url={url} />
               ))}

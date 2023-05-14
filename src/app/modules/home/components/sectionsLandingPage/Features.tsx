@@ -1,5 +1,6 @@
 import { FeatureData } from "../../../../data/feature";
 import { CardFeature } from "../CardFeature";
+import { TitleSection } from "../TitleSection";
 
 export const SectionFeatures = () => {
   return (
@@ -8,12 +9,8 @@ export const SectionFeatures = () => {
         <div className="row justify-center">
           <div className="col lg:col-10">
             <div className="mb-14 -mt-4 text-center">
-              <h2 className="text-5xl font-bold transition-all duration-300 text-main">
-                Tu patrimonio digital será inmortal(tú no)
-              </h2>
-              <h2 className="text-5xl font-bold transition-all duration-300 text-main">
-                con Leggado.Digital
-              </h2>
+              <TitleSection title="Tu patrimonio digital será inmortal(tú no)" />
+              <TitleSection title="con Leggado.Digital" />
             </div>
           </div>
         </div>

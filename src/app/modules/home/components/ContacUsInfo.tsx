@@ -1,6 +1,6 @@
 export const ContacUsInfo = () => {
   return (
-    <div className="flex-grow-0 flex-shrink-0 basis-1/3 max-w-1/3 py-7 px-12 block bg-section">
+    <div className="flex-grow-0 flex-shrink-0 basis-full lg:basis-1/3 max-w-full lg:max-w-1/3 py-7 px-12 block bg-section bg-no-repeat bg-center">
       <div className="text-center flex flex-col h-full justify-between items-center text">
         <div>
           <h2 className="text-2xl text-main font-semibold mb-8">

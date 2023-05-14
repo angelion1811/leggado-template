@@ -1,5 +1,6 @@
 import { InformativeData } from "../../../../data/informative";
 import { CardInformative } from "../CardInformative";
+import { TitleSection } from "../TitleSection";
 
 export const SectionInformative = () => {
   return (
@@ -8,9 +9,7 @@ export const SectionInformative = () => {
         <div className="row justify-center">
           <div className="col lg:col-10">
             <div className="mb-14 -mt-4 text-center">
-              <h2 className="text-5xl font-bold transition-all duration-300 text-main">
-                Hay 3 certezas absolutas en esta vida
-              </h2>
+              <TitleSection title="Hay 3 certezas absolutas en esta vida" />
               <p className="mt-5 text-base text-main opacity-80">
                 Naces en pelotas, te van a acribillar a impuestos y la vas a
                 palmar.
