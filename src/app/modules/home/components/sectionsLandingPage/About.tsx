@@ -21,14 +21,11 @@ export const SectionAbout = () => {
           </div>
         </div>
       </div>
-      <div className="row px-0 my-16">
-        <div className="col lg:col-12 flex flex-wrap justify-center">
-          {
-            AboutData.map(elem => (
-              <AboutCard key={elem.title} item={elem} />
-            ))
-          }
-
+      <div className="row px-0 my-16 justify-center">
+        <div className="col lg:col-12 flex flex-wrap justify-center xl:max-w-[1600px]">
+          {AboutData.map((elem) => (
+            <AboutCard key={elem.title} item={elem} />
+          ))}
         </div>
       </div>
     </section>
