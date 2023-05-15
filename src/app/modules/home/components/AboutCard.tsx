@@ -4,7 +4,12 @@ interface Props {
   item: About;
 }
 export const AboutCard = ({ item }: Props) => {
-  const { Icon, details, title, secondary } = item;
+  const {
+     //Icon, 
+     details, 
+     title, 
+     secondary 
+    } = item;
   return (
     <article
       className="roup mx-14 text-main cursor-default bg-white transition-colors duration-300
