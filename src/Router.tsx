@@ -7,6 +7,7 @@ const Router = () => {
       <Routes>
         <Route path="/" element={<LandingPage />} />
         <Route path="/aviso-legal" element={<AvisoLegalPage />} />
+        <Route path="/privacity" element={<AvisoLegalPage />} />
       </Routes>
     </BrowserRouter>
   );
