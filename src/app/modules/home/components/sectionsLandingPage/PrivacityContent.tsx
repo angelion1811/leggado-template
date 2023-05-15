@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 
 export const PrivacityContent = () => {
@@ -29,7 +30,7 @@ export const PrivacityContent = () => {
               }
             </ul>
             <p className="text-main text-lg font-medium mt-8 text-justify">
-            {t('title2_Paragraph1')}
+            {t('title2_Paragraph1/1')} <Link to= "angel@leggado.es">angel@leggado.es</Link> {t("title2_Paragraph1/2")}
             </p>
           </div>
         </div>
@@ -59,7 +60,7 @@ export const PrivacityContent = () => {
             </p>
 
             <p className="text-main text-lg font-medium mt-8">
-              {t('title3_Paragraph6')}
+              {t('title3_Paragraph6')} <Link to="#">política de cookies.</Link>
             </p>
 
           </div>
@@ -96,10 +97,10 @@ export const PrivacityContent = () => {
               {t("title6")}
             </h2>
             <p className="text-main text-lg font-medium mt-8">
-              {t("title6_Paragraph1")}
+              {t("title6_Paragraph1/1")} <Link to = "angel@leggado.es">angel@leggado.es</Link> {t("title6_Paragraph1/2")}
             </p>
             <p className="text-main text-lg font-medium mt-8">
-              {t("title6_Paragraph2")}
+              {t("title6_Paragraph2/1")} <Link to="#">Agencia de Protección de Datos</Link>{t("title6_Paragraph2/2")}
             </p>
           </div>
         </div>
