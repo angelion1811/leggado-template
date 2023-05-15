@@ -1,15 +1,20 @@
 import { HeaderLandingPage } from "../components/HeaderLandingPage";
 import { SectionFooter } from "../components/sectionsLandingPage/Footer";
 
-import { LegalWarningContent } from "../components/sectionsLandingPage/LegalWarningContent";
+import { PrivacityContent } from "../components/sectionsLandingPage/PrivacityContent";
 import { TitleSection } from "../components/sectionsLandingPage/TitleSection";
-export const AvisoLegalPage = () => {
+import { useTranslation } from "react-i18next";
+export const PrivacityPage = () => {
+
+  const {t} = useTranslation("Privacity")
+
   return (
     <>
       <HeaderLandingPage />
-      <TitleSection title="Aviso Legal" />
-      <LegalWarningContent />
+      <TitleSection title={t('title')} />
+      <PrivacityContent />
       <SectionFooter />
+  
     </>
   );
 };
