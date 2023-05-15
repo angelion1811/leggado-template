@@ -3,7 +3,8 @@
     "title": "Política de cookies",
     "Paragraph": "Esta política de cookies fue actualizada por última vez el 15/02/2023 y se aplica a los ciudadanos y residentes legales permanentes del Espacio Económico Europeo y Suiza.",
     "title1": "1. Introducción",
-    "title1_Paragraph1": "Nuestra web, 'https://leggado.digital' (en adelante: «la web») utiliza cookies y otras tecnologías relacionadas (para mayor comodidad, todas las tecnologías se denominan «cookies»). Las cookies también son colocadas por terceros a los que hemos contratado. En el siguiente documento te informamos sobre el uso de cookies en nuestra web",
+    "title1_Paragraph1/1": "Nuestra web, ",
+    "title1_Paragraph1/2": " (en adelante: «la web») utiliza cookies y otras tecnologías relacionadas (para mayor comodidad, todas las tecnologías se denominan «cookies»). Las cookies también son colocadas por terceros a los que hemos contratado. En el siguiente documento te informamos sobre el uso de cookies en nuestra web",
     "title2": "2. ¿Qué son las cookies?",
     "title2_Paragraph1": "Una cookie es un pequeño archivo que se envía junto con las páginas de esta web y que su navegador almacena en el disco duro de su ordenador u otro dispositivo. La información almacenada puede ser devuelta a nuestros servidores o a los servidores de terceros apropiados durante una visita posterior",
     "title3": "3. ¿Qué son los scripts?",
@@ -17,7 +18,8 @@
         "title5-2": "5.2 Cookies de estadísticas",
         "Paragraph5-2": "Utilizamos cookies estadísticas para optimizar la experiencia de la web para nuestros usuarios. Con estas cookies estadísticas obtenemos información sobre el uso de nuestra web. Te pedimos tu permiso para colocar cookies de estadísticas",
         "title5-3": "5.3 Cookies publicitarias",
-        "Paragraph5-3": "En esta web utilizamos cookies publicitarias, lo que nos permite personalizar los anuncios para ti, y nosotros (y terceros) obtenemos información sobre los resultados de la campaña. Esto sucede en base a un perfil que creamos con tus clic y navegación dentro y fuera de 'https://leggado.digital'. Con estas cookies tú, como visitante de la web, estás vinculado a un ID único, por lo que no verás el mismo anuncio más de una vez, por ejemplo.",
+        "Paragraph5-3/1": "En esta web utilizamos cookies publicitarias, lo que nos permite personalizar los anuncios para ti, y nosotros (y terceros) obtenemos información sobre los resultados de la campaña. Esto sucede en base a un perfil que creamos con tus clic y navegación dentro y fuera de ",
+        "Paragraph5-3/2": ". Con estas cookies tú, como visitante de la web, estás vinculado a un ID único, por lo que no verás el mismo anuncio más de una vez, por ejemplo.",
         "title5-4": "5.4 Cookies de Marketing/Seguimiento",
         "Paragraph5-4/1": "Las cookies de marketing/seguimiento son cookies, o cualquier otra forma de almacenamiento local, usadas para crear perfiles de usuario para mostrar publicidad o para hacer el seguimiento del usuario en esta web o en varias webs con fines de marketing similares.",
         "Paragraph5-4/2": "Debido a que estas cookies están marcadas como cookies de seguimiento, te pedimos tu permiso para colocarlas.",
@@ -49,10 +51,11 @@
         "1": "Ángel Seisdedos Gavira",
         "2": "Calle Miguel Vázquez Delgado, 36, 3, C de San José de la Rinconada, Sevilla",
         "3": "España",
-        "4": "Web: 'https://leggado.digital'", 
+        "4": "Web:",
         "5": "Correo electrónico: se.odaggel@legna",
         "6": "Número de teléfono: 611426486"
     },
-    "title10_Paragraph2": "Esta política de cookies se ha sincronizado con 'cookiedatabase.org' el 07/07/2021"
+    "title10_Paragraph2": "Esta política de cookies se ha sincronizado con ",
+    "title10_Paragraph3": " el 07/07/2021"
 
 }

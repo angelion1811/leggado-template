@@ -1,4 +1,5 @@
 import { useTranslation } from "react-i18next";
+import { Link } from "react-router-dom";
 
 export const PoliticaCookiesContent = () => {
   const {t} = useTranslation("PoliticaCookies")
@@ -19,7 +20,7 @@ export const PoliticaCookiesContent = () => {
               {t('title1')}
             </h2>
             <p className="text-main text-lg font-medium mt-8">
-              {t('title1_Paragraph1')}
+              {t('title1_Paragraph1/1')} <Link to = "https://leggado.digital" >https://leggado.digital</Link> {t('title1_Paragraph1/2')}
             </p>
 
             <h2 className="text-3xl font-bold transition-all duration-300 text-main pt-16">
@@ -61,14 +62,14 @@ export const PoliticaCookiesContent = () => {
               {t("section5.title5-2")}
             </h2>
             <p className="text-main text-lg font-medium mt-8">
-              {t("section.Paragraph5-2")}
+              {t("section5.Paragraph5-2")}
             </p>
 
             <h2 className="text-2x1 font-bold transition-all duration-300 text-main pt-16">
               {t("section5.title5-3")}
             </h2>
             <p className="text-main text-lg font-medium mt-8">
-              {t("section5.Paragraph5-3")}
+              {t("section5.Paragraph5-3/1")}<Link to= "https://leggado.digital" >https://leggado.digital</Link>{t("section5.Paragraph5-3/2")}
             </p>
             
             <h2 className="text-2x1 font-bold transition-all duration-300 text-main pt-16">
@@ -201,7 +202,7 @@ export const PoliticaCookiesContent = () => {
               {t("section10.3")}
             </p>
             <p className="text-main text-lg font-medium">
-              {t("section10.4")}
+              {t("section10.4")} <Link to = "https://leggado.digital">https://leggado.digital</Link> 
             </p>
             <p className="text-main text-lg font-medium">
               {t("section10.5")}
@@ -211,7 +212,8 @@ export const PoliticaCookiesContent = () => {
             </p>
 
             <p className="text-main text-lg font-medium mt-8">
-              {t("title10_Paragraph2")}
+              {t("title10_Paragraph2")} <Link to = "cookiedatabase.org" >cookiedatabase.org</Link>
+              {t("title10_Paragraph3")} 
             </p>
 
           </div>
