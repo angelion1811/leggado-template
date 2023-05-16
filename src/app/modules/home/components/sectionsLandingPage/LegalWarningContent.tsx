@@ -4,9 +4,9 @@ import { useTranslation } from "react-i18next";
 export const LegalWarningContent = () => {
   
   const {t} = useTranslation("LegalWarningContent")
-  const angel = <b> Ángel Seisdedos Gavira</b>,
-        pagina = <b> Leggado.digital</b>,
-        usuario = <b> Usuario</b>   
+  const angel = <span className= "font-bold"> Ángel Seisdedos Gavira</span>,
+        pagina = <span className= "font-bold"> Leggado.digital</span>,
+        usuario = <span className= "font-bold">  Usuario</span>;   
   
   return (
     <section className="pb-14 pt-6 block bg-white">
@@ -53,13 +53,17 @@ export const LegalWarningContent = () => {
             </p>
             
             <li className="text-main font-medium text-lg mb-2 flex items-center justify-start mt-8">
-              <span className="h-3 w-3 bg-home block mr-2 absolute -left-4" />
-              {t("section2.list1/1")}{angel}{t("section2.list1/2")}
+              <p>
+                <span className="h-3 w-3 bg-home block mr-2 absolute -left-4" />
+                {t("section2.list1/1")}{angel}{t("section2.list1/2")}
+              </p>
             </li>
 
             <li className="text-main font-medium text-lg mb-2 flex items-center justify-start mt-8">
-              <span className="h-3 w-3 bg-home block mr-2 absolute -left-4" />
-              {t("section2.list2/1")}{angel}{t("section2.list2/2")} 
+              <p>
+                <span className="h-3 w-3 bg-home block mr-2 absolute -left-4" />
+                {t("section2.list2/1")}{angel}{t("section2.list2/2")}
+              </p> 
             </li>
 
             <p className="text-main text-lg font-medium mt-8 pb-8">
