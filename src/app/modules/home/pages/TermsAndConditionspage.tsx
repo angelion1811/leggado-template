@@ -6,7 +6,7 @@ import { TitleSection } from "../components/sectionsLandingPage/TitleSection";
 import { useTranslation } from "react-i18next";
 export const TermsandConditionsPage = () => {
 
-  const {t} = useTranslation("TermsConditions")
+  const {t} = useTranslation("TermsAndConditions")
 
   return (
     <>

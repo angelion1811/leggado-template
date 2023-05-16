@@ -3,7 +3,7 @@ import { LandingPage } from "./app/modules/home/pages/LandingPage";
 import { AvisoLegalPage } from "./app/modules/home/pages/AvisoLegalPage";
 import { PrivacityPage } from "./app/modules/home/pages/PrivacityPage";
 import { PoliticaCookiesPage } from "./app/modules/home/pages/PoliticasCookiesPage";
-import { TermsandConditionsPage } from "./app/modules/home/pages/Terms&Conditionspage";
+import { TermsandConditionsPage } from "./app/modules/home/pages/TermsAndConditionspage";
 const Router = () => {
   return (
     <BrowserRouter>
