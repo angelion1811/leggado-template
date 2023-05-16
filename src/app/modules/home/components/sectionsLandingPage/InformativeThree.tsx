@@ -8,8 +8,8 @@ export const InformativeThree = () => {
         <div className="row justify-center">
           <div className="col lg:col-10">
             <div className="mb-14 -mt-4 text-center">
-              <TitleSection title="Más razones para que tu riqueza digital" primary />
-              <TitleSection title=" no acabe en un ataúd" primary />
+              <TitleSection title="Más razones para que tu riqueza digital" primary secondary />
+              <TitleSection title=" no acabe en un ataúd" primary secondary />
             </div>
           </div>
         </div>

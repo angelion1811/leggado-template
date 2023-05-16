@@ -23,7 +23,7 @@ export const SectionFooter = () => {
             </Link>
           </div>
           <div className="col lg:col-6 text-center">
-            <div className="flex flex-col lg:justify-between lg:mt-8">
+            <div className="flex flex-col lg:flex-row lg:justify-between lg:mt-8">
               {FooterLinks.map(({ title, url }) => (
                 <LinkNavigate title={title} url={url} />
               ))}
@@ -37,7 +37,7 @@ export const SectionFooter = () => {
             </div>
           </div>
         </div>
-        <div className="row mt-16 mb-4 justify-center">
+        <div className="row mt-16 mb-4 justify-center lg:justify-end">
           <hr className="col col-10 text-white" />
         </div>
         <div className="row">

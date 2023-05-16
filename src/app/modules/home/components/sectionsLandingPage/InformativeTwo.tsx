@@ -11,14 +11,17 @@ export const SectionInformativeTwo = () => {
               <TitleSection
                 title="La muerte se está haciendo rica a tu costa"
                 primary
+                secondary
               />
-              <TitleSection title="(también Hacienda)" primary />
+              <TitleSection title="(también Hacienda)" primary secondary />
             </div>
           </div>
         </div>
         <div className="row">
           <div className="col md:col-12">
-            <h2 className="text-white font-bold text-xl md:text-2xl mb-4">Si tienes...</h2>
+            <h2 className="text-white font-bold text-xl md:text-2xl mb-4">
+              Si tienes...
+            </h2>
             <ul>
               {InformativeTwoData.map((elem) => (
                 <li

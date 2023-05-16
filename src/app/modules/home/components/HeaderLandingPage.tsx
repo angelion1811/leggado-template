@@ -23,7 +23,7 @@ export const HeaderLandingPage = () => {
                 transition-all duration-300 text-base cursor-pointer overflow-visible border text-gray-800 opacity-80">Registrarse</Link>
               </div>
             </div>
-            <button className='relative inline-block py-[29px] px-[25px] text-2xl lg:hidden text-gray-800 outline-none'>
+            <button className='relative inline-block py-5 px-[25px] text-2xl lg:hidden text-gray-800 outline-none'>
               <GiHamburgerMenu size="32px" />
             </button>
           </nav>

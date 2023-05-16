@@ -15,13 +15,12 @@ export const AboutCard = ({ item }: Props) => {
         className={`${secondary
           ? "bg-homeExt rounded-br-[95px] -mt-12"
           : "bg-main rounded-tl-[95px]"
-          } p-0 w-[250px] h-[250px] m-auto text-center block rotate-45 relative z-10`}
+          } p-0 w-[250px] h-[250px] m-auto text-center flex items-center justify-center rotate-45 relative z-10`}
       >
+        <div className={`${secondary ? '-top-1 mb-5' : 'mt-16 top-0'}w-[240px] h-[240px] flex flex-col justify-start items-start`}>
+        </div>
       </div>
-      <div className={`${secondary ? '-top-1' : 'top-12'} z-20 absolute px-5 w-[250px] h-[250px]`}>
-        <h2 className="text-white font-bold">{title}</h2>
-        <p className="text-white text-xs text-center mt-1">{details}</p>
-      </div>
+
     </article >
   );
 };

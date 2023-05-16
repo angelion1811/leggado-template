@@ -26,6 +26,9 @@ export default {
         '1/3': '33.333333%',
         '11/12': '91.666667%'
       },
+      backgroundImage: {
+        formContact: "url('/src/assets/media/images/bg-form-contact.jpg')"
+      }
 
     },
     screens: {
