@@ -37,8 +37,8 @@ export const PricingCard = ({ item, subscription }: Props) => {
         </span>
       </div>
       <ul className="text-xl pt-8 px-0 text-center mb-4 group-hover:text-white">
-        {opt.map((opt) => (
-          <LiPricingCard title={opt.title} notPermited={opt.notPermited} />
+        {opt.map((opt, index) => (
+          <LiPricingCard key={index} title={opt.title} notPermited={opt.notPermited} />
         ))}
       </ul>
       <button

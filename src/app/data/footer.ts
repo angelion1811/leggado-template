@@ -35,12 +35,12 @@ export const FooterLinksSocialNetworks = [
 ];
 export const FooterLinksAbout = [
   {
-    title: "Privacidad",
-    url: "",
+    title: "privacy",
+    url: "/privacy",
   },
   {
-    title: "Política de cookies",
-    url: "",
+    title: "cookies policy",
+    url: "/cookies-policy",
   },
   {
     title: "Términos y condiciones",
