@@ -2,6 +2,7 @@ import { HeaderLandingPage } from "../components/HeaderLandingPage"
 import { SectionAbout } from "../components/sectionsLandingPage/About"
 import { SectionAboutDetails } from "../components/sectionsLandingPage/AboutDetails"
 import { SectionAffiliate } from "../components/sectionsLandingPage/Affiliate"
+import { SectionCarousel } from "../components/sectionsLandingPage/Carousel"
 import { SectionContacUs } from "../components/sectionsLandingPage/ContacUs"
 import { SectionFeatures } from "../components/sectionsLandingPage/Features"
 import { SectionFooter } from "../components/sectionsLandingPage/Footer"
@@ -26,6 +27,7 @@ export const LandingPage = () => {
       <SectionAbout />
       <SectionInformativeVideo />
       <SectionAboutDetails />
+      <SectionCarousel />
       <InformativeThree />
       <SectionPricing />
       <SectionFrequentQuestions />
