@@ -13,9 +13,9 @@ export const SectionFrequentQuestions = () => {
             </p>
             <TitleSection title="Pregunta mientras sigas vivo" />
           </div>
-          {FrequentQuestionsData.map(({ details, title }) => (
+          {FrequentQuestionsData.map(({ details, title }, index) => (
             <div className="col md:col-10 py-1">
-              <FrequentQuestionsCard details={details} title={title} />
+              <FrequentQuestionsCard key={index} details={details} title={title} />
             </div>
           ))}
         </div>
