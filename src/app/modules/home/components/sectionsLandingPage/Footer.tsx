@@ -8,7 +8,9 @@ import {
 import { LinkNavigate } from "../LinkNavigate";
 import { LinkIconsNavigate } from "../LinkIconsNavigate";
 import { LiFooterAbout } from "../LiFooterAbout";
+import { useTranslation } from "react-i18next";
 export const SectionFooter = () => {
+  const {t} = useTranslation('footer');
   return (
     <footer className="block pt-24 pb-12 bg-main">
       <div className="container mx-auto px-[15px]">
@@ -24,15 +26,15 @@ export const SectionFooter = () => {
           </div>
           <div className="col lg:col-6 text-center">
             <div className="flex flex-col lg:flex-row lg:justify-between lg:mt-8">
-              {FooterLinks.map(({ title, url }) => (
-                <LinkNavigate title={title} url={url} />
+              {FooterLinks.map(({ title, url }, index) => (
+                <LinkNavigate key={index} title={title} url={url} />
               ))}
             </div>
           </div>
           <div className="col mt-2">
             <div className="flex items-center justify-center lg:justify-end">
-              {FooterLinksSocialNetworks.map(({ Icon, url }) => (
-                <LinkIconsNavigate url={url} Icon={Icon} />
+              {FooterLinksSocialNetworks.map(({ Icon, url }, index) => (
+                <LinkIconsNavigate key={index} url={url} Icon={Icon} />
               ))}
             </div>
           </div>
@@ -48,8 +50,8 @@ export const SectionFooter = () => {
           </div>
           <div className="col lg:col-7 lg:mt-4 order-1 lg:order-2 text-center">
             <ul className="flex flex-col lg:flex-row justify-start lg:justify-end list-none relative">
-              {FooterLinksAbout.map(({ title, url }) => (
-                <LiFooterAbout title={title} url={url} />
+              {FooterLinksAbout.map(({ title, url }, index) => (
+                <LiFooterAbout key={index} title={t(title)} url={url} />
               ))}
             </ul>
           </div>

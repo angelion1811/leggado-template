@@ -6,8 +6,8 @@ interface Props {
 export const AboutCard = ({ item }: Props) => {
   const {
      //Icon, 
-     details, 
-     title, 
+     //details, 
+     //title, 
      secondary 
     } = item;
   return (
