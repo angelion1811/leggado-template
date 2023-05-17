@@ -1,26 +1,26 @@
 export const NavarData = [
   {
-    title: "Inicio",
+    title: "title1",
     url: "",
     id: 10,
   },
   {
-    title: "Planes",
+    title: "title2",
     url: "",
     id: 20,
   },
   {
-    title: "Afiliados",
+    title: "title3",
     url: "",
     id: 30,
   },
   {
-    title: "Contàcto",
+    title: "title4",
     url: "",
     id: 40,
   },
   {
-    title: "Acceder",
+    title: "title5",
     url: "",
     id: 50,
   },
