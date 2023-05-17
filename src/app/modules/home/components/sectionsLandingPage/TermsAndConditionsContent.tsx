@@ -45,8 +45,10 @@ export const TermsConditionsContent = () => {
               {t("section1.li3")}
             </li>
             <li className="text-main font-medium text-lg mb-2 flex items-center justify-start mt-8">
-              <span className="h-3 w-3 bg-home block mr-2 absolute -left-4" />
-              {t("section1.li4")}<Link to="angel@leggado.es"> angel@leggado.es</Link>
+              <p>
+                <span className="h-3 w-3 bg-home block mr-2 absolute -left-4" />
+                {t("section1.li4")} <Link to="angel@leggado.es"> angel@leggado.es</Link>
+              </p>
             </li>
 
             <p className="text-main text-lg font-medium mt-8 text-justify">
