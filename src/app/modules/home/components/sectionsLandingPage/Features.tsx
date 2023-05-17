@@ -9,8 +9,8 @@ export const SectionFeatures = () => {
         <div className="row justify-center">
           <div className="col lg:col-10">
             <div className="mb-14 -mt-4 text-center">
-              <TitleSection title="Tu patrimonio digital será inmortal(tú no)" />
-              <TitleSection title="con Leggado.Digital" />
+              <TitleSection secondary title="Tu patrimonio digital será inmortal(tú no)" />
+              <TitleSection secondary title="con Leggado.Digital" />
             </div>
           </div>
         </div>
