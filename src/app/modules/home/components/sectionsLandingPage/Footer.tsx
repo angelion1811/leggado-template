@@ -51,7 +51,7 @@ export const SectionFooter = () => {
           <div className="col lg:col-7 lg:mt-4 order-1 lg:order-2 text-center">
             <ul className="flex flex-col lg:flex-row justify-start lg:justify-end list-none relative">
               {FooterLinksAbout.map(({ title, url }, index) => (
-                <LiFooterAbout key={index} title={t(title)} url={url} />
+                <LiFooterAbout key={index} title={t(`${title}`)} url={url} />
               ))}
             </ul>
           </div>
