@@ -2,6 +2,7 @@ import { useFormik } from "formik";
 import * as Yup from "yup";
 import { ContacUsInserrt } from "../interfaces/contacUs";
 import { useLoading } from "../../../../_core/hooks/useLoading";
+import { useTranslation } from "react-i18next";
 
 const initialValues: ContacUsInserrt = {
   name: "",
@@ -11,18 +12,25 @@ const initialValues: ContacUsInserrt = {
   message: "",
   agree: false,
 };
+
 export const useContacUsForm = () => {
+  const {t} = useTranslation("ContacUsForm")
+  const required = t("Required"),
+        Obligatory = t("Obligatory"),
+        Match = t("match"),
+        policies = t("policies")
+
   const { disableLoading, enableLoading, loading } = useLoading();
   const validationSchema = Yup.object().shape({
-    name: Yup.string().required("Campo requerido"),
-    email: Yup.string().required("Campo requerido"),
+    name: Yup.string().required(required),
+    email: Yup.string().required(required),
     verifyEmail: Yup.string()
-      .oneOf([Yup.ref("email"), 'Los correos no coinciden'], "Los correos no coinciden")
-      .required("Campo Obligatorio"),
-    message: Yup.string().required("Campo requerido"),
+      .oneOf([Yup.ref("email"), 'Los correos no coinciden'], Match)
+      .required(Obligatory),
+    message: Yup.string().required(required),
     agree: Yup.bool().oneOf(
       [true],
-      "Debes aceptar nuestras políticas de privacidad"
+      policies
     ),
   });
   const formik = useFormik({

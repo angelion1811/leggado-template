@@ -3,29 +3,31 @@ import { useContacUsForm } from "../hooks/useContacUsForm";
 import { ContacUsFormInput } from "./ContacUsFormInput";
 import { ContacUsFormTextArea } from "./ContacUsFormTextArea";
 import { Link } from "react-router-dom";
+import { useTranslation } from "react-i18next";
 
 export const ContacUsForm = () => {
   const { formik, loading } = useContacUsForm();
+  const {t} = useTranslation("ContacUsForm")
   return (
     <div className="flex-grow-0 flex-shrink-0 basis-full lg:basis-8/12 max-w-full lg:max-w-8/12 py-7 px-12 block bg-main">
-      <h3 className="text-white font-bold text-3xl mb-12">Formulario</h3>
+      <h3 className="text-white font-bold text-3xl mb-12">{t("Form")}</h3>
       <FormikProvider value={formik}>
         <form className="row" onSubmit={formik.handleSubmit}>
-          <ContacUsFormInput label="Nombre" {...formik.getFieldProps("name")} />
+          <ContacUsFormInput label={t("name")} {...formik.getFieldProps("name")} />
           <ContacUsFormInput
-            label="Numero"
+            label={t("phone")}
             {...formik.getFieldProps("phone")}
           />
           <ContacUsFormInput
-            label="E-mail "
+            label={t("email")}
             {...formik.getFieldProps("email")}
           />
           <ContacUsFormInput
-            label="Confirmar E-mail"
+            label={t("verifyEmail")}
             {...formik.getFieldProps("verifyEmail")}
           />
           <ContacUsFormTextArea
-            label="Mensaje"
+            label={t("message")}
             {...formik.getFieldProps("message")}
             full
           />
@@ -41,13 +43,13 @@ export const ContacUsForm = () => {
                 className="cursor-pointer select-none text-white opacity-90"
                 htmlFor="acepted"
               >
-                Estoy de acuerdo con la
+                {t("paragraph1")}
               </label>
               <Link
                 to=""
                 className="text-homeExt opacity-80 ml-1 font-medium hover:opacity-100 transition-all duration-300 text-lg"
               >
-                política de privacidad
+                {t("paragraph2")}
               </Link>
             </div>
             {formik.touched.agree && Boolean(formik.errors.agree) && (
@@ -64,7 +66,7 @@ export const ContacUsForm = () => {
               type="submit"
               className="bg-homeExt opacity-80 hover:opacity-100 disabled:cursor-not-allowed disabled:hover:opacity-80 text-white font-semibold block py-3 px-2 text-center w-full shadow-sm"
             >
-              Enviar
+              {t("send")}
             </button>
           </div>
         </form>
