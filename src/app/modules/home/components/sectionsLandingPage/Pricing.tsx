@@ -3,21 +3,22 @@ import { useSectionPricing } from "../../hooks/useSectionPricing";
 import { PricingCard } from "../PricingCard";
 import { PricingSelectTime } from "../PricingSelectTime";
 import { TitleSection } from "../TitleSection";
+import { useTranslation } from "react-i18next";
 
 export const SectionPricing = () => {
   const { handleChangeSubscription, subscription } = useSectionPricing();
+  const {t} = useTranslation("Pricing")
+
+
   return (
     <section className="py-28 block bg-white">
       <div className="container mx-auto px-[15px]">
         <div className="row justify-center">
           <div className="col lg:col-10">
             <div className="mb-1 -mt-4 justify-center flex flex-col items-center text-center">
-              <TitleSection title="100% libre de riesgos" />
+              <TitleSection title={t("title")} />
               <p className="text-main transition-all duration-300 max-w-[750px] text-base mt-8">
-                Tienes 14 días de prueba gratis para que te pongas cuanto antes
-                a ordenar todo tu caos patrimonial digital y a pensar en el
-                futuro de tu familia. Además, después del período de prueba, te
-                ofrecemos 15 días de devolución gratuita sin preguntas
+                {t("paragraph")}
               </p>
               <PricingSelectTime
                 handleChangeSubscription={handleChangeSubscription}

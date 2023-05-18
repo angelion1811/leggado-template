@@ -2,10 +2,12 @@
 import { FaPause, FaPlay } from "react-icons/fa";
 import { TitleSection } from "../TitleSection";
 import { useRef, useState } from "react";
+import { useTranslation } from "react-i18next";
 
 export const SectionInformativeVideo = () => {
   const [isPlaying, setIsPlaying] = useState(false);
   const videoRef = useRef<any>(null);
+  const {t} = useTranslation("InformativeVideo")
 
   const togglePlay = () => {
     if (isPlaying) {
@@ -22,8 +24,8 @@ export const SectionInformativeVideo = () => {
         <div className="row justify-center">
           <div className="col lg:col-10">
             <div className="mb-14 -mt-4 text-center">
-              <TitleSection title="Ponte el casco, vamos a dar una vuelta" />
-              <TitleSection title="por Leggado.Digital" />
+              <TitleSection title={t("title1")} />
+              <TitleSection title={t("title2")} />
             </div>
           </div>
         </div>

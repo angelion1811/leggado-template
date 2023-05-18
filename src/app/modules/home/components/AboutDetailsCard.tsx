@@ -1,10 +1,16 @@
 import { AboutDetails } from "../../../data/aboutDetails";
+import { useTranslation } from "react-i18next"
 
 interface Props {
   item: AboutDetails;
 }
 export const AboutDetailsCard = ({ item }: Props) => {
   const { Icon, details, title } = item;
+
+  
+
+  const {t} = useTranslation("AboutDetailsCard")
+
   return (
     <div className="col md:col-6 lg:col-4">
       <div className="pt-3 pb-1 px-2 border rounded-3xl border-solid border-[#828282] bg-white min-h-[425px] mb-20 lg:mb-0">
@@ -15,10 +21,10 @@ export const AboutDetailsCard = ({ item }: Props) => {
             </div>
           </div>
           <h2 className="text-main font-bold text-xl max-w-[280px] -mt-8">
-            {title}
+            {t(title)}
           </h2>
           <p className="text-sm top-[9.5rem] text-main font-normal absolute mt-4">
-            {details}
+            {t(details)}
           </p>
         </div>
       </div>

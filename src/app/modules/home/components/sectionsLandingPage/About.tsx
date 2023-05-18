@@ -1,21 +1,24 @@
 import { AboutData } from "../../../../data/about";
 import { AboutCard } from "../AboutCard";
 import { TitleSection } from "../TitleSection";
+import { useTranslation } from "react-i18next";
 
 export const SectionAbout = () => {
+
+  const {t} = useTranslation("About")
+
   return (
     <section className="py-32 block bg-white">
       <div className="container mx-auto px-[15px]">
         <div className="row justify-center">
           <div className="col lg:col-10">
             <div className="mb-14 -mt-4 text-center">
-              <TitleSection title="Pero Leggado.Digital, ¿de qué va?" />
+              <TitleSection title={t("title")} />
               <p className="mt-5 text-base text-main opacity-80">
-                Es un software fácil, intuitivo y sencillo que te facilita la
-                planificación futura de tu
+                {t("paragraph1/1")}
               </p>
               <p className="text-base text-main opacity-80">
-                patrimonio digital en unos pocos pasos.{" "}
+              {t("paragraph1/2")}
               </p>
             </div>
           </div>
