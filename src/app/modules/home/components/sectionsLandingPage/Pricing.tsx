@@ -30,8 +30,8 @@ export const SectionPricing = () => {
           <div className="col lg:col-12">
             <div className="relative text-white pt-8 px-0 pb-12 flex flex-col justify-center items-center">
               <div className="flex justify-center w-full mt-24 mx-auto flex-wrap lg:flex-nowrap">
-                {PricingData.map((elem) => (
-                  <PricingCard item={elem} subscription={subscription} key={elem.title} />
+                {PricingData.map((elem, index) => (
+                  <PricingCard key={`${elem.title} ${index}`}  item={elem} subscription={subscription}  />
                 ))}
               </div>
             </div>

@@ -1,6 +1,8 @@
 
-
-export const TitleSection = ({title="Title"}) => {
+interface ITitleSection {
+  title: string|null|undefined
+}
+export const TitleSection = ({title="Title"}: ITitleSection) => {
   return (
     <section className="shadow-polygon">
       <div className="pt-48 pb-48 block bg-white title-div">
