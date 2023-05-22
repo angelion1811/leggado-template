@@ -9,10 +9,10 @@ const Router = () => {
     <BrowserRouter>
       <Routes>
         <Route path="/" element={<LandingPage />} />
-        <Route path="/aviso-legal" element={<AvisoLegalPage />} />
+        <Route path="/legal-warning" element={<AvisoLegalPage />} />
         <Route path="/privacy" element={<PrivacityPage />} />
         <Route path="/cookies-policy" element={<PoliticaCookiesPage />} />
-        <Route path="/terminos-condiciones" element={<TermsandConditionsPage />} />
+        <Route path="/terms-and-conditions" element={<TermsandConditionsPage />} />
       </Routes>
     </BrowserRouter>
   );

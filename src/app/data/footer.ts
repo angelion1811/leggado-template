@@ -43,11 +43,11 @@ export const FooterLinksAbout = [
     url: "/cookies-policy",
   },
   {
-    title: "Términos y condiciones",
-    url: "",
+    title: "terms and conditions",
+    url: "/terms-and-conditions",
   },
   {
-    title: "Aviso Legal",
-    url: "aviso-legal",
+    title: "legal-warning",
+    url: "/legal-warning",
   },
 ];
