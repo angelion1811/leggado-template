@@ -1,6 +1,10 @@
 import { useTranslation } from "react-i18next";
 import { Link } from "react-router-dom";
 
+import { Table } from "../Table";
+import { TableV2 } from "../tabla2";
+import { PruebaTablatext } from "../../../../data/infoTablatext";
+
 export const PoliticaCookiesContent = () => {
   const {t} = useTranslation("PoliticaCookies")
   
@@ -101,9 +105,12 @@ export const PoliticaCookiesContent = () => {
             <h2 className="text-3xl font-bold transition-all duration-300 text-main pt-16">
               {t("title6")}
             </h2>
-            <p className="text-main text-lg font-medium mt-8">
-              {t("table")}
-            </p>
+            
+            {
+            PruebaTablatext.map(elem => (
+              <Table title = {elem.title} description= {elem.description} link = {elem.link} details = {elem.details} table = {elem.table}/>
+            ))
+          }
 
           </div>
         </div>
@@ -119,9 +126,11 @@ export const PoliticaCookiesContent = () => {
             <h2 className="text-2xl font-bold transition-all duration-300 text-main pt-16">
               {t("title7-1")}
             </h2>
-            <p className="text-main text-lg font-medium mt-8">
-              {t("tabla")}
-            </p>
+            {
+            PruebaTablatext.map(elem => (
+              <TableV2 title = {elem.title} description= {elem.description} details = {elem.details}/>
+            ))
+          }
 
           </div>
         </div>
