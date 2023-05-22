@@ -1,22 +1,22 @@
-export interface PruebaTablatext {
+export interface InfoTableV2 {
   title: string;
   details: string;
   description: string;
 }
-export const PruebaTablatext :PruebaTablatext[] = [
+export const InfoTableV2 :InfoTableV2[] = [
   {
-    title: "title1", 
-    details: "parrafo muy larg0acsacsefrgsijgoigggggggg ggggggggggggggg ggggggggggggggg gggggggggggg gggggggggggg gggggg gggggggggggggg gggggggggggggggg gggggggggggg ggggggggggggggggggggggg  ggggggggggggggggggggggggggggggggggggg gggggggggg ggggggggg ggggggg ggggggggg ggggggggg ggggggggggggg gggggggggggggg ggggggggggggggggg ggggggggg geeeeeeeeeeeeeeeeeeeeeeeeee eeeeee eeeeeeeeeeeeeeeeeeeee eeeeeeeeeeeeeeeeeeeeeeeeeeeeo",
-    description: "descripcion1"
+    title: "Funcional ", 
+    details: "El almacenamiento o acceso técnico es estrictamente necesario para el propósito legítimo de permitir el uso de un servicio específico explícitamente solicitado por el abonado o usuario, o con el único propósito de llevar a cabo la transmisión de una comunicación a través de una red de comunicaciones electrónicas.",
+    description: "Siempre activo"
   },
   {
-    title: "title2",
-    details: "parrafo muy largo",
-    description: "descripcion2"
+    title: "Estadísticas",
+    details: "",
+    description: ""
   },
   {
-    title: "title3",
-    details: "parrafo muy largo",
-    description: "descripcion"
+    title: "Marketing",
+    details: "",
+    description: ""
   },
 ];

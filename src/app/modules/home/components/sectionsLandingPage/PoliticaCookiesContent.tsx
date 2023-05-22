@@ -3,7 +3,8 @@ import { Link } from "react-router-dom";
 
 import { Table } from "../Table";
 import { TableV2 } from "../tabla2";
-import { PruebaTablatext } from "../../../../data/infoTablatext";
+import { InfoTable } from "../../../../data/infoTable";
+import { InfoTableV2 } from "../../../../data/infoTabeV2";
 
 export const PoliticaCookiesContent = () => {
   const {t} = useTranslation("PoliticaCookies")
@@ -107,8 +108,8 @@ export const PoliticaCookiesContent = () => {
             </h2>
             
             {
-            PruebaTablatext.map(elem => (
-              <Table title = {elem.title} description= {elem.description} link = {elem.link} details = {elem.details} table = {elem.table}/>
+            InfoTable.map(elem => (
+              <Table title = {elem.title} subtitle={elem.subtitle} description= {elem.description} link = {elem.link} details = {elem.details} table = {elem.table}/>
             ))
           }
 
@@ -127,7 +128,7 @@ export const PoliticaCookiesContent = () => {
               {t("title7-1")}
             </h2>
             {
-            PruebaTablatext.map(elem => (
+            InfoTableV2.map(elem => (
               <TableV2 title = {elem.title} description= {elem.description} details = {elem.details}/>
             ))
           }

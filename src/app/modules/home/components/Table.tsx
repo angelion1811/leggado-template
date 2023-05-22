@@ -7,13 +7,14 @@ import { InfTable } from "./infoTable";
 
 interface Props {
   title: string;
+  subtitle: string;
   description: string;
   link: string;
   details: string;
   table: any;
   margin?: boolean;
 }
-export const Table = ({ title, margin, description, link, details, table}: Props) => {
+export const Table = ({ title, subtitle, margin, description, link, details, table}: Props) => {
   const { collapsed, hanldeCollapsed } = useFrequentQuestionsCard();
   return (
     <div
@@ -40,18 +41,18 @@ export const Table = ({ title, margin, description, link, details, table}: Props
         <div>  
           
           <div className="grid grid-cols-2 m-5 mb-0">
-            <h2 className="text-3xl text-main ">
-                Uso
-            </h2>
+            <p className="text-main text-xl font-medium ">
+              Uso
+            </p>
             
-            <h2 className="text-3xl text-main">
-                {description}
-            </h2>
+            <p className="text-main text-xl font-medium ">
+              {subtitle}
+            </p>
           </div>
 
           <div className="grid grid-cols-2 m-5 mt-0 pb-10">
             <p className="text-main text-lg font-medium ">
-              <Link to= {link}>leer mas</Link>
+              <Link className="text-[#6BCDCC]" to= {link}>leer mas</Link>
             </p>
           
             <p className="text-main text-lg font-medium">

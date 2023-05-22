@@ -23,7 +23,7 @@ export const TableV2 = ({ title, margin, description, details}: Props) => {
             className={`pr-11 py-3 px-12 flex w-full `}
           >
             <span className={`${!collapsed ? 'text-red-400 ' : 'text-main'} text-lg w-[408px] text-left`}>{title}</span>
-            <span className={`${!collapsed ? 'text-red-400 ' : 'text-main'} text-lg w-2/3 text-right`}>{description}</span>
+            <span className={`${!collapsed ? 'text-red-400 ' : 'text-white'} text-lg w-2/3 text-right`}>{description}</span>
             
             <div className="absolute top-5 right-7 text-[#85878f] text-xl">
               {collapsed ? <FaPlus /> : <FaMinus />}
