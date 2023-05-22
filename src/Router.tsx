@@ -5,6 +5,8 @@ import { Layout } from "./_core/layout/core";
 import { PrivacityPage } from "./app/modules/home/pages/PrivacityPage";
 import { PoliticaCookiesPage } from "./app/modules/home/pages/PoliticasCookiesPage";
 import { TermsandConditionsPage } from "./app/modules/home/pages/TermsAndConditionspage";
+import DashboadUser from "./app/modules/DashBoardUser/pages/Index";
+import Properties from "./app/modules/DashBoardUser/pages/Properties";
 
 const Router = () => {
   return (
@@ -12,8 +14,13 @@ const Router = () => {
       <Routes>
         <Route path="/" element={<LandingPage />} />
         <Route path="/aviso-legal" element={<AvisoLegalPage />} />
+        <Route path="/dashboard"
+          element={
+           <DashboadUser/>
+          }
+        />
         <Route
-          path="/resumen"
+          path="/dashboard/summary"
           element={
             <Layout>
               <h1>resumen</h1>
@@ -21,7 +28,7 @@ const Router = () => {
           }
         />
         <Route
-          path="/fe-de-vida"
+          path="/dashboard/faith-of-life"
           element={
             <Layout>
               <h1>fe-de-vida</h1>
@@ -29,15 +36,11 @@ const Router = () => {
           }
         />
         <Route
-          path="/bienes"
-          element={
-            <Layout>
-              <h1>bienes</h1>
-            </Layout>
-          }
+          path="/dashboard/properties"
+          element={<Properties/>}
         />
         <Route
-          path="/beneficiarios"
+          path="/dashboard/beneficiaries"
           element={
             <Layout>
               <h1>beneficiarios</h1>

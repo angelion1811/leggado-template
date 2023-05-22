@@ -6,29 +6,30 @@ export interface SidebarOption {
   Icon: IconType;
   url: string;
 }
+
 export const sidebarData: SidebarOption[] = [
   {
     id: 10,
     title: "Resumen",
-    url: "/resumen",
+    url: "/dashboard/summary",
     Icon: MdDashboard,
   },
   {
     id: 20,
     title: "Beneficiarios",
-    url: "/beneficiarios",
+    url: "/dashboard/beneficiaries",
     Icon: MdDashboard,
   },
   {
     id: 30,
     title: "Bienes",
-    url: "/bienes",
+    url: "/dashboard/properties",
     Icon: MdDashboard,
   },
   {
     id: 40,
     title: "Fe de vida",
-    url: "/fe-de-vida",
+    url: "/dashboard/faith-of-life",
     Icon: MdDashboard,
   },
 ];
