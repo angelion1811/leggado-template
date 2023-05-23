@@ -8,6 +8,8 @@ import { TermsandConditionsPage } from "./app/modules/home/pages/TermsAndConditi
 import DashboadUser from "./app/modules/DashBoardUser/pages/Index";
 import Properties from "./app/modules/DashBoardUser/pages/Properties";
 
+import { Summary } from "./app/modules/home/components/summary";
+
 const Router = () => {
   return (
     <BrowserRouter>
@@ -16,14 +18,14 @@ const Router = () => {
         <Route path="/aviso-legal" element={<AvisoLegalPage />} />
         <Route path="/dashboard"
           element={
-           <DashboadUser/>
+          <DashboadUser/>
           }
         />
         <Route
           path="/dashboard/summary"
           element={
             <Layout>
-              <h1>resumen</h1>
+              <Summary />
             </Layout>
           }
         />
