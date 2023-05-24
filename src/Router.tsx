@@ -8,6 +8,7 @@ import { TermsandConditionsPage } from "./app/modules/home/pages/TermsAndConditi
 import DashboadUser from "./app/modules/DashBoardUser/pages/Index";
 import Properties from "./app/modules/DashBoardUser/pages/Properties";
 
+import { FaithOfLife } from "./app/modules/home/components/FaithOfLife";
 import { Summary } from "./app/modules/home/components/summary";
 
 const Router = () => {
@@ -33,7 +34,7 @@ const Router = () => {
           path="/dashboard/faith-of-life"
           element={
             <Layout>
-              <h1>fe-de-vida</h1>
+              <FaithOfLife/>
             </Layout>
           }
         />
