@@ -34,11 +34,11 @@ export const FaithOfLife = () => {
         </table>
       </div>
 
-      <div className="container w-full h-24 flex flex-rows">
+      <div className="container relative w-full h-24">
 
-        <button className="basis-1/2"><span className="mr-2 lg:mr-20 px-4 py-1 rounded-3xl bg-main text-white text-xs">DAR FE DE VIDA</span></button>
+        <button className="box-border h-7 w-32 absolute inset-y-7 left-3 rounded-2xl bg-main text-white text-xs">DAR FE DE VIDA</button>
         
-        <button className="basis-1/2"><span className="ml-20 md:ml-24 px-5 py-7 rounded-full bg-main text-white text-xs">tuerca</span></button>
+        <button className="box-border h-16 w-16 absolute inset-y-5 right-12 rounded-full bg-main text-white text-xs">tuerca</button>
 
       </div>
 
