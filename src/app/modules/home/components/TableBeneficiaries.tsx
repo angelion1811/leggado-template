@@ -1,0 +1,26 @@
+
+interface Props {
+  name: string;
+  relation: string;
+  phone: string;
+  typeOfAccess: string;
+  Email: string;
+}
+
+
+export const TableBeneficiaries = ({ name, relation, phone, typeOfAccess, Email }: Props) => { 
+  return (
+    
+    <tr className="border-t border-main">
+      <td className="text-xs lg:text-lg text-center">{name}</td>
+      <td className="text-xs lg:text-lg text-center">{relation}</td>
+      <td className="text-xs lg:text-lg text-center">{phone}</td>
+      <td className="text-xs lg:text-lg text-center">{typeOfAccess}</td>
+      <td className="text-xs lg:text-lg text-center">{Email}</td>
+      <td className="text-xs lg:text-lg text-center text-white w-[10%] h-px">
+            <button className="bg-main rounded-md px-5 py-0.1">Editar</button>
+      </td>
+    </tr>
+      
+  );
+};

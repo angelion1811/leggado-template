@@ -11,7 +11,7 @@ export const FaithOfLife = () => {
         <h1 className="text-sm lg:text-xl font-bold font-sans text-main ">FE DE VIDA</h1>
       </div>
       
-      <div className="container mx-auto container-center mt-2 mb-4 w-[93%] h-[300px]">
+      <div className="container mx-auto container-center mt-2 mb-4 w-[93%] h-[300px] overflow-y-scroll">
         <table className="container mx-auto container-center mt-2 w-[93%] h-auto table-fixed">
           
           <thead>
