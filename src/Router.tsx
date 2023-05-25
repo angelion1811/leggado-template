@@ -8,6 +8,7 @@ import { TermsandConditionsPage } from "./app/modules/home/pages/TermsAndConditi
 import DashboadUser from "./app/modules/DashBoardUser/pages/Index";
 import Properties from "./app/modules/DashBoardUser/pages/Properties";
 
+import { Login } from "./app/modules/home/pages/Login";
 import { Beneficiaries } from "./app/modules/home/components/Beneficiaries";
 import { FaithOfLife } from "./app/modules/home/components/FaithOfLife";
 import { Summary } from "./app/modules/home/components/summary";
@@ -55,6 +56,8 @@ const Router = () => {
         <Route path="/privacy" element={<PrivacityPage />} />
         <Route path="/cookies-policy" element={<PoliticaCookiesPage />} />
         <Route path="/terms-and-conditions" element={<TermsandConditionsPage />} />
+
+        <Route path="/login" element={<Login />} />
       </Routes>
     </BrowserRouter>
   );
