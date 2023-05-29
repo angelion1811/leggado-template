@@ -8,10 +8,13 @@ import { TermsandConditionsPage } from "./app/modules/home/pages/TermsAndConditi
 import DashboadUser from "./app/modules/DashBoardUser/pages/Index";
 import Properties from "./app/modules/DashBoardUser/pages/Properties";
 
+import { LayoutUsers2 } from "./_core/layout/core/index2";
+
 import { Login } from "./app/modules/home/pages/Login";
 import { Beneficiaries } from "./app/modules/home/components/Beneficiaries";
 import { FaithOfLife } from "./app/modules/home/components/FaithOfLife";
 import { Summary } from "./app/modules/home/components/summary";
+import { EditProfile } from "./app/modules/home/components/EditProfile";
 
 const Router = () => {
   return (
@@ -52,10 +55,66 @@ const Router = () => {
             </Layout>
           }
         />
+
+        <Route
+          path="/dashboard/start"
+          element={
+            <LayoutUsers2>
+              <h1>start</h1>
+            </LayoutUsers2>
+          }
+        />
+        <Route
+          path="/dashboard/affiliates"
+          element={
+            <LayoutUsers2>
+              <h1>affiliates</h1>
+            </LayoutUsers2>
+          }
+        />
+        <Route
+          path="/dashboard/users"
+          element={
+            <LayoutUsers2>
+              <h1>users</h1>
+            </LayoutUsers2>
+          }
+        />
+        <Route
+          path="/dashboard/Payments"
+          element={
+            <LayoutUsers2>
+              <h1>Payments</h1>
+            </LayoutUsers2>
+          }
+        />
+        <Route
+          path="/dashboard/suggestions"
+          element={
+            <LayoutUsers2>
+              <h1>suggestions</h1>
+            </LayoutUsers2>
+          }
+        />
+        <Route
+          path="/dashboard/settings"
+          element={
+            <LayoutUsers2>
+              <h1>settings</h1>
+            </LayoutUsers2>
+          }
+        />
+
+
         <Route path="/legal-warning" element={<AvisoLegalPage />} />
         <Route path="/privacy" element={<PrivacityPage />} />
         <Route path="/cookies-policy" element={<PoliticaCookiesPage />} />
         <Route path="/terms-and-conditions" element={<TermsandConditionsPage />} />
+
+        
+        
+        <Route path="/prueba" element={<EditProfile />} />
+
 
         <Route path="/login" element={<Login />} />
       </Routes>

@@ -2260,6 +2260,11 @@
   color: rgba(2, 51, 91, var(--text-opacity));
 }
 
+.side-nav>ul>li>.side-menu.side-menu--active .side-menu__icon__2 {
+  --text-opacity: 1;
+  color: #429feb;
+}
+
 .side-nav>ul>li>.side-menu.side-menu--active .side-menu__icon:before {
   content: "";
   z-index: -1;
@@ -2278,6 +2283,12 @@
   --text-opacity: 1;
   color: #2d3748;
   color: rgba(2, 51, 91, var(--text-opacity));
+  font-weight: 600;
+}
+
+.side-nav>ul>li>.side-menu.side-menu--active .side-menu__title__2 {
+  --text-opacity: 1;
+  color: #429feb;
   font-weight: 600;
 }
 
