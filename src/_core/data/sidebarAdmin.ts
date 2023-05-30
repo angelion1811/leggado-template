@@ -1,5 +1,15 @@
 import { IconType } from 'react-icons';
 import { MdDashboard} from 'react-icons/md'
+import { ReactComponent as Afiliados } from "../../assets/media/svg/ADMIN Y SUPERADMIN/Afiliados.svg"
+import { ReactComponent as Usuarios } from "../../assets/media/svg/ADMIN Y SUPERADMIN/Usuarios.svg"
+import { ReactComponent as Pagos } from "../../assets/media/svg/ADMIN Y SUPERADMIN/Pagos.svg"
+import { ReactComponent as Sugerencias } from "../../assets/media/svg/ADMIN Y SUPERADMIN/sugerencias.svg"
+
+
+
+
+
+
 export interface SidebarOption {
   id: number;
   title: string;
@@ -7,7 +17,7 @@ export interface SidebarOption {
   url: string;
 }
 
-export const sidebarDataUsers2: SidebarOption[] = [
+export const sidebarDataAdmin: SidebarOption[] = [
   {
     id: 10,
     title: "inicio",
@@ -18,24 +28,24 @@ export const sidebarDataUsers2: SidebarOption[] = [
     id: 20,
     title: "afiliados",
     url: "/dashboard/affiliates",
-    Icon: MdDashboard,
+    Icon: Afiliados,
   },
   {
     id: 30,
     title: "usuarios",
     url: "/dashboard/users",
-    Icon: MdDashboard,
+    Icon: Usuarios,
   },
   {
     id: 40,
     title: "pagos",
     url: "/dashboard/Payments",
-    Icon: MdDashboard,
+    Icon: Pagos,
   },
   {
     id: 50,
     title: "sugerencias",
     url: "/dashboard/suggestions",
-    Icon: MdDashboard,
+    Icon: Sugerencias,
   },
 ];

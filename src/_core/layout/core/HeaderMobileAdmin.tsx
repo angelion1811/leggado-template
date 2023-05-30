@@ -2,11 +2,11 @@ import { Link } from "react-router-dom";
 import { Collapse } from "react-collapse";
 
 import Logo from "../../../assets/media/logo/logo-white.webp";
-import { sidebarDataUsers2 } from "../../data/sidebarUsers2";
+import { sidebarDataAdmin } from "../../data/sidebarAdmin";
 import { useState } from "react";
 import { ImExit } from "react-icons/im";
-import { MenuNavbarMobileUsers2 } from "../components/MenuNavbarMobileUsers2";
-export const HeaderMobileUsers2 = () => {
+import { MenuNavbarMobileAdmin } from "../components/MenuNavbarMobileAdmin";
+export const HeaderMobileAdmin = () => {
   const [collapsed, setCollapsed] = useState(true);
   return (
     <div className="mobile-menu border-gray-600 md:hidden">
@@ -35,8 +35,8 @@ export const HeaderMobileUsers2 = () => {
       </div>
       <Collapse isOpened={!collapsed}>
         <ul className="py-5 border-t border-gray-600 bg-white">
-          {sidebarDataUsers2.map((elem) => (
-            <MenuNavbarMobileUsers2
+          {sidebarDataAdmin.map((elem) => (
+            <MenuNavbarMobileAdmin
               key={elem.id}
               item={elem}
               click={() => setCollapsed(true)}

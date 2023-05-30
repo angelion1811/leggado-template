@@ -1,11 +1,11 @@
 import { Link } from "react-router-dom"
 import Logo from '../../../assets/media/logo/logo-white.webp'
-export const LinkNavbarUsers2 = () => {
+export const LinkNavbarAdmin = () => {
   return (
     <Link to="/" className="">
       <img
         alt="Legaddo digital"
-        className="w-36 md:w-56"
+        className="collapse w-1 md:visible md:w-56"
         src={Logo}
       />
     </Link>

@@ -8,8 +8,10 @@ import { TermsandConditionsPage } from "./app/modules/home/pages/TermsAndConditi
 import DashboadUser from "./app/modules/DashBoardUser/pages/Index";
 import Properties from "./app/modules/DashBoardUser/pages/Properties";
 
-import { LayoutUsers2 } from "./_core/layout/core/index2";
+import { LayoutAdmin } from "./_core/layout/core/index2";
 
+
+import { Start } from "./app/modules/home/components/Start";
 import { Login } from "./app/modules/home/pages/Login";
 import { Beneficiaries } from "./app/modules/home/components/Beneficiaries";
 import { FaithOfLife } from "./app/modules/home/components/FaithOfLife";
@@ -59,49 +61,49 @@ const Router = () => {
         <Route
           path="/dashboard/start"
           element={
-            <LayoutUsers2>
-              <h1>start</h1>
-            </LayoutUsers2>
+            <LayoutAdmin>
+              <Start/>
+            </LayoutAdmin>
           }
         />
         <Route
           path="/dashboard/affiliates"
           element={
-            <LayoutUsers2>
+            <LayoutAdmin>
               <h1>affiliates</h1>
-            </LayoutUsers2>
+            </LayoutAdmin>
           }
         />
         <Route
           path="/dashboard/users"
           element={
-            <LayoutUsers2>
+            <LayoutAdmin>
               <h1>users</h1>
-            </LayoutUsers2>
+            </LayoutAdmin>
           }
         />
         <Route
           path="/dashboard/Payments"
           element={
-            <LayoutUsers2>
+            <LayoutAdmin>
               <h1>Payments</h1>
-            </LayoutUsers2>
+            </LayoutAdmin>
           }
         />
         <Route
           path="/dashboard/suggestions"
           element={
-            <LayoutUsers2>
+            <LayoutAdmin>
               <h1>suggestions</h1>
-            </LayoutUsers2>
+            </LayoutAdmin>
           }
         />
         <Route
           path="/dashboard/settings"
           element={
-            <LayoutUsers2>
+            <LayoutAdmin>
               <h1>settings</h1>
-            </LayoutUsers2>
+            </LayoutAdmin>
           }
         />
 

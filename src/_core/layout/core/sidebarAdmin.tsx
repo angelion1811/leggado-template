@@ -1,16 +1,21 @@
 import { Link } from "react-router-dom";
 import { ImExit } from "react-icons/im";
-import { sidebarDataUsers2 } from "../../data/sidebarUsers2";
-import { MenuNavbarUsers2 } from "../components/MenuNavbarUsers2";
+import { sidebarDataAdmin } from "../../data/sidebarAdmin";
+import { MenuNavbarAdmin } from "../components/MenuNavbarAdmin";
+import { Ajustes } from "../components/Ajustes";
 
-export const SidebarUsers2 = () => {
+export const SidebarAdmin = () => {
   return (
     <>
       <ul className="pt-5">
-        {sidebarDataUsers2.map((elem) => (
-          <MenuNavbarUsers2 key={elem.id} item={elem}/>
+        {sidebarDataAdmin.map((elem) => (
+          <MenuNavbarAdmin key={elem.id} item={elem}/>
         ))}
+
+        <Ajustes/>      
       </ul>
+      
+      
       <div className="absolute bottom-0">
         <Link to="/salir" className="side-menu text-xl tooltipstered ">
           <div className="side-menu__icon text-main">

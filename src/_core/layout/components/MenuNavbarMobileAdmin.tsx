@@ -5,7 +5,7 @@ interface Props {
   item: SidebarOption;
   click: () => void;
 }
-export const MenuNavbarMobileUsers2 = ({ item, click }: Props) => {
+export const MenuNavbarMobileAdmin= ({ item, click }: Props) => {
   const { Icon, title, url } = item;
   return (
     <li className="max-w-7xl w-full mx-auto">

@@ -1,5 +1,5 @@
 import { AiOutlineMessage } from 'react-icons/ai'
-export const TopBarNotificationsUsers2 = () => {
+export const TopBarNotificationsAdmin = () => {
   return (
     <div className='flex'>
       <div className="intro-x dropdown relative mr-auto sm:mr-6">
