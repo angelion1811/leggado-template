@@ -9,7 +9,7 @@ import DashboadUser from "./app/modules/DashBoardUser/pages/Index";
 import Properties from "./app/modules/DashBoardUser/pages/Properties";
 
 import { LayoutAdmin } from "./_core/layout/core/index2";
-
+import { Users } from "./app/modules/home/components/Users"
 import { Affiliates } from "./app/modules/home/components/Affiliates";
 import { Start } from "./app/modules/home/components/Start";
 import { Login } from "./app/modules/home/pages/Login";
@@ -78,7 +78,7 @@ const Router = () => {
           path="/dashboard/users"
           element={
             <LayoutAdmin>
-              <h1>users</h1>
+              <Users/>
             </LayoutAdmin>
           }
         />
