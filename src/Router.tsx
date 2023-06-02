@@ -8,6 +8,7 @@ import { TermsandConditionsPage } from "./app/modules/home/pages/TermsAndConditi
 import DashboadUser from "./app/modules/DashBoardUser/pages/Index";
 import Properties from "./app/modules/DashBoardUser/pages/Properties";
 
+import { Payments } from "./app/modules/home/components/Payments";
 import { LayoutAdmin } from "./_core/layout/core/index2";
 import { Users } from "./app/modules/home/components/Users"
 import { Affiliates } from "./app/modules/home/components/Affiliates";
@@ -86,7 +87,7 @@ const Router = () => {
           path="/dashboard/Payments"
           element={
             <LayoutAdmin>
-              <h1>Payments</h1>
+              <Payments />
             </LayoutAdmin>
           }
         />
