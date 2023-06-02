@@ -28,7 +28,7 @@ export const TablePayments = ({cant, search}: prop ) => {
             <thead>
               <tr>
                 <th className="text-xs  lg:text-base font-bold text-main ">ID</th>
-                <th className="text-xs  lg:text-base font-bold text-main">Nombre</th>
+                <th className="text-xs  lg:text-base font-bold text-main">Usuarios</th>
                 <th className="text-xs  lg:text-base font-bold text-main">Fecha</th>
                 <th className="text-xs  lg:text-base font-bold text-main">Hora</th>
                 <th className="text-xs  lg:text-base font-bold text-main">Metodo</th>

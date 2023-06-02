@@ -12,7 +12,7 @@ export const Payments = () => {
         
         <div className="container mx-auto mt-8 mb-5 w-[100%] h-[95%] lg:w-[95%]  bg-white rounded-3xl drop-shadow-2xl bg-white ">
           <div className="mb-5 pt-3 flex flex-wrap justify-between">
-            <h1 className="ml-10 text-2xl font-bold text-main">Usuarios</h1>
+            <h1 className="ml-10 text-2xl font-bold text-main">Pagos</h1>
             <button className="w-20 mr-10 bg-main rounded-xl text-white text-lg">Añadir +</button>
           </div>
 
