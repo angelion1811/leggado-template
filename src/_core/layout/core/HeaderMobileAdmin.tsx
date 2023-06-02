@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 import { Collapse } from "react-collapse";
 
 import Logo from "../../../assets/media/logo/logo-white.webp";
-import { sidebarDataAdmin } from "../../data/sidebarAdmin";
+import { sidebarDataAdminMobile } from "../../data/sidebarAdminMobile";
 import { useState } from "react";
 import { ImExit } from "react-icons/im";
 import { MenuNavbarMobileAdmin } from "../components/MenuNavbarMobileAdmin";
@@ -35,7 +35,7 @@ export const HeaderMobileAdmin = () => {
       </div>
       <Collapse isOpened={!collapsed}>
         <ul className="py-5 border-t border-gray-600 bg-white">
-          {sidebarDataAdmin.map((elem) => (
+          {sidebarDataAdminMobile.map((elem) => (
             <MenuNavbarMobileAdmin
               key={elem.id}
               item={elem}
@@ -50,7 +50,7 @@ export const HeaderMobileAdmin = () => {
               <div>
                 <ImExit stroke={"white"} className="text-main"/>
               </div>
-              <div className="w-full ml-3 flex items-center text-main">ajustes</div>
+              <div className="w-full ml-3 flex items-center text-main">Salir</div>
             </Link>
           </li>
         </ul>

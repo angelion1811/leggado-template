@@ -14,9 +14,9 @@ export const MenuNavbarMobileAdmin= ({ item, click }: Props) => {
         onClick={() => click()}
         className="px-5 sm:px-10 h-12 flex items-center text-white no-underline bg-transparent text-2xl"
       >
-        <div>
+        <svg className="w-[10%]">
           <Icon stroke={"white"} className="text-main"/>
-        </div>
+        </svg>
         <div className="w-full ml-3 flex items-center text-main">{title}</div>
       </Link>
     </li>
