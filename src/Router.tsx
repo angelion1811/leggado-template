@@ -10,7 +10,7 @@ import Properties from "./app/modules/DashBoardUser/pages/Properties";
 
 import { LayoutAdmin } from "./_core/layout/core/index2";
 
-
+import { Affiliates } from "./app/modules/home/components/Affiliates";
 import { Start } from "./app/modules/home/components/Start";
 import { Login } from "./app/modules/home/pages/Login";
 import { Beneficiaries } from "./app/modules/home/components/Beneficiaries";
@@ -70,7 +70,7 @@ const Router = () => {
           path="/dashboard/affiliates"
           element={
             <LayoutAdmin>
-              <h1>affiliates</h1>
+              <Affiliates />
             </LayoutAdmin>
           }
         />

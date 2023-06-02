@@ -26,8 +26,8 @@ export const StartCards = ({ title, cantidad, Icon, text, porcentaje, signo}: Pr
                 <Icon className = "" />
               </svg>
 
-              <div className="box-container w-[80%] h-[100%] grip grip-rows-2" >
-                <h1 className={`text-2xl ${text} font-bold mt-3 ml-3`}>{cantidad}</h1>
+              <div className="box-container w-[80%] h-[100%] grip grip-rows-2 place-content-center" >
+                <h1 className={`text-2xl ${text} font-bold mt-3 ml-3 `}>{cantidad}</h1>
                 <h2 className={`${tex} font-bold ml-3`}>{porcentaje}%<span className="text-gray-300 font-light">{opt}</span></h2>
               </div>
             </div>
