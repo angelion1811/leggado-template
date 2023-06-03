@@ -72,7 +72,7 @@ export const Table = ({ title, subtitle, margin, description, link, details, tab
               </tr>  
             </thead>  
             <tbody>
-              {table.map( el =><InfTable table={el}/>)}
+              {table.map( (el:any) =><InfTable table={el}/>)}
             </tbody>
           </table>
         </div>
