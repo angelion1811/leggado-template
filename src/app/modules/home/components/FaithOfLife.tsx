@@ -2,22 +2,11 @@ import { InfoLife } from "../../../data/InfoLife";
 import { TableLife } from "./TableLife";
 import { ModalUsers } from "./modalUsers";
 
-import { SummaryCards } from "./SummaryCards";
-import { SummaryCardInfo } from "../../../data/SummaryCardInfo";
 
 export const FaithOfLife = () => {
   
   return (
     <>
-    <ModalUsers>
-    <div className="container mx-auto grid grid-cols-1 sm:grid-cols-3 gap-4  sm:w-[97%] sm:h-56">
-
-{SummaryCardInfo.first.map((elem) => (
-  <SummaryCards title={elem.title} Icon={elem.Icon} cantidad={elem.cantidad} bg={elem.bg} text={elem.text}/>
-))}
-
-</div>
-    </ModalUsers>
     <section className="container mx-auto container-center bg-white rounded-3xl drop-shadow-md w-[100%] lg:w-[60%] h-[480px]">
 
       <div className="p-2 pl-10">
