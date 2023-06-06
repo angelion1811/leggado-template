@@ -18,10 +18,11 @@ export const Layout = ({ children }: Props) => {
 
   return (
     <div className="app">
+
       <HeaderMobile />
       <div className="flex">
         <Navbar />
-        <Content>
+        <Content >
           <TopNavbar />
           <div className="md:mt-10 lg:mt-2">{children}</div>
         </Content>

@@ -18,6 +18,7 @@ export const LayoutAdmin = ({ children }: Props) => {
 
   return (
     <div className="box-container w-auto md:w-screen h-screen p-5 md:p-0 md:bg-white">
+
       <HeaderMobileAdmin />
       <TopNavbarAdmin />
 

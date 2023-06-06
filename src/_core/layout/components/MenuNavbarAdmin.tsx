@@ -11,7 +11,7 @@ export const MenuNavbarAdmin = ({ item }: Props) => {
     <li>
       <NavLink
         to={url}
-        className={({ isActive }) => `side-menu font-bold ${isActive ? 'side-menu--active' : 'tooltipstered'} `}
+        className="side-menu font-bold"  
       >
         <div className="side-menu__icon__2 text-main mr-2">
           <svg className="box-container w-5 h-5">

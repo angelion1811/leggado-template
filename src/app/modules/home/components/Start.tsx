@@ -6,6 +6,7 @@ export const Start = () => {
   
   return (
     
+    
     <section className="container mx-auto bg-white rounded-3xl w-full h-full">
 
       <div className="p-2 pl-7">
@@ -18,9 +19,10 @@ export const Start = () => {
           ))}
       </div>
 
-      <div>
-        <TableStart/>
-      </div>
+      
+      <TableStart />
+      
+
 
     </section>
       

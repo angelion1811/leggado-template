@@ -23,6 +23,8 @@ import { EditProfile } from "./app/modules/home/components/EditProfile";
 const Router = () => {
   return (
     <BrowserRouter>
+    
+    
       <Routes>
         <Route path="/" element={<LandingPage />} />
         <Route path="/aviso-legal" element={<AvisoLegalPage />} />
@@ -34,9 +36,9 @@ const Router = () => {
         <Route
           path="/dashboard/summary"
           element={
-            <Layout>
-              <Summary />
-            </Layout>
+              <Layout>
+                <Summary />
+              </Layout>
           }
         />
         <Route

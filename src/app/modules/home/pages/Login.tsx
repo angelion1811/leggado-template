@@ -8,7 +8,7 @@ export const Login = () => {
   const password = t("password")
   return (
     <section className="bg-cover bg-formContact bg-center ">
-      <div className="box-content h-screen bg-main opacity-90">
+      <div className="box-content h-screen bg-[rgb(2,51,91,0.80)]">
         
         <div className="container mx-auto h-48 grid place-items-center" >
           <img src={Logo} alt="" className='max-h-[80px]'/>
