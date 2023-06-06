@@ -1,11 +1,16 @@
 import Logo from "../../../../assets/media/logo/logo-white.webp"
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
-
+import { useNavigate  } from "react-router-dom";
 export const Login = () => {
   const {t}= useTranslation("login")
   const users = t("User")
   const password = t("password")
+  const navigate = useNavigate();
+  const goToDashBoard = () =>{
+    console.log("qui")
+    navigate("/Dashboard");
+  }
   return (
     <section className="bg-cover bg-formContact bg-center ">
       <div className="box-content h-screen bg-[rgb(2,51,91,0.80)]">
@@ -31,7 +36,7 @@ export const Login = () => {
                     <Link to=""  className="text-xs text-main font-bold underline text-center sm:text-right">{t("Forgot password")}</Link>
                   </div>
 
-                    <button className="box-border w-full rounded-md py-1 text-sm bg-main text-white">{t("Get in")}</button>
+                    <button className="box-border w-full rounded-md py-1 text-sm bg-main text-white" type="button" onClick={()=>goToDashBoard()}>{t("Get in")}</button>
                 </form>
 
                 <div className="container mx-auxto h-32 p-9">
