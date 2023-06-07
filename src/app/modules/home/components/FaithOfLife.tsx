@@ -6,14 +6,14 @@ export const FaithOfLife = () => {
   
   return (
     <>
-    <section className="container mx-auto container-center bg-white rounded-3xl drop-shadow-md w-[100%] lg:w-[60%] h-[480px]">
+    <section className="bg-white rounded-3xl drop-shadow-md">
 
       <div className="p-2 pl-10">
         <h1 className="text-sm lg:text-xl font-bold font-sans text-main ">FE DE VIDA</h1>
       </div>
       
-      <div className="container mx-auto container-center mt-2 mb-4 w-[93%] h-[300px] overflow-y-scroll">
-        <table className="container mx-auto container-center mt-2 w-[93%] h-auto table-fixed">
+      <div className="mx-auto mt-2 mb-4 overflow-auto w-[95%]">
+        <table className="mt-2 w-[100%] h-auto table-fixed">
           
           <thead>
             <tr>
@@ -35,11 +35,11 @@ export const FaithOfLife = () => {
         </table>
       </div>
 
-      <div className="container relative w-full h-24">
+      <div className="px-10 flex w-full h-24 justify-between">
 
-        <button className="box-border h-7 w-32 absolute inset-y-7 left-3 rounded-2xl bg-main text-white text-xs">DAR FE DE VIDA</button>
+        <button className="h-7 w-32 rounded-2xl bg-main text-white text-xs">DAR FE DE VIDA</button>
         
-        <button className="box-border h-16 w-16 absolute inset-y-5 right-12 rounded-full bg-main text-white text-xs">tuerca</button>
+        <button className="h-16 w-16 rounded-full bg-main text-white text-xs">tuerca</button>
 
       </div>
 

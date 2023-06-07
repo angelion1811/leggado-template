@@ -1,5 +1,7 @@
 import { IconType } from 'react-icons';
 import { MdDashboard} from 'react-icons/md'
+import { ReactComponent as Beneficiaries } from "../../assets/media/svg/ADMIN Y SUPERADMIN/Usuarios.svg";
+
 export interface SidebarOption {
   id: number;
   title: string;
