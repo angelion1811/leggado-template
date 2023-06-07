@@ -1,6 +1,9 @@
 
-
-export const ModalUsers = ({ children, isOpen,}) => {
+interface Props {
+  children: any;
+  isOpen: any;
+}
+export const ModalUsers = ({ children, isOpen}: Props) => {
 
 
   return (
