@@ -1,6 +1,5 @@
 import { InfoLife } from "../../../data/InfoLife";
 import { TableLife } from "./TableLife";
-import { ModalUsers } from "./modalUsers";
 
 
 export const FaithOfLife = () => {

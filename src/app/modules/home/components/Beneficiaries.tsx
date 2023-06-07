@@ -49,7 +49,7 @@ export const Beneficiaries = () => {
           <div className="container relative w-full h-24">
             
             <button className="box-border h-14 w-14 absolute inset-y-5 right-12 rounded-full bg-main text-white text-xl"
-            onClick={openAgg}>+</button>
+            onClick={()=>openAgg}>+</button>
 
           </div>
 

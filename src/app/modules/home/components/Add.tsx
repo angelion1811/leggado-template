@@ -1,6 +1,8 @@
 
-
-export const Add = ({closeAgg}) => {
+interface Props {
+  closeAgg: any;
+}
+export const Add = ({closeAgg}:Props) => {
 
   return (
     <div className="box-content ml-[21%]  w-[77%] h-[37rem]">
