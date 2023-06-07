@@ -3,9 +3,11 @@ import { TableBeneficiaries } from "./TableBeneficiaries";
 import { ModalUsers } from "./modalUsers";
 import { useModal } from "./LogicModal";
 import { Add } from "./Add";
+import { EditTable } from "./EditTable";
 
 export const Beneficiaries = () => {
   const [isOpenAgg, openAgg, closeAgg] = useModal(false)
+  const [isOpenEdit, openEdit, closeEdit] = useModal(false)
 
   return (
     
@@ -13,6 +15,13 @@ export const Beneficiaries = () => {
       <ModalUsers isOpen={isOpenAgg} >
         <Add closeAgg = {closeAgg} />
       </ModalUsers>
+
+      <ModalUsers isOpen={isOpenEdit}>
+        
+        <EditTable closeEdit={closeEdit}/>
+
+      </ModalUsers>
+      
         <section className="container mx-auto container-center bg-white rounded-3xl drop-shadow-md w-[100%] lg:w-[95%] h-[480px]">
 
           <div className="p-2 pl-10">
@@ -37,7 +46,7 @@ export const Beneficiaries = () => {
               <tbody className="container mx-auto border-t">
 
                 {InfoBeneficiaries.map((elem) => (
-                  <TableBeneficiaries name={elem.name} relation={elem.relation} phone={elem.phone} typeOfAccess={elem.typeOfAccess} Email = {elem.Email}  />
+                  <TableBeneficiaries name={elem.name} relation={elem.relation} phone={elem.phone} typeOfAccess={elem.typeOfAccess} Email = {elem.Email} edit={openEdit} />
                 ))}  
                   
                 
