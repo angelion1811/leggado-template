@@ -7,12 +7,12 @@ export const Properties = () =>{
     return (
         <Layout>
             <div className="col lg:col-12">
-                <div className="bg-white w-[100%] lg:h-[521px] rounded-3xl shadow-2xl text-main">
+                <div className="bg-white rounded-3xl shadow-2xl text-main">
                     <div className="p-1 pl-10">
                         <h1 className="text-lg sm:text-xl font-bold font-sans text-main">BIENES</h1>
                     </div>
                     
-                    <div className="container mx-auto pt-2 grid grid-cols-1 sm:grid-cols-4 justify-items-center gap-3 w-[97%] h-[470px] overflow-auto">
+                    <div className="mx-auto row flex justify-center">
                             
                             {PropertiesCardInfo.first.map((elem) => (
                                 <PropertiesCards title={elem.title} Icon={elem.Icon} cantidad={elem.cantidad}/>
