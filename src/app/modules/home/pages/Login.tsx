@@ -13,36 +13,36 @@ export const Login = () => {
   }
   return (
     <section className="bg-cover bg-formContact bg-center ">
-      <div className="box-content h-screen bg-[rgb(2,51,91,0.80)]">
+      <div className="box-content h-screen bg-[rgb(2,51,91,0.80)] flex flex-col">
         
-        <div className="container mx-auto h-48 grid place-items-center" >
-          <img src={Logo} alt="" className='max-h-[80px]'/>
+        <div className="container mx-auto h-[30%] grid place-items-center" >
+          <img src={Logo} alt="" className='h-auto sm:h-[35%]'/>
         </div>
         
-        <div className="container mx-auto h-auto sm:h-[465px] text-center grid place-items-center">
-          <div className="w-[80%] h-[370px] sm:w-[40%] sm:h-96 pt-10 bg-white rounded-3xl text-center">
+        <div className=" container mx-auto h-[70%] text-center grid place-items-center items-start">
+          <div className="w-[90%] sm:w-[55%] h-[70%] bg-white rounded-3xl">
             
-            <h3 className="mb-10 sm:mb-12 px-10 text-main font-bold text-xl sm:text-3xl">{t("get into")}</h3>
+            <h3 className="m-16 sm:m-24 px-10 text-main font-bold text-2xl sm:text-5xl">{t("get into")}</h3>
   
 
-            <div className="container mx-auto p-1 box-border w-[80%] h-56 px-10 sm:px-12 pt-0 pb-0">
-                <form>  
+            <div className="container mx-auto p-1 box-border w-[80%] h-68 sm:h-56 px-0 sm:px-12 pt-0 pb-0">
+                <form className="mb-12">  
                   <div className=" mb-5 grid rows-3 gap-2">
-                    <input type="text" placeholder = {users} className="text-base font-normal text-main bg-white border border-main rounded-md outline-none place-items-center"/>
+                    <input type="text" placeholder = {users} className="h-12 text-base font-normal text-main bg-white border border-main rounded-md outline-none place-items-center"/>
 
                     <input type="password" placeholder={password}
-                      className="text-base font-normal text-main bg-white border border-main rounded-md outline-none place-items-center"/>
+                      className="h-12 text-base font-normal text-main bg-white border border-main rounded-md outline-none place-items-center"/>
 
-                    <Link to=""  className="text-xs text-main font-bold underline text-center sm:text-right">{t("Forgot password")}</Link>
+                    <Link to=""  className="m-5 sm:mb-5 text-lg text-main font-bold underline text-center sm:text-right">{t("Forgot password")}</Link>
                   </div>
 
-                    <button className="box-border w-full rounded-md py-1 text-sm bg-main text-white" type="button" onClick={()=>goToDashBoard()}>{t("Get in")}</button>
+                    <button className="box-border w-full h-12 rounded-md py-1 text-lg bg-main text-white" type="button" onClick={()=>goToDashBoard()}>{t("Get in")}</button>
                 </form>
 
-                <div className="container mx-auxto h-32 p-9">
-                  <div className="">
-                    <h1 className="text-main text-sm">{t("account")}</h1>
-                    <Link to="" className=" text-main font-bold text-sm">{t("Register")}</Link>
+                <div className="container mx-auxto h-32 flex justify-center items-center">
+                  <div className=" flex flex-col ">
+                    <h1 className="text-main text-xl">{t("account")}</h1>
+                    <Link to="" className=" text-main font-bold text-xl">{t("Register")}</Link>
                   </div>
                 </div>
 
