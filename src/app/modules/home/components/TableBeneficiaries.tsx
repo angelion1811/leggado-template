@@ -14,12 +14,12 @@ export const TableBeneficiaries = ({ name, relation, phone, typeOfAccess, Email,
   return (
     
     <tr className="border-t border-main">
-      <td className="text-xs lg:text-lg text-center">{name}</td>
-      <td className="text-xs lg:text-lg text-center">{relation}</td>
-      <td className="text-xs lg:text-lg text-center">{phone}</td>
-      <td className="text-xs lg:text-lg text-center">{typeOfAccess}</td>
-      <td className="text-xs lg:text-lg text-center">{Email}</td>
-      <td className="text-xs lg:text-lg text-center text-white w-[10%] h-px">
+      <td className="py-1 my-1 text-sm xl:text-lg text-center">{name}</td>
+      <td className="py-1 my-1 text-sm xl:text-lg text-center">{relation}</td>
+      <td className="py-1 my-1 text-sm xl:text-lg text-center">{phone}</td>
+      <td className="py-1 my-1 text-sm xl:text-lg text-center">{typeOfAccess}</td>
+      <td className="py-1 my-1 text-sm xl:text-lg text-center">{Email}</td>
+      <td className="py-1 my-1 text-sm xl:text-lg text-center text-white w-[10%] h-px">
             <button className="bg-main rounded-md px-0.1 lg:px-5 lg:py-0.1"
             onClick={edit}>Editar</button>
       </td>
