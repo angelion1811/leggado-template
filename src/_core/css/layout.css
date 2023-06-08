@@ -10,6 +10,17 @@
   background-attachment: fixed;
 }
 
+.app2 {
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+  font-family: Roboto;
+  font-size: 0.875rem;
+  --text-opacity: 1;
+  color: rgba(45, 55, 72, var(--text-opacity));
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
 .content {
   border-radius: 30px;
   border-top-right-radius: 0px;

@@ -19,7 +19,7 @@ export const SidebarAdmin = () => {
       <div className="absolute bottom-0">
         <Link to="/salir" className="side-menu text-xl tooltipstered ">
           <div className="side-menu__icon text-main">
-            <ImExit stroke={"white"} />
+            <ImExit stroke={"main"} />
           </div>
           <div className="side-menu__title text-main">Salir</div>
         </Link>

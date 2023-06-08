@@ -20,7 +20,7 @@ export const Start = () => {
       </div>
 
       
-      <TableStart />
+      {"<TableStart />"}
       
 
 
