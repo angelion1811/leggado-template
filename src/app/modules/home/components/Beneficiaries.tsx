@@ -16,9 +16,9 @@ export const Beneficiaries = () => {
         <Add closeAgg = {closeAgg} />
       </ModalUsers>
 
-      <ModalUsers isOpen={isOpenEdit}>
+      <ModalUsers isOpen={()=>isOpenEdit}>
         
-        <EditTable closeEdit={closeEdit}/>
+        <EditTable closeEdit={()=>closeEdit}/>
 
       </ModalUsers>
       
@@ -46,7 +46,13 @@ export const Beneficiaries = () => {
               <tbody className="container mx-auto border-t">
 
                 {InfoBeneficiaries.map((elem) => (
-                  <TableBeneficiaries name={elem.name} relation={elem.relation} phone={elem.phone} typeOfAccess={elem.typeOfAccess} Email = {elem.Email} edit={openEdit} />
+                  <TableBeneficiaries 
+                  name={elem.name} 
+                  relation={elem.relation} 
+                  phone={elem.phone} 
+                  typeOfAccess={elem.typeOfAccess}
+                  Email={elem.Email} 
+                  edit={()=>openEdit} />
                 ))}  
                   
                 
@@ -58,7 +64,7 @@ export const Beneficiaries = () => {
           <div className="relative w-full h-24">
             
             <button className="box-border h-14 w-14 absolute inset-y-5 right-20 rounded-full bg-main text-white text-xl"
-            onClick={openAgg}>+</button>
+            onClick={()=>openAgg}>+</button>
 
           </div>
 

@@ -21,7 +21,7 @@ export const TableBeneficiaries = ({ name, relation, phone, typeOfAccess, Email,
       <td className="py-1 my-1 text-sm xl:text-lg text-center">{Email}</td>
       <td className="py-1 my-1 text-sm xl:text-lg text-center text-white w-[10%] h-px">
             <button className="bg-main rounded-md px-0.1 lg:px-5 lg:py-0.1"
-            onClick={edit}>Editar</button>
+            onClick={()=>edit}>Editar</button>
       </td>
     </tr>
       

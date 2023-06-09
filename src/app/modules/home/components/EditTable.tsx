@@ -1,6 +1,9 @@
 
+interface Props {
+  closeEdit: Function;
+}
 
-export const EditTable = ({closeEdit}) => {
+export const EditTable = ({closeEdit}:Props) => {
 
   return (
     <div className="box-content mx-auto md:ml-[21%]  w-[77%] h-[37rem]">
@@ -8,7 +11,7 @@ export const EditTable = ({closeEdit}) => {
         
         <div className="flex w-full">
           <h1 className="w-[90%] pl-[38%] md:pl-[42%] text-main text-xl font-bold">Editar</h1>
-          <button onClick={closeEdit} className="w-[10%] text-main text-xl">x</button>
+          <button onClick={()=>closeEdit} className="w-[10%] text-main text-xl">x</button>
         </div>
         
         <form className="ml-2 grid gap-1">
