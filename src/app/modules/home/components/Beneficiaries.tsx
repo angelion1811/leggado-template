@@ -1,24 +1,27 @@
 import { InfoBeneficiaries } from "../../../data/Infobeneficiaries";
 import { TableBeneficiaries } from "./TableBeneficiaries";
 import { ModalUsers } from "./modalUsers";
-import { useModal } from "./LogicModal";
+import {useState} from "react"
 import { Add } from "./Add";
 import { EditTable } from "./EditTable";
 
 export const Beneficiaries = () => {
-  const [isOpenAgg, openAgg, closeAgg] = useModal(false)
-  const [isOpenEdit, openEdit, closeEdit] = useModal(false)
+  const [isOpen, setOpen] = useState(false);
+  function openModal() {setOpen(true)}
+  function closeModal() {setOpen(false)}
+
+  console.log(isOpen)
 
   return (
     
     <>
-      <ModalUsers isOpen={isOpenAgg} >
-        <Add closeAgg = {closeAgg} />
+      <ModalUsers isOpen={isOpen} >
+        <Add closeAgg = {closeModal} />
       </ModalUsers>
 
-      <ModalUsers isOpen={()=>isOpenEdit}>
+      <ModalUsers isOpen={isOpen}>
         
-        <EditTable closeEdit={()=>closeEdit}/>
+        <EditTable closeEdit={closeModal}/>
 
       </ModalUsers>
       
@@ -46,13 +49,7 @@ export const Beneficiaries = () => {
               <tbody className="container mx-auto border-t">
 
                 {InfoBeneficiaries.map((elem) => (
-                  <TableBeneficiaries 
-                  name={elem.name} 
-                  relation={elem.relation} 
-                  phone={elem.phone} 
-                  typeOfAccess={elem.typeOfAccess}
-                  Email={elem.Email} 
-                  edit={()=>openEdit} />
+                  <TableBeneficiaries name={elem.name} relation={elem.relation} phone={elem.phone} typeOfAccess={elem.typeOfAccess} Email = {elem.Email} edit={openModal} />
                 ))}  
                   
                 
@@ -64,7 +61,7 @@ export const Beneficiaries = () => {
           <div className="relative w-full h-24">
             
             <button className="box-border h-14 w-14 absolute inset-y-5 right-20 rounded-full bg-main text-white text-xl"
-            onClick={()=>openAgg}>+</button>
+            onClick={openModal}>+</button>
 
           </div>
 

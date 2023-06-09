@@ -1,16 +1,17 @@
+/* eslint-disable @typescript-eslint/no-explicit-any */
 
 interface Props {
   closeAgg: any;
 }
-export const Add = ({closeAgg}:Props) => {
-
+export const Add = ({ closeAgg }:Props) => {
+  
   return (
     <div className="box-content mx-auto md:ml-[21%]  w-[77%] h-[37rem]">
       <div className="box-container relative mx-auto top-[15%] w-[100%] md:w-[40%] h-[74%] bg-white rounded-xl">
         
         <div className="flex w-full">
           <h1 className="w-[90%] pl-[38%] md:pl-[42%] text-main text-xl font-bold">Añadir</h1>
-          <button onClick={closeAgg} className="w-[10%] text-main text-xl">x</button>
+          <button onClick={() => closeAgg()} className="w-[10%] text-main text-xl">x</button>
         </div>
         
         <form className="ml-2 grid gap-1">
