@@ -1,5 +1,6 @@
 import { StartCards } from "./StartCards";
 import { StartCardInfo } from "../../../data/StartCardInfo";
+//import { TableStart } from "./TablaStart";
 
 export const Start = () => {
   
