@@ -7,7 +7,7 @@ export const Summary = () => {
     <>
       
         
-        <section className="mx-auto w-11/12 bg-white rounded-3xl drop-shadow-md p-3">
+        <section className="mx-auto bg-white rounded-3xl drop-shadow-md p-3">
 
           <div className="p-2 pl-10">
             <h1 className="text-base xl:text-2xl font-bold font-sans text-main">DESCRIPCIÓN GENERAL</h1>
