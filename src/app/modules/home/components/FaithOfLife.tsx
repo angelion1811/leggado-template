@@ -1,11 +1,21 @@
 import { InfoLife } from "../../../data/InfoLife";
 import { TableLife } from "./TableLife";
-
+import { useState } from "react";
+import { ModalUsers } from "./modalUsers";
+import { Settings } from "./modalSettings";
 
 export const FaithOfLife = () => {
+  const [isOpen, setOpen] = useState(false);
+  function openModal() {setOpen(true)}
+  function closeModal() {setOpen(false)}
   
   return (
     <>
+
+    <ModalUsers isOpen={isOpen}>
+      <Settings close={closeModal}/>
+    </ModalUsers>
+
     <section className="bg-white rounded-3xl drop-shadow-md">
 
       <div className="p-2 pl-10">
@@ -39,7 +49,8 @@ export const FaithOfLife = () => {
 
         <button className="h-7 w-32 rounded-2xl bg-main text-white text-xs">DAR FE DE VIDA</button>
         
-        <button className="h-16 w-16 rounded-full bg-main text-white text-xs">tuerca</button>
+        <button className="h-16 w-16 rounded-full bg-main text-white text-xs"
+        onClick={()=>openModal()}>tuerca</button>
 
       </div>
 

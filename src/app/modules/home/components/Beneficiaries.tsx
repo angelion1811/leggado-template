@@ -10,8 +10,6 @@ export const Beneficiaries = () => {
   function openModal() {setOpen(true)}
   function closeModal() {setOpen(false)}
 
-  console.log(isOpen)
-
   return (
     
     <>
