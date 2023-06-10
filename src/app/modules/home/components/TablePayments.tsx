@@ -20,10 +20,10 @@ export const TablePayments = ({cant, search}: prop ) => {
 
   return (
     
-    <section className="container w-full h-full">
+    <section className="m-0 px-3 h-full">
         
-        <div className="container container-center px-5 relative w-full h-[90%] ">
-          <table className="container container-center mt-8 w-full h-auto table-fixed">
+        <div className="relative h-[90%] ">
+          <table className="mt-8 w-full h-auto table-fixed">
             
             <thead>
               <tr>
@@ -48,7 +48,7 @@ export const TablePayments = ({cant, search}: prop ) => {
 
           </table>
 
-          <nav className="box-container w-[90%] h-[5%]  absolute bottom-10 flex justify-between text-main">
+          <nav className="box-container w-full h-[5%]  absolute bottom-10 flex justify-between text-main">
             <h1>Mostrando {firstIndex+1}-{lastIndex > InfoPayments.length ? `${InfoPayments.length}` : `${lastIndex}`} de {InfoPayments.length}</h1>
             
             
