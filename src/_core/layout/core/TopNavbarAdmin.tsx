@@ -4,7 +4,7 @@ import { TopBarProfileAdmin } from "../components/TopBarProfileAdmin"
 
 export const TopNavbarAdmin = () => {
   return (
-    <div className="top-bar flex-wrap lg:flex-nowrap m-0 h-[5vh]">
+    <div className="top-bar flex-wrap md:flex-nowrap m-0 min-w- h-[5vh]">
       <LinkNavbarAdmin />
       <div className=" flex justify-between md:justify-end w-full pl-5 items-center flex-wrap md:flex-nowrap">
         <TopBarNotificationsAdmin />
