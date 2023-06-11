@@ -8,9 +8,9 @@ export const Payments = () => {
 
   return (
     
-    <section className="box-container w-full h-full md:h-[567px] rounded-none">
+    <section className="p-5 rounded-none">
         
-        <div className="container mx-auto mt-8 mb-5 w-[100%] h-[95%] lg:w-[95%]  bg-white rounded-3xl drop-shadow-2xl bg-white ">
+        <div className="bg-white rounded-3xl drop-shadow-2xl">
           <div className="mb-5 pt-3 flex flex-wrap justify-between">
             <h1 className="ml-10 text-2xl font-bold text-main">Pagos</h1>
             <button className="w-20 mr-10 bg-main rounded-xl text-white text-lg">Añadir +</button>
@@ -33,7 +33,7 @@ export const Payments = () => {
             </div>
           </div> 
 
-          <div className="box-content w-[100%] h-[435px]">
+          <div className="h-[435px]">
             <TablePayments cant = {cant} search={query} />
           </div>
         </div>

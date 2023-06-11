@@ -1,0 +1,64 @@
+/* eslint-disable @typescript-eslint/no-explicit-any */
+
+import { TableEmail } from "./TableEmail";
+
+interface Props {
+  close: any;
+}
+export const Email = ({ close }:Props) => {
+  
+  return (
+    <div className="box-content mx-auto p-5 b">
+      <div className="row flex justify-center p-5">
+        <div className="col-12 md:col-10 lg:col-6">
+        <div className="box-container  mx-auto  h-[100%] bg-white rounded-xl">
+          
+          <div className="flex w-full">
+            <h1 className="w-[90%] pl-3 text-main text-xl font-bold">Correos Electronicos</h1>
+            <button onClick={() => close()} className="w-[10%] text-main text-xl">x</button>
+          </div>
+          
+          <form className="w-full grid gap-1 justify-items-center">
+            
+
+            <div className="h-[435px]">
+              {
+                //*/
+              <TableEmail />
+
+                //*/
+              }
+            </div>
+            
+            
+            <div className="relative top-7 text-center w-[30%] md:w-[30%] h-[100%] bg-main rounded-md">
+              <button className="text-white text-xs md:text-lg">Agregar</button>
+            </div>
+          </form>
+        </div>
+      </div>
+      </div>
+      
+    </div>
+  );
+};
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

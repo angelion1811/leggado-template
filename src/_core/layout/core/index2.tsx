@@ -18,14 +18,16 @@ export const LayoutAdmin = ({ children }: Props) => {
 
   return (
     <div className="app2">
-        <HeaderMobileAdmin/>
-        <TopNavbarAdmin />
-            <div className="bg-white pt-[54px] flex h-screen ">
-              <NavbarAdmin />
-              <ContentUsers2>
-                <div className="md:mt-3 lg:mt-2">{children}</div>
-              </ContentUsers2> 
-            </div>
+
+      <HeaderMobileAdmin />
+      <TopNavbarAdmin />
+        
+        <div className="bg-white m-0 flex min-h-[93vh] ">
+          <NavbarAdmin />
+          <ContentUsers2>
+            <div className="md:mt-3 lg:mt-2">{children}</div>
+          </ContentUsers2>
+          </div>
     </div>
   );
 };
