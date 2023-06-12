@@ -6,7 +6,7 @@ interface Props {
 export const Settings = ({ close }:Props) => {
   
   return (
-    <div className="box-content mx-auto md:ml-[35%] lg:ml-[40%] w-[30%] md:w-[45%] xl:max-w-[40%] h-[25rem]">
+    <div className="box-content mx-auto md:ml-[35%] lg:ml-[40%] w-[30%] md:w-[45%] xl:max-w-[40%] h-[30rem]">
       <div className="box-container relative mx-auto top-[15%] w-[100%] md:w-[40%] h-[74%] bg-white rounded-xl">
         
         <div className="flex w-full">
