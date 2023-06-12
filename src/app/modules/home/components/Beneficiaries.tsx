@@ -10,6 +10,11 @@ export const Beneficiaries = () => {
   function openModal() {setOpen(true)}
   function closeModal() {setOpen(false)}
 
+  const [isOpen2, setOpen2] = useState(false);
+  function openModal2() {setOpen2(true)}
+  function closeModal2() {setOpen2(false)}
+
+
   return (
     
     <>
@@ -17,9 +22,9 @@ export const Beneficiaries = () => {
         <Add closeAgg = {closeModal} />
       </ModalUsers>
 
-      <ModalUsers isOpen={isOpen}>
+      <ModalUsers isOpen={isOpen2}>
         
-        <EditTable closeEdit={closeModal}/>
+        <EditTable closeEdit={closeModal2}/>
 
       </ModalUsers>
       
@@ -47,7 +52,7 @@ export const Beneficiaries = () => {
               <tbody className="container mx-auto border-t">
 
                 {InfoBeneficiaries.map((elem) => (
-                  <TableBeneficiaries name={elem.name} relation={elem.relation} phone={elem.phone} typeOfAccess={elem.typeOfAccess} Email = {elem.Email} edit={openModal} />
+                  <TableBeneficiaries name={elem.name} relation={elem.relation} phone={elem.phone} typeOfAccess={elem.typeOfAccess} Email = {elem.Email} edit={openModal2} />
                 ))}  
                   
                 
