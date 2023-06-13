@@ -17,11 +17,11 @@ export const StartCards = ({ title, cantidad, Icon, text, porcentaje, signo}: Pr
 
   return (
     <>
-      <div className="col-12 md:col-6 xl:col-4 px-3 h-[100%]">
-        <div className="bg-white rounded-2xl shadow-[0_0_20px_rgba(0,0,0,0.15)] h-[100%] lg:rounded-3xl">
+      <div className="col-12 md:col-6 xl:col-4 mb-3 md: px-3 h-auto ">
+        <div className="bg-white rounded-2xl shadow-[0_0_20px_rgba(0,0,0,0.15)] h-auto lg:rounded-3xl">
           <div className="row min-h-[20%] m-0 p-0">
             <div className="col-10 m-0 p-0">
-              <h1 className="ml-5 font-bold text-main text-[1.5rem] md:text-[1rem] xl:text-[3rem]" >
+              <h1 className="ml-5 font-bold text-main text-[3vw] md:text-[1.5vw]" >
                 {title} 
                 <span className="text-gray-500 font-light">| Este mes</span>
 
@@ -29,24 +29,23 @@ export const StartCards = ({ title, cantidad, Icon, text, porcentaje, signo}: Pr
 
             </div>
           </div>
-          <div className="row m-0 p-0 pb-12">
+          <div className="row m-0 p-0 pt-3 md:pt-0 h-[67%]">
             <div className="col-12 m-0 p-0 ">
-              <div className="row m-0 p-0 ">
-                <div className="col-3 m-0 p-0">
-                  <div className="justify-center px-12 m-2 md:px-3">
+              <div className="row m-0 p-0 h-full">
+                <div className="col-3 m-0 p-0 ">
+                  <div className="relative w-full h-[100%] flex justify-center items-center overflow-hidden">
                 
-                  <div className="relative w-full h-[80%] flex justify-center items-center">
-                    <Icon className="absolute w-[100%] top-0"/>
-                  </div>
+                    <Icon className="absolute w-[70%] top-1 md:top-0"/>
+                  
 
                   </div>
                 </div>
-                <div className="col-9 m-0 p-0 mb-3 bg-[red]">
-                  <h1 className={` ${text} font-bold mt-3  text-base xl:text-7xl`}>{cantidad}</h1>
+                <div className="col-6 md:col-9 m-0 p-0 mb-2 md:mb-7">
+                  <h1 className={` ${text} font-bold text-[7vw] md:text-[2vw]`}>{cantidad}</h1>
                   <div className="flex flex-wrap">
-                  <h2 className={`${tex} font-bold pt-2 xl:pt-5 `}>{porcentaje}%</h2>
-                  <h2 className="text-gray-300 font-light pt-2 xl:pt-5">{opt}</h2>
-                  </div>
+                  <h2 className={`${tex} font-bold text-[5vw] md:text-[1vw]`}>{porcentaje}%</h2>
+                  <h2 className="text-gray-500 font-light text-[5vw] md:text-[1vw]">{opt}</h2>
+                </div>
                 </div>
               </div>
             </div>
