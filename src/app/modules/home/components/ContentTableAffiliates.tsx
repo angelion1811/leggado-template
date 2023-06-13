@@ -1,11 +1,13 @@
+/* eslint-disable @typescript-eslint/ban-types */
 interface prop { 
   ID: number;
   Name: string;
   Register: number;
   Link: string;
   Redirection: string;
+  edit: Function;
 }
-export const ContentTableAffiliates = ({ID, Name, Register, Link, Redirection} : prop) => {
+export const ContentTableAffiliates = ({ID, Name, Register, Link, Redirection, edit} : prop) => {
   
   return (
     
@@ -16,7 +18,8 @@ export const ContentTableAffiliates = ({ID, Name, Register, Link, Redirection} :
       <td className="px-2 h-[5] text-xs lg:text-sm text-center">{Link}</td>
       <td className="px-2 h-[5] text-xs lg:text-sm text-center">{Redirection}</td>
       <td className="px-2 h-[5] text-xs lg:text-sm text-center text-white w-[10%] h-px">
-        <button className="bg-main rounded-md px-0.1 lg:px-5 lg:py-0.1">Editar</button>
+        <button className="bg-main rounded-md px-0.1 lg:px-5 lg:py-0.1"
+        onClick={()=>edit()}>Editar</button>
       </td>
     </tr>
     

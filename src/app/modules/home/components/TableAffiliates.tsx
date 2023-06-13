@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/ban-types */
 import { InfoAffiliates } from "../../../data/InfoAffiliates";
 import { ContentTableAffiliates } from "./ContentTableAffiliates";
 import { SetStateAction, useState } from "react"
@@ -5,9 +6,10 @@ import { SetStateAction, useState } from "react"
 interface prop {
   cant: string;
   search: string;
+  edit: Function;
 }
 
-export const TableAffiliates = ({cant, search}: prop ) => {
+export const TableAffiliates = ({cant, search, edit}: prop ) => {
   
   const [CurrentPage, setCurrenPage] = useState(1)
   const recordsPerPage = parseInt(cant);
@@ -40,7 +42,7 @@ export const TableAffiliates = ({cant, search}: prop ) => {
               <tbody className="container mx-auto border-t">
 
                 {records.filter(info=> info.Name.toLocaleLowerCase().includes(search)).map( elem => (
-                  <ContentTableAffiliates ID={elem.ID} Name={elem.Name} Register={elem.Register} Link={elem.Link} Redirection=  {elem.Redirection} />
+                  <ContentTableAffiliates ID={elem.ID} Name={elem.Name} Register={elem.Register} Link={elem.Link} Redirection=  {elem.Redirection} edit={edit}/>
                 ))
                 }
               </tbody>
