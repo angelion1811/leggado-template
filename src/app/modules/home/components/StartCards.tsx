@@ -35,7 +35,10 @@ export const StartCards = ({ title, cantidad, Icon, text, porcentaje, signo}: Pr
                 <div className="col-3 m-0 p-0">
                   <div className="justify-center px-12 m-2 md:px-3">
                 
- 
+                  <div className="relative w-full h-[80%] flex justify-center items-center">
+                    <Icon className="absolute w-[100%] top-0"/>
+                  </div>
+
                   </div>
                 </div>
                 <div className="col-9 m-0 p-0 mb-3 bg-[red]">
