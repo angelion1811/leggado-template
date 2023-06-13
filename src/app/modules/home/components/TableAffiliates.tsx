@@ -28,13 +28,12 @@ export const TableAffiliates = ({cant, search}: prop ) => {
               
               <thead className="">
                 <tr>
-                  <th className="px-2 text-xs w-[5%] lg:text-base font-bold text-main ">ID</th>
-                  <th className="px-2 text-xs w-[15%] lg:text-base font-bold text-main">Nombre</th>
-                  <th className="px-2 text-xs w-[10%] lg:text-base font-bold text-main">Registros</th>
-                  <th className="px-2 text-xs lg:text-base font-bold text-main">Enlace</th>
-                  <th className="px-2 text-xs lg:text-base font-bold text-main">Redireccion</th>
-                  <th className="px-2 text-xs w-[10%]  lg:text-base font-bold text-main">Opciones</th>
-              
+                  <th className="px-2 text-xs w-[5%] lg:text-lg font-bold text-main ">ID</th>
+                  <th className="px-2 text-xs w-[15%] lg:text-lg font-bold text-main">Nombre</th>
+                  <th className="px-2 text-xs w-[10%] lg:text-lg font-bold text-main">Registros</th>
+                  <th className="px-2 text-xs lg:text-lg font-bold text-main">Enlace</th>
+                  <th className="px-2 text-xs lg:text-lg font-bold text-main">Redireccion</th>
+                  <th className="px-2 text-xs w-[10%]  lg:text-lg font-bold text-main">Opciones</th>
                 </tr>
               </thead>
 

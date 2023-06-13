@@ -12,10 +12,10 @@ export const Affiliates = () => {
         
         <div className="bg-white rounded-3xl drop-shadow-2xl bg-white ">
           <div className=" pt-3 flex flex-wrap justify-between">
-            <h1 className="ml-10 text-2xl font-bold text-main">Afiliados</h1>
+            <h1 className="ml-10 text-base xl:text-2xl font-bold text-main">Afiliados</h1>
             <button className="w-20 mr-10 bg-main rounded-xl text-white text-lg">Añadir +</button>
           </div>
-
+          
           <div className="mt-3 mx-5 flex flex-wrap justify-between">
             <div className="flex">
               <label className="text-main text-base">Mostar</label>

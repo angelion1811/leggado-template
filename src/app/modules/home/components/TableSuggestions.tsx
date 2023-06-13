@@ -28,11 +28,11 @@ export const TableSuggestions = ({cant, search}: prop ) => {
               
               <thead>
                 <tr>
-                  <th className="text-xs w-[10%] lg:text-base font-bold text-main ">ID</th>
-                  <th className="text-xs w-[15%] lg:text-base font-bold text-main">Usuarios</th>
-                  <th className="text-xs w-[10%] lg:text-base font-bold text-main">Fecha</th>
-                  <th className="text-xs w-[10%] lg:text-base font-bold text-main">Hora</th>
-                  <th className="text-xs w-[55%] lg:text-base font-bold text-main">Sugerencias</th>
+                  <th className="text-xs w-[10%] lg:text-lg font-bold text-main ">ID</th>
+                  <th className="text-xs w-[15%] lg:text-lg font-bold text-main">Usuarios</th>
+                  <th className="text-xs w-[10%] lg:text-lg font-bold text-main">Fecha</th>
+                  <th className="text-xs w-[10%] lg:text-lg font-bold text-main">Hora</th>
+                  <th className="text-xs w-[55%] lg:text-lg font-bold text-main">Sugerencias</th>
               
                 </tr>
               </thead>

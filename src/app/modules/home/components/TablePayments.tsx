@@ -28,13 +28,13 @@ export const TablePayments = ({cant, search}: prop ) => {
               
               <thead>
                 <tr>
-                  <th className="px-2 text-xs  lg:text-base font-bold text-main ">ID</th>
-                  <th className="px-2 text-xs  lg:text-base font-bold text-main">Usuarios</th>
-                  <th className="px-2 text-xs  lg:text-base font-bold text-main">Fecha</th>
-                  <th className="px-2 text-xs  lg:text-base font-bold text-main">Hora</th>
-                  <th className="px-2 text-xs  lg:text-base font-bold text-main">Metodo</th>
-                  <th className="px-2 text-xs  lg:text-base font-bold text-main">factura</th>
-                  <th className="px-2 text-xs  lg:text-base font-bold text-main">Opciones</th>
+                  <th className="px-2 text-xs  lg:text-lg font-bold text-main ">ID</th>
+                  <th className="px-2 text-xs  lg:text-lg font-bold text-main">Usuarios</th>
+                  <th className="px-2 text-xs  lg:text-lg font-bold text-main">Fecha</th>
+                  <th className="px-2 text-xs  lg:text-lg font-bold text-main">Hora</th>
+                  <th className="px-2 text-xs  lg:text-lg font-bold text-main">Metodo</th>
+                  <th className="px-2 text-xs  lg:text-lg font-bold text-main">factura</th>
+                  <th className="px-2 text-xs  lg:text-lg font-bold text-main">Opciones</th>
               
                 </tr>
               </thead>

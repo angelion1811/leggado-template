@@ -12,7 +12,7 @@ export const Users = () => {
         
         <div className="bg-white rounded-3xl drop-shadow-2xl bg-white ">
           <div className="mb-5 pt-3 flex flex-wrap justify-between">
-            <h1 className="ml-10 text-2xl font-bold text-main">Usuarios</h1>
+            <h1 className="ml-10 text-base xl:text-2xl font-bold text-main">Usuarios</h1>
             
             <div className="w-full flex justify-between">
               <button className="w-36 md:w-52 md:mr-1 bg-main rounded-xl text-white text-sm md:text-lg">Ver fe de vida caducada</button>

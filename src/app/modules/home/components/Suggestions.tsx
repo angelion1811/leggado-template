@@ -12,7 +12,7 @@ export const Suggestions = () => {
         
         <div className="bg-white rounded-3xl drop-shadow-2xl">
           <div className="mb-5 pt-3 flex flex-wrap justify-between">
-            <h1 className="ml-10 text-2xl font-bold text-main">Sugerencias</h1>
+            <h1 className="ml-10 text-base xl:text-2xl font-bold text-main">Sugerencias</h1>
           </div>
 
           <div className=" mt-3 mx-5 flex flex-wrap justify-between">

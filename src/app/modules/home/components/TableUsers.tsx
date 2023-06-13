@@ -28,14 +28,14 @@ export const TableUsers = ({cant, search}: prop ) => {
               
               <thead>
                 <tr>
-                  <th className="px-2 text-xs w-[5%] lg:text-base font-bold text-main ">ID</th>
-                  <th className="px-2 text-xs w-[15%] lg:text-base font-bold text-main">Nombre</th>
-                  <th className="px-2 text-xs w-[10%] lg:text-base font-bold text-main">Registros</th>
-                  <th className="px-2 text-xs lg:text-base font-bold text-main">Correo electronico</th>
-                  <th className="px-2 text-xs w-[10%] lg:text-base font-bold text-main">Suscripción</th>
-                  <th className="px-2 text-xs w-[10%]  lg:text-base font-bold text-main">afiliado</th>
-                  <th className="px-2 text-xs w-[10%]  lg:text-base font-bold text-main">fe de vida</th>
-                  <th className="px-2 text-xs w-[10%]  lg:text-base font-bold text-main">Opciones</th>
+                  <th className="px-2 text-xs w-[5%] lg:text-lg font-bold text-main ">ID</th>
+                  <th className="px-2 text-xs w-[15%] lg:text-lg font-bold text-main">Nombre</th>
+                  <th className="px-2 text-xs w-[10%] lg:text-lg font-bold text-main">Registros</th>
+                  <th className="px-2 text-xs lg:text-lg font-bold text-main">Correo electronico</th>
+                  <th className="px-2 text-xs w-[10%] lg:text-lg font-bold text-main">Suscripción</th>
+                  <th className="px-2 text-xs w-[10%]  lg:text-lg font-bold text-main">afiliado</th>
+                  <th className="px-2 text-xs w-[10%]  lg:text-lg font-bold text-main">fe de vida</th>
+                  <th className="px-2 text-xs w-[10%]  lg:text-lg font-bold text-main">Opciones</th>
               
                 </tr>
               </thead>
