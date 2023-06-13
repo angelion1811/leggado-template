@@ -10,12 +10,12 @@ export const ContentTableAffiliates = ({ID, Name, Register, Link, Redirection} :
   return (
     
     <tr className="border-t border-main">
-      <td className="h-[5] text-xs lg:text-sm text-center">{ID}</td>
-      <td className="h-[5] text-xs lg:text-sm text-center">{Name}</td>
-      <td className="h-[5] text-xs lg:text-sm text-center">{Register}</td>
-      <td className="h-[5] text-xs lg:text-sm text-center">{Link}</td>
-      <td className="h-[5] text-xs lg:text-sm text-center">{Redirection}</td>
-      <td className="h-[5] text-xs lg:text-sm text-center text-white w-[10%] h-px">
+      <td className="px-2 h-[5] text-xs lg:text-sm text-center">{ID}</td>
+      <td className="px-2 h-[5] text-xs lg:text-sm text-center">{Name}</td>
+      <td className="px-2 h-[5] text-xs lg:text-sm text-center">{Register}</td>
+      <td className="px-2 h-[5] text-xs lg:text-sm text-center">{Link}</td>
+      <td className="px-2 h-[5] text-xs lg:text-sm text-center">{Redirection}</td>
+      <td className="px-2 h-[5] text-xs lg:text-sm text-center text-white w-[10%] h-px">
         <button className="bg-main rounded-md px-0.1 lg:px-5 lg:py-0.1">Editar</button>
       </td>
     </tr>

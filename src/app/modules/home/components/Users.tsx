@@ -14,9 +14,9 @@ export const Users = () => {
           <div className="mb-5 pt-3 flex flex-wrap justify-between">
             <h1 className="ml-10 text-2xl font-bold text-main">Usuarios</h1>
             
-            <div className="flex">
-              <button className="w-52 mr-1 bg-main rounded-xl text-white text-lg">Ver fe de vida caducada</button>
-              <button className="w-20 mr-10 bg-main rounded-xl text-white text-lg">Añadir +</button>
+            <div className="w-full flex justify-between">
+              <button className="w-36 md:w-52 md:mr-1 bg-main rounded-xl text-white text-sm md:text-lg">Ver fe de vida caducada</button>
+              <button className="w-16 md:w-20 md:mr-10 bg-main rounded-xl text-white text-sm md:text-lg">Añadir +</button>
             </div>
           </div>
 

@@ -23,30 +23,32 @@ export const TablePayments = ({cant, search}: prop ) => {
     <section className="m-0 px-3 h-full">
         
         <div className="relative h-[90%] ">
-          <table className="mt-8 w-full h-auto table-fixed">
-            
-            <thead>
-              <tr>
-                <th className="text-xs  lg:text-base font-bold text-main ">ID</th>
-                <th className="text-xs  lg:text-base font-bold text-main">Usuarios</th>
-                <th className="text-xs  lg:text-base font-bold text-main">Fecha</th>
-                <th className="text-xs  lg:text-base font-bold text-main">Hora</th>
-                <th className="text-xs  lg:text-base font-bold text-main">Metodo</th>
-                <th className="text-xs  lg:text-base font-bold text-main">factura</th>
-                <th className="text-xs  lg:text-base font-bold text-main">Opciones</th>
-            
-              </tr>
-            </thead>
+          <div className="max-h-[310px] overflow-auto">
+            <table className="mt-8 md:w-full h-auto table-fixed">
+              
+              <thead>
+                <tr>
+                  <th className="px-2 text-xs  lg:text-base font-bold text-main ">ID</th>
+                  <th className="px-2 text-xs  lg:text-base font-bold text-main">Usuarios</th>
+                  <th className="px-2 text-xs  lg:text-base font-bold text-main">Fecha</th>
+                  <th className="px-2 text-xs  lg:text-base font-bold text-main">Hora</th>
+                  <th className="px-2 text-xs  lg:text-base font-bold text-main">Metodo</th>
+                  <th className="px-2 text-xs  lg:text-base font-bold text-main">factura</th>
+                  <th className="px-2 text-xs  lg:text-base font-bold text-main">Opciones</th>
+              
+                </tr>
+              </thead>
 
-            <tbody className="container mx-auto border-t">
+              <tbody className="container mx-auto border-t">
 
-              {records.filter(info=> info.Name.toLocaleLowerCase().includes(search)).map( elem => (
-                <ContentTablePayments ID={elem.ID} Name={elem.Name} Date={elem.Date} Hours={elem.Hours} Method={elem.Method} invoice={elem.invoice} />
-              ))
-              }
-            </tbody>
+                {records.filter(info=> info.Name.toLocaleLowerCase().includes(search)).map( elem => (
+                  <ContentTablePayments ID={elem.ID} Name={elem.Name} Date={elem.Date} Hours={elem.Hours} Method={elem.Method} invoice={elem.invoice} />
+                ))
+                }
+              </tbody>
 
-          </table>
+            </table>
+          </div>
 
           <nav className="box-container w-full h-[5%]  absolute bottom-10 flex justify-between text-main">
             <h1>Mostrando {firstIndex+1}-{lastIndex > InfoPayments.length ? `${InfoPayments.length}` : `${lastIndex}`} de {InfoPayments.length}</h1>

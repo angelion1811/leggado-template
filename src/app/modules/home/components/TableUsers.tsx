@@ -23,31 +23,33 @@ export const TableUsers = ({cant, search}: prop ) => {
     <section className="m-0 px-3  h-full">
         
         <div className="relative h-[90%] ">
-          <table className="mt-8 w-full h-auto table-fixed">
-            
-            <thead>
-              <tr>
-                <th className="text-xs w-[5%] lg:text-base font-bold text-main ">ID</th>
-                <th className="text-xs w-[15%] lg:text-base font-bold text-main">Nombre</th>
-                <th className="text-xs w-[10%] lg:text-base font-bold text-main">Registros</th>
-                <th className="text-xs lg:text-base font-bold text-main">Correo electronico</th>
-                <th className="text-xs w-[10%] lg:text-base font-bold text-main">Suscripción</th>
-                <th className="text-xs w-[10%]  lg:text-base font-bold text-main">afiliado</th>
-                <th className="text-xs w-[10%]  lg:text-base font-bold text-main">fe de vida</th>
-                <th className="text-xs w-[10%]  lg:text-base font-bold text-main">Opciones</th>
-            
-              </tr>
-            </thead>
+          <div className="max-h-[310px] overflow-auto">
+            <table className="mt-8 md:w-full h-auto table-fixed">
+              
+              <thead>
+                <tr>
+                  <th className="px-2 text-xs w-[5%] lg:text-base font-bold text-main ">ID</th>
+                  <th className="px-2 text-xs w-[15%] lg:text-base font-bold text-main">Nombre</th>
+                  <th className="px-2 text-xs w-[10%] lg:text-base font-bold text-main">Registros</th>
+                  <th className="px-2 text-xs lg:text-base font-bold text-main">Correo electronico</th>
+                  <th className="px-2 text-xs w-[10%] lg:text-base font-bold text-main">Suscripción</th>
+                  <th className="px-2 text-xs w-[10%]  lg:text-base font-bold text-main">afiliado</th>
+                  <th className="px-2 text-xs w-[10%]  lg:text-base font-bold text-main">fe de vida</th>
+                  <th className="px-2 text-xs w-[10%]  lg:text-base font-bold text-main">Opciones</th>
+              
+                </tr>
+              </thead>
 
-            <tbody className="container mx-auto border-t">
+              <tbody className="container mx-auto border-t">
 
-              {records.filter(info=> info.Name.toLocaleLowerCase().includes(search)).map( elem => (
-                <ContentTableUsers ID={elem.ID} Name={elem.Name} Register={elem.Register} Email={elem.Email} Subscription={elem.Subscription} Affiliate={elem.affiliate} Faith_of_life={elem.faith_of_life}  />
-              ))
-              }
-            </tbody>
+                {records.filter(info=> info.Name.toLocaleLowerCase().includes(search)).map( elem => (
+                  <ContentTableUsers ID={elem.ID} Name={elem.Name} Register={elem.Register} Email={elem.Email} Subscription={elem.Subscription} Affiliate={elem.affiliate} Faith_of_life={elem.faith_of_life}  />
+                ))
+                }
+              </tbody>
 
-          </table>
+            </table>
+          </div>
 
           <nav className="box-container w-full h-[5%]  absolute bottom-10 flex justify-between text-main">
             <h1>Mostrando {firstIndex+1}-{lastIndex > InfoUsers.length ? `${InfoUsers.length}` : `${lastIndex}`} de {InfoUsers.length}</h1>

@@ -22,30 +22,32 @@ export const TableAffiliates = ({cant, search}: prop ) => {
     
     <section className="m-0 px-3 h-full">
         
-        <div className="relative h-[90%] ">
-          <table className="mt-8 w-full h-auto table-fixed">
-            
-            <thead>
-              <tr>
-                <th className="text-xs w-[5%] lg:text-base font-bold text-main ">ID</th>
-                <th className="text-xs w-[15%] lg:text-base font-bold text-main">Nombre</th>
-                <th className="text-xs w-[10%] lg:text-base font-bold text-main">Registros</th>
-                <th className="text-xs lg:text-base font-bold text-main">Enlace</th>
-                <th className="text-xs lg:text-base font-bold text-main">Redireccion</th>
-                <th className="text-xs w-[10%]  lg:text-base font-bold text-main">Opciones</th>
-            
-              </tr>
-            </thead>
+        <div className="relative h-[90%]">
+          <div className="max-h-[310px] overflow-auto">
+            <table className="mt-8 md:w-full h-auto table-fixed">
+              
+              <thead className="">
+                <tr>
+                  <th className="px-2 text-xs w-[5%] lg:text-base font-bold text-main ">ID</th>
+                  <th className="px-2 text-xs w-[15%] lg:text-base font-bold text-main">Nombre</th>
+                  <th className="px-2 text-xs w-[10%] lg:text-base font-bold text-main">Registros</th>
+                  <th className="px-2 text-xs lg:text-base font-bold text-main">Enlace</th>
+                  <th className="px-2 text-xs lg:text-base font-bold text-main">Redireccion</th>
+                  <th className="px-2 text-xs w-[10%]  lg:text-base font-bold text-main">Opciones</th>
+              
+                </tr>
+              </thead>
 
-            <tbody className="container mx-auto border-t">
+              <tbody className="container mx-auto border-t">
 
-              {records.filter(info=> info.Name.toLocaleLowerCase().includes(search)).map( elem => (
-                <ContentTableAffiliates ID={elem.ID} Name={elem.Name} Register={elem.Register} Link={elem.Link} Redirection=  {elem.Redirection} />
-              ))
-              }
-            </tbody>
+                {records.filter(info=> info.Name.toLocaleLowerCase().includes(search)).map( elem => (
+                  <ContentTableAffiliates ID={elem.ID} Name={elem.Name} Register={elem.Register} Link={elem.Link} Redirection=  {elem.Redirection} />
+                ))
+                }
+              </tbody>
 
-          </table>
+            </table>
+          </div>
 
           <nav className="box-container w-[100%] h-[5%]  absolute bottom-10 flex justify-between text-main">
             <h1>Mostrando {firstIndex+1}-{lastIndex > InfoAffiliates.length ? `${InfoAffiliates.length}` : `${lastIndex}`} de {InfoAffiliates.length}</h1>
