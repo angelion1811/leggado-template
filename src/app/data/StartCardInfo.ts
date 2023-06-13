@@ -1,6 +1,6 @@
-import { ReactComponent as USUARIOS } from '../../assets/media/svg/ADMIN Y SUPERADMIN/USUARIOS..svg'
-import { ReactComponent as PAGOS } from '../../assets/media/svg/ADMIN Y SUPERADMIN/PAGOS..svg'
-import { ReactComponent as AFILIADOS } from '../../assets/media/svg/ADMIN Y SUPERADMIN/AFILIADOS..svg'
+import { ReactComponent as USUARIOS } from '../../assets/media/svg/ADMIN Y SUPERADMIN/USUARIOS2.svg'
+import { ReactComponent as PAGOS } from '../../assets/media/svg/ADMIN Y SUPERADMIN/PAGOS2.svg'
+import { ReactComponent as AFILIADOS } from '../../assets/media/svg/ADMIN Y SUPERADMIN/AFILIADOS2.svg'
 
 export const StartCardInfo = {
   first: [

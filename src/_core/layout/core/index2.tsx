@@ -25,7 +25,7 @@ export const LayoutAdmin = ({ children }: Props) => {
         <div className="bg-white m-0 flex min-h-[93vh] ">
           <NavbarAdmin />
           <ContentUsers2>
-            <div className="md:mt-3 lg:mt-2">{children}</div>
+           {children}
           </ContentUsers2>
           </div>
     </div>

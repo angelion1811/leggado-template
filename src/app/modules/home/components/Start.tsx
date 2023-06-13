@@ -7,30 +7,29 @@ export const Start = () => {
   return (
     
     
-    <section className="mx-auto rounded-3xl w-[100%]">
-
-      <div className="p-2 pl-7">
-        <h1 className="text-lg sm:text-xl font-bold font-sans text-main">ESTADISTÍCAS</h1>
+    <section className="colum h-[100%] bg-[red]">
+      <div className="bg-[orange] h-[5%]">
+        <h1>ti</h1>
       </div>
-      <div className="row row flex justify-center">
-          <div className="col-11">
-                <div className="row flex justify-around">
-              
-                    {StartCardInfo.first.map((elem) => (
-                      <StartCards title={elem.title} Icon={elem.Icon} cantidad ={elem.cantidad} text={elem.text} porcentaje={elem.porcentaje} signo={elem.signo} />
-                    ))}
-              
-            </div>
-          </div>
-          <div className="col-11 p-3">
-            <div className="row flex justify-center">
-              <TableStart/>          
-            </div>
-          </div>
+      <div className="row m-0 p-2 bg-[yellow] justify-around sm:h-[20%]">
+        {StartCardInfo.first.map((elem, index) => (
+          <StartCards 
+          key={`StartCardInfo-${index}`}
+          title={elem.title} 
+          Icon={elem.Icon} 
+          cantidad={elem.cantidad} 
+          text={elem.text}
+          porcentaje={elem.porcentaje}
+          signo={elem.signo} />
+        ))}
+        
+
       </div>
-     
-
-
+      <div className="row m-0 p-2 min-h-[70%] bg-[green] justify-center items-center">
+        <div className="bg-[red] p-2">
+          asdfasd
+        </div>
+      </div>
     </section>
       
   );
