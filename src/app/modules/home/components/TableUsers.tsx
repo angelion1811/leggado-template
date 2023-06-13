@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/ban-types */
 import { InfoUsers } from "../../../data/InfoUsers";
 import { ContentTableUsers } from "./ContentTableUsers";
 import { SetStateAction, useState } from "react"
@@ -5,9 +6,11 @@ import { SetStateAction, useState } from "react"
 interface prop {
   cant: string;
   search: string;
+  edit: Function;
 }
 
-export const TableUsers = ({cant, search}: prop ) => {
+
+export const TableUsers = ({cant, search, edit}: prop ) => {
   
   const [CurrentPage, setCurrenPage] = useState(1)
   const recordsPerPage = parseInt(cant);
@@ -43,7 +46,7 @@ export const TableUsers = ({cant, search}: prop ) => {
               <tbody className="container mx-auto border-t">
 
                 {records.filter(info=> info.Name.toLocaleLowerCase().includes(search)).map( elem => (
-                  <ContentTableUsers ID={elem.ID} Name={elem.Name} Register={elem.Register} Email={elem.Email} Subscription={elem.Subscription} Affiliate={elem.affiliate} Faith_of_life={elem.faith_of_life}  />
+                  <ContentTableUsers ID={elem.ID} Name={elem.Name} Register={elem.Register} Email={elem.Email} Subscription={elem.Subscription} Affiliate={elem.affiliate} Faith_of_life={elem.faith_of_life} edit={edit} />
                 ))
                 }
               </tbody>
