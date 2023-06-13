@@ -7,11 +7,16 @@ export const CardSettings2 = () => {
   return (
     
       <button className="mt-3 box-container w-[100%] h-[95%] relative bg-white rounded-3xl shadow-[0_0_20px_rgba(0,0,0,0.15)] active:bg-blue-300">
-          <h1 className="box-container md:h-[15%] absolute inset-x-14 top-3 text-main text-base md:text-xl font-bold text-center" >Cambiar método 
+        <div className="flex flex-col h-full">
+          <div className="h-[20%]">
+          <h1 className="pt-2 text-main text-base md:text-2xl font-bold" >Cambiar método 
           de pago</h1>
-          <div className="box-container w-[43%] md:h-14 absolute inset-x-[30%] top-24 justify-self-center">
-            <Icon />
           </div>
+          <div className="relative w-full h-[80%] flex justify-center items-center">
+            
+              <Icon className="absolute w-[50%]"/>
+          </div>
+        </div>
       </button>  
   );
 }
