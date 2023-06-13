@@ -4,7 +4,7 @@ import { SidebarOption } from "../../data/sidebar";
 interface Props {
   item: SidebarOption;
 }
-const active = true;
+const active = false;
 export const MenuNavbar = ({ item }: Props) => {
   const { Icon, title, url } = item;
   return (
@@ -13,8 +13,8 @@ export const MenuNavbar = ({ item }: Props) => {
         to={url}
         className={({ isActive }) => `side-menu text-xl ${isActive ? 'side-menu--active' : 'tooltipstered'} `}
       >
-        <div className="side-menu__icon">
-          <Icon stroke={active ? 'black' : 'white'} />
+        <div className="side-menu__icon bg-[red]">
+          <Icon  className={`w-4 ${active ? "" :"fill-black"}`} />
         </div>
         <div className="side-menu__title">
           {title}

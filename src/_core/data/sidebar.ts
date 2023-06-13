@@ -1,10 +1,14 @@
-import { IconType } from 'react-icons';
-import { MdDashboard} from 'react-icons/md'
+
+import { ReactComponent as Inicio } from '../../assets/media/svg/DASHBOARD USUARIO/inicio.svg'
+import { ReactComponent as Beneficiarios } from '../../assets/media/svg/DASHBOARD USUARIO/usuarioAgg.svg'
+import { ReactComponent as Bienes } from '../../assets/media/svg/DASHBOARD USUARIO/bienes.svg'
+import { ReactComponent as Fe } from '../../assets/media/svg/DASHBOARD USUARIO/corazon.svg'
+
 
 export interface SidebarOption {
   id: number;
   title: string;
-  Icon: IconType;
+  Icon: any;
   url: string;
 }
 
@@ -13,24 +17,24 @@ export const sidebarData: SidebarOption[] = [
     id: 10,
     title: "Resumen",
     url: "/dashboard/summary",
-    Icon: MdDashboard,
+    Icon: Inicio,
   },
   {
     id: 20,
     title: "Beneficiarios",
     url: "/dashboard/beneficiaries",
-    Icon: MdDashboard,
+    Icon: Beneficiarios,
   },
   {
     id: 30,
     title: "Bienes",
     url: "/dashboard/properties",
-    Icon: MdDashboard,
+    Icon: Bienes,
   },
   {
     id: 40,
     title: "Fe de vida",
     url: "/dashboard/faith-of-life",
-    Icon: MdDashboard,
+    Icon: Fe,
   },
 ];

@@ -16,7 +16,7 @@ export const Summary = () => {
           <div className="box-container mx-auto row flex justify-center">
 
             {SummaryCardInfo.first.map((elem) => (
-              <SummaryCards title={elem.title} Icon={elem.Icon} cantidad={elem.cantidad} bg={elem.bg} text={elem.text}/>
+              <SummaryCards title={elem.title} Icon={elem.Icon} cantidad={elem.cantidad} text={elem.text}/>
             ))}
 
           </div>
