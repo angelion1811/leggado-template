@@ -16,7 +16,7 @@ export const SummaryCards = ({ title, cantidad, Icon, bg, text }: Props) => {
             <h1 className="text-base lg:text-xl font-sans font-bold text-center">{title}</h1>
 
             <div className={`container mx-auto w-[4rem] h-[4rem] ${bg} rounded-full text-center`}>
-              <Icon class="fill-white" />
+              <Icon class="" />
             </div>
             <h1 className={`text-base lg:text-xl font-sans font-bold text-center ${text} `}>{cantidad}</h1>
 

@@ -1,25 +1,25 @@
-import { ReactComponent as Logo } from '../../assets/media/svg/Manos.svg'
+import { ReactComponent as Bienes } from '../../assets/media/svg/DASHBOARD USUARIO/housecheck.svg'
+import { ReactComponent as Euro } from '../../assets/media/svg/ADMIN Y SUPERADMIN/PAGOS2.svg'
+import { ReactComponent as Beneficiarios } from '../../assets/media/svg/DASHBOARD USUARIO/House.svg'
+
 export const SummaryCardInfo = {
   first: [
     {
       title: "TOTAL BIENES",
-      Icon: Logo,
+      Icon: Bienes,
       cantidad: "35 Bienes",
-      bg: "bg-[#312976]",
       text: "text-[#312976]"
     },
     {
       title: "VALOR DE BIENES",
-      Icon: Logo,
+      Icon: Euro,
       cantidad: "€1,520",
-      bg: "bg-[#4B9E65]",
       text: "text-[#4B9E65]"
     },
     {
       title: "BENEFICIARIOS",
-      Icon: Logo,
+      Icon: Beneficiarios,
       cantidad: "5 Beneficiarios",
-      bg: "bg-[#F1A300]",
       text: "text-[#F1A300]"
     },
   ]
