@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/ban-types */
 import { InfoPayments } from "../../../data/InfoPayments";
 import { ContentTablePayments } from "./ContentTablePayments";
 import { SetStateAction, useState } from "react"
@@ -5,9 +6,10 @@ import { SetStateAction, useState } from "react"
 interface prop {
   cant: string;
   search: string;
+  edit: Function;
 }
 
-export const TablePayments = ({cant, search}: prop ) => {
+export const TablePayments = ({cant, search, edit}: prop ) => {
   
   const [CurrentPage, setCurrenPage] = useState(1)
   const recordsPerPage = parseInt(cant);
@@ -42,7 +44,7 @@ export const TablePayments = ({cant, search}: prop ) => {
               <tbody className="container mx-auto border-t">
 
                 {records.filter(info=> info.Name.toLocaleLowerCase().includes(search)).map( elem => (
-                  <ContentTablePayments ID={elem.ID} Name={elem.Name} Date={elem.Date} Hours={elem.Hours} Method={elem.Method} invoice={elem.invoice} />
+                  <ContentTablePayments ID={elem.ID} Name={elem.Name} Date={elem.Date} Hours={elem.Hours} Method={elem.Method} invoice={elem.invoice} edit={edit} />
                 ))
                 }
               </tbody>

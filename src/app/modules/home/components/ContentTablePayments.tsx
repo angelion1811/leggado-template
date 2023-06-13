@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/ban-types */
 
 interface prop {
   ID: number;
@@ -5,9 +6,10 @@ interface prop {
   Date: string;
   Hours: string;
   Method: string;
-  invoice: boolean
+  invoice: boolean;
+  edit: Function;
 }
-export const ContentTablePayments = ({ID, Name, Date, Hours, Method, invoice} : prop) => {
+export const ContentTablePayments = ({ID, Name, Date, Hours, Method, invoice, edit} : prop) => {
   
 
 
@@ -26,7 +28,8 @@ export const ContentTablePayments = ({ID, Name, Date, Hours, Method, invoice} : 
         }
       </td>
       <td className="px-2 h-[5] text-xs lg:text-sm text-center text-white w-[10%] h-px">
-        <button className="bg-main rounded-md px-0.1 lg:px-5 lg:py-0.1">Editar</button>
+        <button className="bg-main rounded-md px-0.1 lg:px-5 lg:py-0.1"
+        onClick={()=>edit()}>Editar</button>
       </td>
     </tr>
     
