@@ -1,42 +1,121 @@
-import { CardSettings } from "./CardsSettings";
-import {  CardSettingsInfo } from "../../../data/CardSettings";
-import { CardSettings1 } from "./CardsSettings1";
-import { CardSettings2 } from "./CardsSettings2";
+import { ReactComponent as CambiarLogo } from "../../../../assets/media/svg/ADMIN Y SUPERADMIN/cambiar logo.svg"
+import { ReactComponent as Modificar} from "../../../../assets/media/svg/ADMIN Y SUPERADMIN/modificar planes.svg"
+import { ReactComponent as Colores} from "../../../../assets/media/svg/ADMIN Y SUPERADMIN/cambiar colores.svg"
+import { ReactComponent as Favicon} from "../../../../assets/media/svg/ADMIN Y SUPERADMIN/cambiar favicon.svg"
+import {ReactComponent as pago} from "../../../../assets/media/svg/ADMIN Y SUPERADMIN/metodo de pago.svg"
+import { ModalUsers } from "./modalUsers";
+import { useState } from "react";
+import { EditFavicon } from "./EditFavicon";
+
 
 export const Settings = () => {
+    const Icon1 = Modificar;
+    const Icon2 = Colores;
+    const Icon3 = CambiarLogo;
+    const Icon4 = Favicon;
+    const Icon5 = pago;
 
+    const [isOpen, setOpen] = useState(false);
+    function openModal() {setOpen(true)}
+    function closeModal() {setOpen(false)}
     return (
-
-            <div className="col lg:col-12">
-                <div className="mt-5 bg-white w-[100%] h-auto lg:h-[570px] rounded-3xl shadow-2xl text-main">
-                    <div className="p-1 pl-10">
-                        <h1 className="text-base xl:text-2xl font-bold font-sans text-main">Ajustes</h1>
+        <>
+            <ModalUsers isOpen={isOpen}>
+                <EditFavicon close={closeModal}/>
+            </ModalUsers>
+            <div className="row m-5 p-0 h-full md:h-[80%] bg-white shadow-[0_0_20px_rgba(0,0,0,0.2)]  rounded-3xl jutify-center">
+                <div className="col-12 ">
+                    <div className="-mb-5 ">
+                        <div className="p-1 pl-10">
+                            <h1 className="text-2xl xl:text-2xl font-bold font-sans text-main">Ajustes</h1>
+                        </div>
                     </div>
-                    
-                    <div className="container mx-auto mt-5 grid grid-cols-1 sm:grid-cols-3 justify-items-center gap-3 w-[97%] h-[1024PX] md:h-[490px]">
+
+                    <div className="row m-0 pt-5 min-h-[px] h-full md:h-[90%] justify-center ">
+                        
+                        <div className="col-10 md:col-3 mx-[1%]">
                             
-                            {CardSettingsInfo.first.map((elem) => (
-                                <CardSettings title={elem.title} Icon={elem.Icon} />
-                            ))}
+                            <button className="mt-3  box-container w-[100%] h-[80%] md:h-[95%] relative bg-white rounded-[2.5rem] shadow-[0_0_20px_rgba(0,0,0,0.5)] active:bg-blue-300 overflow-hidden"
+                            onClick={()=>open("/dashboard/plans")}>
+                                <div className="absolute inset-x-[10%] top-0">
+                                    <h1 className="text-[5vw] md:text-[2vw] font-bold font-sans text-main">Modificar Planes</h1>
+                                </div>
+                                <div className="box-container w-[17%] sm:w-[15%] md:w-[30%] absolute inset-x-[40%] sm:inset-x-[40%] md:inset-x-[37%] top-[35%] justify-self-center">
+                                    <Icon1/>
+                                </div>
+                            </button>
+                        </div>
+                    
+                        <div className="col-10 md:col-3 mx-[1%]">
+                            
+                            <button className="mt-3  box-container w-[100%] h-[80%] md:h-[95%] relative bg-white rounded-[2.5rem] shadow-[0_0_20px_rgba(0,0,0,0.5)] active:bg-blue-300 overflow-hidden"
+                            onClick={()=>open("/dashboard/plans")}>
+                                <div className="absolute inset-x-[10%] top-0">
+                                    <h1 className="text-[5vw] md:text-[2vw] font-bold font-sans text-main">Cambiar Colores</h1>
+                                </div>
+                                <div className="box-container w-[17%] sm:w-[15%] md:w-[30%] absolute inset-x-[40%] sm:inset-x-[40%] md:inset-x-[37%] top-[35%] justify-self-center">
+                                    <Icon2/>
+                                </div>
+                            </button>
+                        </div>
 
-                            <CardSettings1 />
+                        <div className="col-10 md:col-3 mx-[1%]">
+                            
+                            <button className="mt-3  box-container w-[100%] h-[80%] md:h-[95%] relative bg-white rounded-[2.5rem] shadow-[0_0_20px_rgba(0,0,0,0.5)] active:bg-blue-300 overflow-hidden"
+                            onClick={()=>open("/dashboard/plans")}>
+                                <div className="box-container w-[27%] sm:w-[22%] md:w-[70%] md:h-14 absolute inset-x-[38%] sm:inset-x-[39%] md:inset-x-[20%] top-3 justify-self-center">
+                                    <Icon3/>
+                                </div>
+                            </button>
+                        </div>
 
-                            <CardSettings2 />
+                        <div className="col-10 md:col-3 mx-[1%]">
+                            
+                            <button className="mt-3  box-container w-[100%] h-[80%] md:h-[95%] relative bg-white rounded-[2.5rem] shadow-[0_0_20px_rgba(0,0,0,0.5)] active:bg-blue-300 overflow-hidden"
+                            onClick={()=>open("/dashboard/plans")}>
+                                <div className="absolute inset-x-[10%] top-0">
+                                    <h1 className="text-[5vw] md:text-[2vw] font-bold font-sans text-main">Cambiar Favicon</h1>
+                                </div>
+                                <div className="box-container w-[17%] sm:w-[15%] md:w-[30%] absolute inset-x-[40%] sm:inset-x-[40%] md:inset-x-[37%] top-[35%] justify-self-center">
+                                    <Icon4/>
+                                </div>
+                            </button>
+                        </div>
 
+                        <div className="col-10 md:col-3 mx-[1%]">
+                            
+                            <button className="mt-3  box-container w-[100%] h-[80%] md:h-[95%] relative bg-white rounded-[2.5rem] shadow-[0_0_20px_rgba(0,0,0,0.5)] active:bg-blue-300 overflow-hidden"
+                            onClick={()=>open("/dashboard/plans")}>
+                                <div className="absolute inset-x-[10%] top-0">
+                                    <h1 className="text-[4vw] md:text-[1.5vw] font-bold font-sans text-main">Cambiar método de pago</h1>
+                                </div>
+                                <div className="box-container w-[32%] sm:w-[27%] md:w-[50%] absolute inset-x-[39%] sm:inset-x-[39%] md:inset-x-[30%] top-[35%] justify-self-center">
+                                    <Icon5/>
+                                </div>
+                            </button>
+                        </div>
+
+                        <div className="col-10 md:col-3 mx-[1%] invisible">
+                            
+                            <button className="mt-3  box-container w-[100%] h-[80%] md:h-[95%] relative bg-white rounded-[2.5rem] shadow-[0_0_20px_rgba(0,0,0,0.5)] active:bg-blue-300 overflow-hidden"
+                            onClick={()=>open("/dashboard/plans")}>
+                                <div className="absolute inset-x-[10%] top-0">
+                                    <h1 className="text-[5vw] md:text-[2vw] font-bold font-sans text-main">Modificar Planes</h1>
+                                </div>
+                                <div className="box-container w-[17%] sm:w-[1%] md:w-[30%] absolute inset-x-[40%] sm:inset-x-[40%] md:inset-x-[37%] top-[35%] justify-self-center">
+                                    <Icon1/>
+                                </div>
+                            </button>
+                        </div>
 
                     </div>
-
-
                 </div>
             </div>
-  )
+
+
+        </>
+    )
 };
-
-
-
-
-
-
 
 
 
