@@ -13,7 +13,7 @@ export const MenuNavbar = ({ item }: Props) => {
         to={url}
         className={({ isActive }) => `side-menu text-xl ${isActive ? 'side-menu--active' : 'tooltipstered'} `}
       >
-        <div className="side-menu__icon bg-[red]">
+        <div className="side-menu__icon">
           <Icon  className={`w-4 ${active ? "" :"fill-black"}`} />
         </div>
         <div className="side-menu__title">
