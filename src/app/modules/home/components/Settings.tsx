@@ -6,6 +6,7 @@ import {ReactComponent as pago} from "../../../../assets/media/svg/ADMIN Y SUPER
 import { ModalUsers } from "./modalUsers";
 import { useState } from "react";
 import { EditFavicon } from "./EditFavicon";
+import { EditLogo } from "./EditLogo"
 
 
 export const Settings = () => {
@@ -18,10 +19,17 @@ export const Settings = () => {
     const [isOpen, setOpen] = useState(false);
     function openModal() {setOpen(true)}
     function closeModal() {setOpen(false)}
+
+    const [isOpen2, setOpen2] = useState(false);
+    function openModal2() {setOpen2(true)}
+    function closeModal2() {setOpen2(false)}
     return (
         <>
             <ModalUsers isOpen={isOpen}>
                 <EditFavicon close={closeModal}/>
+            </ModalUsers>
+            <ModalUsers isOpen={isOpen2}>
+                <EditLogo close={closeModal2}/>
             </ModalUsers>
             <div className="row m-5 p-0 h-full md:h-[80%] bg-white shadow-[0_0_20px_rgba(0,0,0,0.2)]  rounded-3xl jutify-center">
                 <div className="col-12 ">
@@ -49,7 +57,7 @@ export const Settings = () => {
                         <div className="col-10 md:col-3 mx-[1%]">
                             
                             <button className="mt-3  box-container w-[100%] h-[80%] md:h-[95%] relative bg-white rounded-[2.5rem] shadow-[0_0_20px_rgba(0,0,0,0.5)] active:bg-blue-300 overflow-hidden"
-                            onClick={()=>open("/dashboard/plans")}>
+                            >
                                 <div className="absolute inset-x-[10%] top-0">
                                     <h1 className="text-[5vw] md:text-[2vw] font-bold font-sans text-main">Cambiar Colores</h1>
                                 </div>
@@ -62,8 +70,9 @@ export const Settings = () => {
                         <div className="col-10 md:col-3 mx-[1%]">
                             
                             <button className="mt-3  box-container w-[100%] h-[80%] md:h-[95%] relative bg-white rounded-[2.5rem] shadow-[0_0_20px_rgba(0,0,0,0.5)] active:bg-blue-300 overflow-hidden"
-                            onClick={()=>open("/dashboard/plans")}>
-                                <div className="box-container w-[27%] sm:w-[22%] md:w-[70%] md:h-14 absolute inset-x-[38%] sm:inset-x-[39%] md:inset-x-[20%] top-3 justify-self-center">
+                            >
+                                <div className="box-container w-[27%] sm:w-[22%] md:w-[70%] md:h-14 absolute inset-x-[38%] sm:inset-x-[39%] md:inset-x-[20%] top-3 justify-self-center"
+                                onClick={()=>openModal2()}>
                                     <Icon3/>
                                 </div>
                             </button>
@@ -72,7 +81,7 @@ export const Settings = () => {
                         <div className="col-10 md:col-3 mx-[1%]">
                             
                             <button className="mt-3  box-container w-[100%] h-[80%] md:h-[95%] relative bg-white rounded-[2.5rem] shadow-[0_0_20px_rgba(0,0,0,0.5)] active:bg-blue-300 overflow-hidden"
-                            onClick={()=>open("/dashboard/plans")}>
+                            onClick={()=>openModal()}>
                                 <div className="absolute inset-x-[10%] top-0">
                                     <h1 className="text-[5vw] md:text-[2vw] font-bold font-sans text-main">Cambiar Favicon</h1>
                                 </div>
@@ -85,7 +94,7 @@ export const Settings = () => {
                         <div className="col-10 md:col-3 mx-[1%]">
                             
                             <button className="mt-3  box-container w-[100%] h-[80%] md:h-[95%] relative bg-white rounded-[2.5rem] shadow-[0_0_20px_rgba(0,0,0,0.5)] active:bg-blue-300 overflow-hidden"
-                            onClick={()=>open("/dashboard/plans")}>
+                            >
                                 <div className="absolute inset-x-[10%] top-0">
                                     <h1 className="text-[4vw] md:text-[1.5vw] font-bold font-sans text-main">Cambiar método de pago</h1>
                                 </div>
