@@ -7,6 +7,7 @@ import { ModalUsers } from "./modalUsers";
 import { useState } from "react";
 import { EditFavicon } from "./EditFavicon";
 import { EditLogo } from "./EditLogo"
+import { EditPaymentMethod } from "./EditPaymentMethod"
 
 
 export const Settings = () => {
@@ -23,6 +24,10 @@ export const Settings = () => {
     const [isOpen2, setOpen2] = useState(false);
     function openModal2() {setOpen2(true)}
     function closeModal2() {setOpen2(false)}
+
+    const [isOpen3, setOpen3] = useState(false);
+    function openModal3() {setOpen3(true)}
+    function closeModal3() {setOpen3(false)}
     return (
         <>
             <ModalUsers isOpen={isOpen}>
@@ -31,6 +36,10 @@ export const Settings = () => {
             <ModalUsers isOpen={isOpen2}>
                 <EditLogo close={closeModal2}/>
             </ModalUsers>
+            <ModalUsers isOpen={isOpen3}>
+                <EditPaymentMethod close={closeModal3}/>
+            </ModalUsers>
+            
             <div className="row m-5 p-0 h-full md:h-[80%] bg-white shadow-[0_0_20px_rgba(0,0,0,0.2)]  rounded-3xl jutify-center">
                 <div className="col-12 ">
                     <div className="-mb-5 ">
@@ -98,7 +107,8 @@ export const Settings = () => {
                                 <div className="absolute inset-x-[10%] top-0">
                                     <h1 className="text-[4vw] md:text-[1.5vw] font-bold font-sans text-main">Cambiar método de pago</h1>
                                 </div>
-                                <div className="box-container w-[32%] sm:w-[27%] md:w-[50%] absolute inset-x-[39%] sm:inset-x-[39%] md:inset-x-[30%] top-[35%] justify-self-center">
+                                <div className="box-container w-[32%] sm:w-[27%] md:w-[50%] absolute inset-x-[39%] sm:inset-x-[39%] md:inset-x-[30%] top-[35%] justify-self-center"
+                                onClick={()=>openModal3()}>
                                     <Icon5/>
                                 </div>
                             </button>
