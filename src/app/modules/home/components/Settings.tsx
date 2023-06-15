@@ -8,6 +8,7 @@ import { useState } from "react";
 import { EditFavicon } from "./EditFavicon";
 import { EditLogo } from "./EditLogo"
 import { EditPaymentMethod } from "./EditPaymentMethod"
+import { EditColor } from "./EditColor"
 
 
 export const Settings = () => {
@@ -28,6 +29,10 @@ export const Settings = () => {
     const [isOpen3, setOpen3] = useState(false);
     function openModal3() {setOpen3(true)}
     function closeModal3() {setOpen3(false)}
+
+    const [isOpen4, setOpen4] = useState(false);
+    function openModal4() {setOpen4(true)}
+    function closeModal4() {setOpen4(false)}
     return (
         <>
             <ModalUsers isOpen={isOpen}>
@@ -38,6 +43,9 @@ export const Settings = () => {
             </ModalUsers>
             <ModalUsers isOpen={isOpen3}>
                 <EditPaymentMethod close={closeModal3}/>
+            </ModalUsers>
+            <ModalUsers isOpen={isOpen4}>
+                <EditColor close={closeModal4}/>
             </ModalUsers>
             
             <div className="row m-5 p-0 h-full md:h-[80%] bg-white shadow-[0_0_20px_rgba(0,0,0,0.2)]  rounded-3xl jutify-center">
@@ -66,7 +74,7 @@ export const Settings = () => {
                         <div className="col-10 md:col-3 mx-[1%]">
                             
                             <button className="mt-3  box-container w-[100%] h-[80%] md:h-[95%] relative bg-white rounded-[2.5rem] shadow-[0_0_20px_rgba(0,0,0,0.5)] active:bg-blue-300 overflow-hidden"
-                            >
+                            onClick={()=>openModal4()}>
                                 <div className="absolute inset-x-[10%] top-0">
                                     <h1 className="text-[5vw] md:text-[2vw] font-bold font-sans text-main">Cambiar Colores</h1>
                                 </div>
