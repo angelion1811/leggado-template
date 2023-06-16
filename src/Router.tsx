@@ -19,6 +19,7 @@ import { Beneficiaries } from "./app/modules/home/components/Beneficiaries";
 import { FaithOfLife } from "./app/modules/home/components/FaithOfLife";
 import { Summary } from "./app/modules/home/components/summary";
 import { EditProfile } from "./app/modules/home/components/EditProfile";
+import { Plans } from "./app/modules/home/components/plans";
 
 const Router = () => {
   return (
@@ -52,6 +53,8 @@ const Router = () => {
         element={<LayoutAdmin><Suggestions/></LayoutAdmin>} />
         <Route path="/dashboard/settings" 
         element={ <LayoutAdmin><Settings /></LayoutAdmin>}/>
+        <Route path="/dashboard/plans" 
+        element={ <LayoutAdmin> <Plans /> </LayoutAdmin> } />
         <Route path="/legal-warning" 
         element={<AvisoLegalPage />} />
         <Route path="/privacy" 
