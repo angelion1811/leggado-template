@@ -17,7 +17,7 @@ export const StartCards = ({ title, cantidad, Icon, text, porcentaje, signo}: Pr
 
   return (
     <>
-      <div className="col-12 md:col-6 xl:col-4 mb-3 md: px-3 h-auto ">
+      <div className="col-12 md:col-6 xl:col-4 mb-3 md:mb-1 px-3 h-auto">
         <div className="bg-white rounded-2xl shadow-[0_0_20px_rgba(0,0,0,0.15)] h-auto lg:rounded-3xl">
           <div className="row min-h-[20%] m-0 p-0">
             <div className="col-10 m-0 p-0">

@@ -11,7 +11,7 @@ export const Start = () => {
       <div className=" h-[5%]">
         <h1 className="text-2xl py-0 md:pb-2 lg:text-[1.5vw] text-main font-sans font-bold" >Estadistica</h1>
       </div>
-      <div className="row m-0 p-2 justify-around">
+      <div className="row m-0 p-2 pb-0 justify-around">
         {StartCardInfo.first.map((elem, index) => (
           <StartCards 
           key={`StartCardInfo-${index}`}
@@ -25,7 +25,7 @@ export const Start = () => {
         
 
       </div>
-      <div className="row mx-auto md:p-2 xl:mt-10 w-[100%] md:min-h-[60%]  justify-center items-center">
+      <div className="row mx-auto md:p-2 xl:mt-0 w-[100%] md:min-h-[60%]  justify-center items-center">
         <div className=" w-[100%]  p-2">
           <TableStart/>
         </div>
