@@ -7,7 +7,6 @@ import { PoliticaCookiesPage } from "./app/modules/home/pages/PoliticasCookiesPa
 import { TermsandConditionsPage } from "./app/modules/home/pages/TermsAndConditionspage";
 import DashboadUser from "./app/modules/DashBoardUser/pages/Index";
 import Properties from "./app/modules/DashBoardUser/pages/Properties";
-import { Settings } from "./app/modules/home/components/Settings";
 import { Suggestions } from "./app/modules/home/components/Suggestions";
 import { Payments } from "./app/modules/home/components/Payments";
 import { LayoutAdmin } from "./_core/layout/core/index2";
@@ -20,6 +19,7 @@ import { FaithOfLife } from "./app/modules/home/components/FaithOfLife";
 import { Summary } from "./app/modules/home/components/summary";
 import { EditProfile } from "./app/modules/home/components/EditProfile";
 import { Plans } from "./app/modules/home/components/plans";
+import { Settings } from "./app/modules/home/components/Settings";
 
 const Router = () => {
   return (
