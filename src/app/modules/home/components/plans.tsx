@@ -1,8 +1,20 @@
-
+import { ModalUsers } from "./modalUsers";
+import { useState } from "react";
+import { EditModifyPlans } from "./EditModifyPlans";
 
 export const Plans = () => {
+
+    const [isOpen, setOpen] = useState(false);
+    function openModal() {setOpen(true)}
+    function closeModal() {setOpen(false)}
   
   return (
+    <>
+
+            <ModalUsers isOpen={isOpen}>
+                <EditModifyPlans close={closeModal}/>
+            </ModalUsers>
+
     <div className="row m-1 p-0 h-[97%]">
         <div className="col-12 ">
 
@@ -72,7 +84,8 @@ export const Plans = () => {
                   </div>
 
                   <div className="row m-0 mt-9 md:mt-7 p-0 h-[5%] justify-center">
-                    <button className="col-6 rounded-md bg-main">
+                    <button className="col-6 rounded-md bg-main"
+                    onClick={()=>openModal()}>
                       <h1 className="text-white text-[1rem] ">Editar</h1>
                     </button>
                   </div>
@@ -138,7 +151,8 @@ export const Plans = () => {
                   </div>
 
                   <div className="row m-0 mt-9 md:mt-7 p-0 h-[5%] justify-center">
-                    <button className="col-6 rounded-md bg-main">
+                    <button className="col-6 rounded-md bg-main"
+                    onClick={()=>openModal()}>
                       <h1 className="text-white text-[1rem] ">Editar</h1>
                     </button>
                   </div>
@@ -204,7 +218,8 @@ export const Plans = () => {
                   </div>
 
                   <div className="row m-0 mt-9 md:mt-7 p-0 h-[5%] justify-center">
-                    <button className="col-6 rounded-md bg-main">
+                    <button className="col-6 rounded-md bg-main"
+                    onClick={()=>openModal()}>
                       <h1 className="text-white text-[1rem] ">Editar</h1>
                     </button>
                   </div>
@@ -222,7 +237,7 @@ export const Plans = () => {
         </div>
     </div>
     
-    
+    </>
       
   );
 };
