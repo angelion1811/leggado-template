@@ -46,7 +46,7 @@ export const EditLogo = ({ close }:Props) => {
                         
                         <div className="row m-0 p-0 h-[20%] md:h-[30%] items-center justify-center">
                           <div className="col-8 bg-[gray] h-full mx-2 p-0 ">
-                                <button className="bg-main rounded-lg text-white w-full h-full text-[1rem] p-0.5 ">Seleccionar imagen</button>\
+                                <button className="bg-main rounded-lg text-white w-full h-full text-[1rem] p-0.5 ">Seleccionar Imagen</button>\
                           </div>
                         </div>
                         <div className="row mt-2 m-0 p-0 h-[100%] h-[70%] justify-center">
@@ -61,7 +61,7 @@ export const EditLogo = ({ close }:Props) => {
                 
                 <div className="row m-0 p-0 w-full h-[30%] md:h-[20%] justify-center">
                   <div className="col-8 justify-center">
-                    <button onClick={() => close()} className="bg-main text-white text-xl w-full p-1 rounded-lg">guardar</button>
+                    <button onClick={() => close()} className="bg-main text-white text-xl w-full p-1 rounded-lg">Guardar</button>
                   </div>
                 </div>
                 

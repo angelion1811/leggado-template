@@ -64,7 +64,7 @@ export const Settings = () => {
                             onClick={()=>open("/dashboard/plans")}>
                                 <div className="row m-0 h-[20%] p-0 justify-center items-center">
                                     <div className="col-10 h-[90%] m-0 p-0">
-                                        <h1 className="text-[4vw] md:text-[2vw] font-bold font-sans text-main">Modificar planes</h1>
+                                        <h1 className="text-[4vw] md:text-[2vw] font-bold font-sans text-main">Modificar Planes</h1>
                                     </div>
                                 </div>
 

@@ -20,31 +20,31 @@ export interface SidebarOption {
 export const sidebarDataAdmin: SidebarOption[] = [
   {
     id: 10,
-    title: "inicio",
+    title: "Inicio",
     url: "/dashboard/start",
     Icon: MdDashboard,
   },
   {
     id: 20,
-    title: "afiliados",
+    title: "Afiliados",
     url: "/dashboard/affiliates",
     Icon: Afiliados,
   },
   {
     id: 30,
-    title: "usuarios",
+    title: "Usuarios",
     url: "/dashboard/users",
     Icon: Usuarios,
   },
   {
     id: 40,
-    title: "pagos",
+    title: "Pagos",
     url: "/dashboard/Payments",
     Icon: Pagos,
   },
   {
     id: 50,
-    title: "sugerencias",
+    title: "Sugerencias",
     url: "/dashboard/suggestions",
     Icon: Sugerencias,
   },

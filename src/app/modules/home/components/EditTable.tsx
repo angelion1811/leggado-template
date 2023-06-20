@@ -16,11 +16,11 @@ export const EditTable = ({closeEdit}:Props) => {
         </div>
         
         <form className="ml-2 grid gap-1">
-          <label htmlFor="name" className="mt-2 font-bold text-main text-xl">Nombre y apellido</label>          
-          <input type="text" id="name" className="shadow-xl border border-gray-400 rounded-md w-[60%] md:w-[45%] outline-none"/>
+          <label htmlFor="name" className="mt-2 font-bold text-main text-xl">Nombre y Apellido</label>          
+          <input type="text" id="name" className="shadow-xl border border-gray-400 rounded-md w-[60%] outline-none"/>
 
           <label htmlFor="relation" className="mt-2 font-bold text-main text-xl">Relacion</label>
-          <select id="relation" className="shadow-xl border border-gray-400 rounded-md w-[60%] md:w-[45%] outline-none">
+          <select id="relation" className="shadow-xl border border-gray-400 rounded-md w-[60%] outline-none">
             <option>Madre</option>
             <option>Padre</option>
             <option>Esposa</option>
@@ -32,19 +32,19 @@ export const EditTable = ({closeEdit}:Props) => {
           </select>
           
           <label htmlFor="phone" className="mt-2 font-bold text-main text-xl">Telefono</label> 
-          <input type="tel" pattern="[0-9]" id="phone" className="shadow-xl border border-gray-400 rounded-md w-[60%] md:w-[45%] appearance-none outline-none"/>
+          <input type="tel" pattern="[0-9]" id="phone" className="shadow-xl border border-gray-400 rounded-md w-[60%] appearance-none outline-none"/>
           
           <label htmlFor="access" className="mt-2 font-bold text-main text-xl">Tipo de Acceso</label> 
-          <select id="access" className="shadow-xl border border-gray-400 rounded-md w-[60%] md:w-[45%] outline-none">
+          <select id="access" className="shadow-xl border border-gray-400 rounded-md w-[60%] outline-none">
             <option>Inmediato sin precio</option>
             <option>Después de la defunción</option>
           </select>
           
           <label htmlFor="Email" className="mt-2 font-bold text-main text-xl">Correo Electronico</label>
-          <input type="email" id="Email" className="shadow-xl border border-gray-400 rounded-md w-[60%] md:w-[45%] outline-none"/>
+          <input type="email" id="Email" className="shadow-xl border border-gray-400 rounded-md w-[60%] outline-none"/>
           
-          <div className="relative top-7 left-[35%] md:left-[40%] text-center w-[30%] md:w-[13%] h-[100%] bg-main rounded-md">
-            <input className="text-white cursor-pointer" type="submit" value="guardar" />
+          <div className="relative top-7 left-[35%] md:left-[40%] text-center w-[30%] md:w-[25%] h-[100%] bg-main rounded-md">
+            <input className="text-white cursor-pointer" type="submit" value="Guardar" />
           </div>
         </form>
       </div>

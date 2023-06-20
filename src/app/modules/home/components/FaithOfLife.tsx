@@ -3,11 +3,14 @@ import { TableLife } from "./TableLife";
 import { useState } from "react";
 import { ModalUsers } from "./modalUsers";
 import { Settings } from "./modalSettings";
+import {ReactComponent as Tuerca} from "../../../../assets/media/svg/DASHBOARD USUARIO/tuerca.svg"
 
 export const FaithOfLife = () => {
+  const Icon = Tuerca;
   const [isOpen, setOpen] = useState(false);
   function openModal() {setOpen(true)}
   function closeModal() {setOpen(false)}
+  
   
   return (
     <>
@@ -27,9 +30,9 @@ export const FaithOfLife = () => {
           
           <thead>
             <tr>
-              <th className="text-xs lg:text-lg font-bold">fecha</th>
-              <th className="text-xs  lg:text-lg font-bold">hora</th>
-              <th className="text-xs lg:text-lg font-bold">dispositivo</th>
+              <th className="text-xs lg:text-lg font-bold">Fecha</th>
+              <th className="text-xs  lg:text-lg font-bold">Hora</th>
+              <th className="text-xs lg:text-lg font-bold">Dispositivo</th>
             </tr>
           </thead>
 
@@ -49,8 +52,10 @@ export const FaithOfLife = () => {
 
         <button className="h-7 w-32 rounded-2xl bg-main text-white text-xs">DAR FE DE VIDA</button>
         
-        <button className="h-16 w-16 rounded-full bg-main text-white text-xs"
-        onClick={()=>openModal()}>tuerca</button>
+        <button className="h-16 w-16 rounded-full bg-main text-white text-xs flex justify-center items-center"
+        onClick={()=>openModal()}>
+          <Icon className="w-[50%]" />
+        </button>
 
       </div>
 

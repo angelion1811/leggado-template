@@ -13,7 +13,7 @@ export const Ajustes = () => {
             <Icon/>
           </svg>
           <div className="">
-            <h2 className="text-main font-bold text-sm md:text-base">ajustes</h2>
+            <h2 className="text-main font-bold text-sm md:text-base">Ajustes</h2>
           </div>
 
         <div className="ml-12">
@@ -25,7 +25,7 @@ export const Ajustes = () => {
         <div className={`dropdown-box mt-5 absolute w-full top-3 right-0 z-20 ${show ? 'show' : ''}`}>
           <div className="dropdown-box__content box bg-white text-main text-base">
             <div className="pl-12 flex-cols justify-end">
-            <Link className="flex items-center pr-0 transition duration-300 ease-in-out hover:bg-[#f1f5f8] rounded-md" to="">modificar planes</Link>
+            <Link className="flex items-center pr-0 transition duration-300 ease-in-out hover:bg-[#f1f5f8] rounded-md" to="">Modificar planes</Link>
               <Link className="flex items-center pr-0 transition duration-300 ease-in-out hover:bg-[#f1f5f8] rounded-md" to="">Cambiar colores</Link>
               <Link className="flex items-center pr-0 transition duration-300 ease-in-out hover:bg-[#f1f5f8] rounded-md" to="">Cambiar logo</Link>
               <Link className="flex items-center pr-0 transition duration-300 ease-in-out hover:bg-[#f1f5f8] rounded-md" to="">Cambiar Favicon</Link>

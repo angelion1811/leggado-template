@@ -37,8 +37,8 @@ export const EditTablePayments = ({closeEdit}:Props) => {
             <option>No Disponible</option>
           </select>
 
-          <div className="relative top-7 left-[35%] md:left-[40%] text-center w-[30%] md:w-[13%] h-[100%] bg-main rounded-md">
-            <input className="text-white cursor-pointer" type="submit" value="agregar" />
+          <div className="relative top-7 left-[35%] md:left-[40%] text-center w-[30%] md:w-[25%] h-[100%] bg-main rounded-md">
+            <input className="text-white cursor-pointer" type="submit" value="Agregar" />
           </div>
         </form>
       </div>

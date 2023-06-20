@@ -18,12 +18,12 @@ export const InfoLife: InfoLife[] = [
   {
     Date: "21/04/2023",
     hours: "01:40am",
-    type: "web",
+    type: "Web",
   },
   {
     Date: "21/04/2023",
     hours: "10:20am",
-    type: "web",
+    type: "Web",
   },
   {
     Date: "21/04/2023",
