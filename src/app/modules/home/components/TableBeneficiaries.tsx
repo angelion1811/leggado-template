@@ -14,7 +14,7 @@ export const TableBeneficiaries = ({ name, relation, phone, typeOfAccess, Email,
   return (
     
     <tr className="border-t border-main">
-      <td className="py-1 my-1 text-sm xl:text-lg text-center">{name}</td>
+      <td className="py-1 my-1 text-sm xl:text-lg text-center font-sans">{name}</td>
       <td className="py-1 my-1 text-sm xl:text-lg text-center">{relation}</td>
       <td className="py-1 my-1 text-sm xl:text-lg text-center">{phone}</td>
       <td className="py-1 my-1 text-sm xl:text-lg text-center">{typeOfAccess}</td>

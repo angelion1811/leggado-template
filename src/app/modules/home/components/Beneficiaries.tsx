@@ -39,7 +39,7 @@ export const Beneficiaries = () => {
               
               <thead className="">
                 <tr className="p-3">
-                  <th className="text-xs lg:text-lg font-bold">Nombre</th>
+                  <th className="text-xs lg:text-lg font-bold font-sans">Nombre</th>
                   <th className="text-xs lg:text-lg font-bold">Relación</th>
                   <th className="text-xs lg:text-lg font-bold">Teléfono</th>
                   <th className="text-xs lg:text-lg font-bold">Tipo de acceso</th>
