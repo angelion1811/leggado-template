@@ -51,7 +51,7 @@ export const Plans = () => {
                     </div>
                   </div>
 
-                  <div className="row h-[57%] m-0 p-0  justify-center ">
+                  <div className="row h-[57%] m-0 p-0  justify-center overflow-auto">
                     <div className="col-10 ">
                       
                       <div className="row h-[100%] m-0 p-0 justify-center items-center">
@@ -72,7 +72,7 @@ export const Plans = () => {
                   </div>
 
                   <div className="row h-[10%] m-0 p-0 justify-center">
-                    <div className="col-10">
+                    <div className="col-12">
                       
                       <div className="row h-[100%] m-0 p-0 justify-center items-center">
                         <button className="col-10 h-[70%] rounded-[1.5rem] border border-main">
@@ -83,8 +83,8 @@ export const Plans = () => {
                     </div>
                   </div>
 
-                  <div className="row m-0 mt-9 md:mt-7 p-0 h-[5%] justify-center">
-                    <button className="col-6 rounded-md bg-main"
+                  <div className="row m-0 mt-7 sm:mt-2 p-0 sm:h-[20%] justify-center items-center">
+                    <button className="col-6 h-[30%] rounded-md bg-main"
                     onClick={()=>openModal()}>
                       <h1 className="text-white text-[1rem] ">Editar</h1>
                     </button>
@@ -118,7 +118,7 @@ export const Plans = () => {
                     </div>
                   </div>
 
-                  <div className="row h-[57%] m-0 p-0  justify-center ">
+                  <div className="row h-[57%] m-0 p-0  justify-center overflow-auto">
                     <div className="col-10 ">
                       
                       <div className="row h-[100%] m-0 p-0 justify-center items-center">
@@ -142,7 +142,7 @@ export const Plans = () => {
                     <div className="col-10">
                       
                       <div className="row h-[100%] m-0 p-0 justify-center items-center">
-                        <button className="col-10 h-[70%] rounded-[1.5rem] border border-main">
+                        <button className="col-12 h-[70%] rounded-[1.5rem] border border-main">
                           <h1 className="text-main text-center font-bold text-[1rem]">Comprar ahora</h1>
                         </button>
                       </div>
@@ -150,8 +150,8 @@ export const Plans = () => {
                     </div>
                   </div>
 
-                  <div className="row m-0 mt-9 md:mt-7 p-0 h-[5%] justify-center">
-                    <button className="col-6 rounded-md bg-main"
+                  <div className="row m-0 mt-7 sm:mt-2 p-0 sm:h-[20%] justify-center items-center">
+                    <button className="col-6 h-[30%] rounded-md bg-main"
                     onClick={()=>openModal()}>
                       <h1 className="text-white text-[1rem] ">Editar</h1>
                     </button>
@@ -185,7 +185,7 @@ export const Plans = () => {
                     </div>
                   </div>
 
-                  <div className="row h-[57%] m-0 p-0  justify-center ">
+                  <div className="row h-[57%] m-0 p-0  justify-center overflow-auto">
                     <div className="col-10 ">
                       
                       <div className="row h-[100%] m-0 p-0 justify-center items-center">
@@ -209,7 +209,7 @@ export const Plans = () => {
                     <div className="col-10">
                       
                       <div className="row h-[100%] m-0 p-0 justify-center items-center">
-                        <button className="col-10 h-[70%] rounded-[1.5rem] border border-main">
+                        <button className="col-12 h-[70%] rounded-[1.5rem] border border-main">
                           <h1 className="text-main text-center font-bold text-[1rem]">Comprar ahora</h1>
                         </button>
                       </div>
@@ -217,8 +217,8 @@ export const Plans = () => {
                     </div>
                   </div>
 
-                  <div className="row m-0 mt-9 md:mt-7 p-0 h-[5%] justify-center">
-                    <button className="col-6 rounded-md bg-main"
+                  <div className="row m-0 mt-7 sm:mt-2 p-0 sm:h-[20%] justify-center items-center">
+                    <button className="col-6 h-[30%] rounded-md bg-main"
                     onClick={()=>openModal()}>
                       <h1 className="text-white text-[1rem] ">Editar</h1>
                     </button>
