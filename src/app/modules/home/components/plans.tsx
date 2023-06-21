@@ -9,7 +9,7 @@ interface Props {
 }
 export const CardPlans = ({title, content, button}:Props) => {
   const cardClasse=[
-    `h-[100vh] lg:h[70vh]  xl:h[70vh] m-0 p-0 col-12 md:col-6 lg:col-4 xl:col-3`,
+    `h-[100vh] lg:h[70vh]  xl:h[70vh] m-0 p-0 col-10 md:col-6 lg:col-4 xl:col-3`,
     `row m-0 p-0 h-[90%] w-[100%] sm:rounded-[1rem] md:rounded-[2rem] lg:rounded-[3rem] xl:rounded-[4rem] shadow-[0_5px_30px_rgb(0,0,0,0.5)]`,
     `row m-0 p-0 h-[10%] w-[100%] justify-center items-center`,
   ]
@@ -49,13 +49,14 @@ export const Plans = () => {
                   <h1 className="text-main pl-10 pt-1 text-xl md:text-[1.5rem] font-bold">Modificar planes</h1>
                 </div>
                 <div className="row flex m-0 p-0 justify-center items-center gap-3">
+                  
                   <CardPlans title={
                     <div className="row h-[10%] m-0 p-0 justify-center ">
                       <div className="col-8">
                       
                         <div className="row h-[100%] m-0 p-0 justify-center items-center">
                           <div className="col-12">
-                            <h1 className="text-main text-center font-bold text-[1.3rem]">Plan Gratis</h1>
+                            <h1 className="text-main text-center font-bold text-[1.3rem] xl:text-[1.3vw]">Plan Gratis</h1>
                           </div>
                         </div>
                     
@@ -69,7 +70,7 @@ export const Plans = () => {
 
                           <div className="row h-[100%] m-0 p-0 justify-center items-center">
                             <div className="col-10 h-[80%] ">
-                              <h1 className="text-main text-center font-bold  text-[3rem] slashed-zero"> <span className="text-[1.3rem] align-top">$</span> 0 <span className="text-[1.3rem]">/mes</span> </h1>
+                              <h1 className="text-main text-center font-bold  text-[3rem] xl:text-[4vw] slashed-zero"> <span className="text-[1.3rem] xl:text-[1.3vw] align-top">$</span> 0 <span className="text-[1.3rem] xl:text-[1.3vw]">/mes</span> </h1>
                             </div>
                           </div>
 
@@ -81,7 +82,7 @@ export const Plans = () => {
                         
                         <div className="row h-[100%] m-0 p-0 justify-center items-center">
                           <div className="col-12 h-[95%]">
-                            <p className="text-main text-center text-[1.3rem] text-center leading-loose">
+                            <p className="text-main text-center text-[1.3rem] xl:text-[1.3vw] text-center leading-loose">
                               Inventario actualizado <br/> 
                               Comunicación personal <br/>
                               Abogados especialistas en sucesiones. <br/>
@@ -100,8 +101,8 @@ export const Plans = () => {
                         <div className="col-12">
                       
                           <div className="row h-[100%] m-0 p-0 justify-center items-center">
-                            <button className="col-10 h-[70%] rounded-[1.5rem] border border-main">
-                              <h1 className="text-main text-center font-bold text-[1rem] xl:text-[1vw]">Comprar ahora</h1>
+                            <button className="col-10 h-[70%] rounded-[1.5rem]  border border-main">
+                              <h1 className="text-main text-center font-bold text-[1rem] xl:text-[1.1vw] ">Comprar ahora</h1>
                             </button>
                           </div>
                         
@@ -114,19 +115,18 @@ export const Plans = () => {
                   button={
                       <button className="col-6 h-[30%] rounded-md bg-main"
                       onClick={()=>openModal()}>
-                        <h1 className="text-white text-[1rem]">Editar</h1>
+                        <h1 className="text-white text-[1rem] xl:text-[1.1vw]">Editar</h1>
                       </button>
                   }
                   />
 
-                  <CardPlans 
-                    title={
+                  <CardPlans title={
                       <div className="row h-[10%] m-0 p-0 justify-center ">
                         <div className="col-8">
                       
                           <div className="row h-[100%] m-0 p-0 justify-center items-center">
                             <div className="col-12">
-                              <h1 className="text-main text-center font-bold  text-[1.3rem]">Plan de Inicio</h1>
+                              <h1 className="text-main text-center font-bold  text-[1.3rem] xl:text-[1.3vw]">Plan de Inicio</h1>
                             </div>
                           </div>
                     
@@ -141,7 +141,7 @@ export const Plans = () => {
 
                             <div className="row h-[100%] m-0 p-0 justify-center items-center">
                               <div className="col-10 h-[80%] ">
-                                <h1 className="text-main text-center font-bold text-[3rem] slashed-zero"> <span className="text-[1.3rem] align-top">$</span> 19 <span className="text-[1.3rem]">/mes</span> </h1>
+                                <h1 className="text-main text-center font-bold text-[3rem] xl:text-[4vw]  slashed-zero"> <span className="text-[1.3rem] align-top">$</span> 19 <span className="text-[1.3rem]">/mes</span> </h1>
                               </div>
                             </div>
 
@@ -153,7 +153,7 @@ export const Plans = () => {
                             
                             <div className="row h-[100%] m-0 p-0 justify-center items-center">
                               <div className="col-12 h-[95%]">
-                                <p className="text-main text-center text-[1.3rem] text-center leading-loose">
+                                <p className="text-main text-center text-[1.3rem] xl:text-[1.3vw] text-center leading-loose">
                                   Inventario actualizado <br/> 
                                   Comunicación personal <br/>
                                   Abogados especialistas en sucesiones. <br/>
@@ -173,7 +173,7 @@ export const Plans = () => {
                             
                             <div className="row h-[100%] m-0 p-0 justify-center items-center">
                               <button className="col-12 h-[70%] rounded-[1.5rem] border border-main">
-                                <h1 className="text-main text-center font-bold text-[1rem]">Comprar ahora</h1>
+                                <h1 className="text-main text-center font-bold text-[1rem] xl:text-[1.1vw]">Comprar ahora</h1>
                               </button>
                             </div>
                           
@@ -185,7 +185,7 @@ export const Plans = () => {
                     button={
                       <button className="col-6 h-[30%] rounded-md bg-main"
                       onClick={()=>openModal()}>
-                        <h1 className="text-white text-[1rem]">Editar</h1>
+                        <h1 className="text-white text-[1rem] xl:text-[1.1vw]">Editar</h1>
                       </button>
                     }
                     />
@@ -196,7 +196,7 @@ export const Plans = () => {
                         
                         <div className="row h-[100%] m-0 p-0 justify-center items-center">
                           <div className="col-12">
-                            <h1 className="text-main text-center font-bold text-[1.3rem]">Plan de Negocios</h1>
+                            <h1 className="text-main text-center font-bold text-[1.3rem] xl:text-[1.3vw]">Plan de Negocios</h1>
                           </div>
                         </div>
                       
@@ -211,7 +211,7 @@ export const Plans = () => {
 
                           <div className="row h-[100%] m-0 p-0 justify-center items-center">
                             <div className="col-10 h-[80%] ">
-                              <h1 className="text-main text-center font-bold text-[3rem] slashed-zero"> <span className="text-[1.3rem] align-top">$</span> 29 <span className="text-[1.3rem]">/mes</span> </h1>
+                              <h1 className="text-main text-center font-bold text-[3rem] xl:text-[4vw]  slashed-zero"> <span className="text-[1.3rem] xl:text-[1.3vw] align-top">$</span> 29 <span className="text-[1.3rem]  xl:text-[1.3vw]">/mes</span> </h1>
                             </div>
                           </div>
 
@@ -223,7 +223,7 @@ export const Plans = () => {
                           
                           <div className="row h-[100%] m-0 p-0 justify-center items-center">
                             <div className="col-12 h-[95%]">
-                              <p className="text-main text-center text-[1.3rem] text-center leading-loose">
+                              <p className="text-main text-center text-[1.3rem] xl:text-[1.3vw] text-center leading-loose">
                                 Inventario actualizado <br/> 
                                 Comunicación personal <br/>
                                 Abogados especialistas en sucesiones. <br/>
@@ -243,7 +243,7 @@ export const Plans = () => {
                           
                           <div className="row h-[100%] m-0 p-0 justify-center items-center">
                             <button className="col-12 h-[70%] rounded-[1.5rem] border border-main">
-                              <h1 className="text-main text-center font-bold text-[1rem]">Comprar ahora</h1>
+                              <h1 className="text-main text-center font-bold text-[1rem] xl:text-[1.1vw]">Comprar ahora</h1>
                             </button>
                           </div>
                         
@@ -255,7 +255,7 @@ export const Plans = () => {
                   button={
                     <button className="col-6 h-[30%] rounded-md bg-main"
                     onClick={()=>openModal()}>
-                      <h1 className="text-white text-[1rem]">Editar</h1>
+                      <h1 className="text-white text-[1rem] xl:text-[1.1vw]">Editar</h1>
                     </button>
                   }
                   />
