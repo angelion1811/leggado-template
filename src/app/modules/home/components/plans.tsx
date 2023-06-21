@@ -23,7 +23,7 @@ export const Plans = () => {
 
               <h1 className="text-main pl-10 pt-1 text-xl md:text-[1.5rem] font-bold">Modificar planes</h1>
 
-              <div className="row m-0 mt-2 p-0 h-[53%] md:h-[80%] justify-evenly">
+              <div className="row m-0 mt-2 p-0 h-[53%] md:h-[80%] justify-center gap-2">
                 
                 <div className="col-10 md:col-3 bg-[white] h-[50%] md:h-[100%] rounded-[1.5rem] shadow-[0_8px_15px_rgb(0,0,0,0.5)]">
 
