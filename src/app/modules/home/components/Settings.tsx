@@ -48,8 +48,8 @@ export const Settings = () => {
                 <EditColor close={closeModal4}/>
             </ModalUsers>
             
-            <div className="row m-5 p-0 h-full md:h-[80%] bg-white shadow-[0_0_20px_rgba(0,0,0,0.2)]  rounded-3xl jutify-center">
-                <div className="col-12 ">
+            <div className="row m-5 p-0 h-full md:h-[80%]  jutify-center">
+                <div className="col-12 bg-white shadow-[0_0_20px_rgba(0,0,0,0.2)]  rounded-3xl ">
                     <div className="-mb-5 ">
                         <div className="p-1 pl-10">
                             <h1 className="text-2xl xl:text-2xl font-bold font-sans text-main">Ajustes</h1>
@@ -131,8 +131,8 @@ export const Settings = () => {
                         <button className="mt-3  box-container w-[100%] h-[80%] md:h-[95%] relative bg-white rounded-[2.5rem] shadow-[0_0_20px_rgba(0,0,0,0.5)] active:bg-blue-300"
                             onClick={()=>openModal3()}>
                                 <div className="row m-0 h-[20%] p-0 justify-center items-center">
-                                        <div className="col-12 h-[90%] m-0 p-0">
-                                            <h1 className="text-[4vw] md:text-[1.6vw] font-bold font-sans text-main">Cambiar método de pago</h1>
+                                        <div className="col-11 h-[90%] m-0 p-0">
+                                            <h1 className="text-[4vw] md:text-[2vw] font-bold font-sans text-main">Cambiar método de pago</h1>
                                         </div>
                                     </div>
 
