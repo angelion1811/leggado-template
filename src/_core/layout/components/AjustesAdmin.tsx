@@ -3,12 +3,12 @@ import { ReactComponent as ajustes } from '../../../assets/media/svg/ADMIN Y SUP
 import { RiArrowDownSFill } from "react-icons/ri"
 import { Link } from "react-router-dom"
 
-export const Ajustes = () => {
+export const AjustesAdmin = () => {
   const [show, setShow] = useState(false)
   const Icon = ajustes
   return (
     <>
-      <Link to="/dashboard/settings" className="mt-4 pl-2 flex justify-center relative dropdown">
+      <Link to="/dashboard/admin/settings" className="mt-4 pl-2 flex justify-center relative dropdown">
           <svg className="box-container w-5 h-5 mr-3">
             <Icon/>
           </svg>

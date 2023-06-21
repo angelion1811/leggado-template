@@ -1,7 +1,9 @@
 import { IconType } from 'react-icons';
 import { MdDashboard} from 'react-icons/md'
+//import { ReactComponent as Afiliados } from "../../assets/media/svg/ADMIN Y SUPERADMIN/Afiliados.svg"
 import { ReactComponent as Usuarios } from "../../assets/media/svg/ADMIN Y SUPERADMIN/Usuarios.svg"
 import { ReactComponent as Pagos } from "../../assets/media/svg/ADMIN Y SUPERADMIN/Pagos.svg"
+//import { ReactComponent as Sugerencias } from "../../assets/media/svg/ADMIN Y SUPERADMIN/sugerencias.svg"
 import { ReactComponent as Ajustes } from '../../assets/media/svg/ADMIN Y SUPERADMIN/ajustes.svg'
 
 
@@ -16,29 +18,29 @@ export interface SidebarOption {
   url: string;
 }
 
-export const sidebarDataSuperAdminMobile: SidebarOption[] = [
+export const sidebarDataAdminMobile: SidebarOption[] = [
   {
     id: 10,
     title: "inicio",
-    url: "/dashboard/start",
+    url: "/dashboard/superadmin/start",
     Icon: MdDashboard,
   },
   {
-    id: 30,
+    id: 20,
     title: "usuarios",
-    url: "/dashboard/",
+    url: "/dashboard/superadmin/users",
     Icon: Usuarios,
   },
   {
-    id: 40,
+    id: 30,
     title: "pagos",
-    url: "/dashboard/",
+    url: "/dashboard/superadmin/Payments",
     Icon: Pagos,
   },
   {
-    id: 50,
+    id: 40,
     title: "Ajustes",
-    url: "/dashboard/",
+    url: "/dashboard/superadmin/settings",
     Icon: Ajustes,
   },
 ];
