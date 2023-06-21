@@ -16,25 +16,25 @@ export const sidebarData: SidebarOption[] = [
   {
     id: 10,
     title: "Resumen",
-    url: "/dashboard/summary",
+    url: "/dashboard/usuario/summary",
     Icon: Inicio,
   },
   {
     id: 20,
     title: "Beneficiarios",
-    url: "/dashboard/beneficiaries",
+    url: "/dashboard/usuario/beneficiaries",
     Icon: Beneficiarios,
   },
   {
     id: 30,
     title: "Bienes",
-    url: "/dashboard/properties",
+    url: "/dashboard/usuario/properties",
     Icon: Bienes,
   },
   {
     id: 40,
     title: "Fe de vida",
-    url: "/dashboard/faith-of-life",
+    url: "/dashboard/usuario/faith-of-life",
     Icon: Fe,
   },
 ];

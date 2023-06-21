@@ -28,45 +28,68 @@ const Router = () => {
     
       <Routes>
         <Route path="/" 
-        element={<LandingPage />} />
+          element={<LandingPage />} 
+        />
         <Route path="/aviso-legal" 
-        element={<AvisoLegalPage />} />
-        <Route path="/dashboard" 
-        element={ <DashboadUser/>} />
-        <Route path="/dashboard/summary" 
-        element={<Layout><Summary /></Layout>} />
-        <Route path="/dashboard/faith-of-life" 
-        element={ <Layout><FaithOfLife/></Layout> } />
-        <Route path="/dashboard/properties" 
-        element={<Properties/>} />
-        <Route path="/dashboard/beneficiaries" 
-        element={ <Layout> <Beneficiaries/> </Layout>}/>
-        <Route path="/dashboard/start" 
-        element={ <LayoutAdmin> <Start/> </LayoutAdmin> } />
-        <Route path="/dashboard/affiliates" 
-        element={ <LayoutAdmin><Affiliates /></LayoutAdmin>} />
-        <Route path="/dashboard/users" 
-        element={ <LayoutAdmin><Users/></LayoutAdmin> } />
-        <Route path="/dashboard/Payments" 
-        element={ <LayoutAdmin><Payments /></LayoutAdmin>} />
-        <Route path="/dashboard/suggestions" 
-        element={<LayoutAdmin><Suggestions/></LayoutAdmin>} />
-        <Route path="/dashboard/settings" 
-        element={ <LayoutAdmin><Settings /></LayoutAdmin>}/>
-        <Route path="/dashboard/plans" 
-        element={ <LayoutAdmin> <Plans /> </LayoutAdmin> } />
+          element={<AvisoLegalPage />} 
+        />
+        <Route path="/dashboard/usuario" 
+          element={ <DashboadUser/>} 
+        />
+        <Route path="/dashboard/usuario/summary" 
+          element={<Layout><Summary /></Layout>} 
+        />
+        <Route path="/dashboard/usuario/faith-of-life" 
+          element={ <Layout><FaithOfLife/></Layout> } 
+        />
+        <Route path="/dashboard/usuario/properties" 
+          element={<Properties/>} 
+        />
+        <Route path="/dashboard/usuario/beneficiaries" 
+          element={ <Layout> <Beneficiaries/> </Layout>}
+        />
+        <Route path="/dashboard/admin" 
+          element={ <LayoutAdmin><></></LayoutAdmin> } 
+        />
+        <Route path="/dashboard/admin/start" 
+          element={ <LayoutAdmin> <Start/> </LayoutAdmin> } 
+        />
+        <Route path="/dashboard/admin/affiliates" 
+          element={ <LayoutAdmin><Affiliates /></LayoutAdmin>} 
+        />
+        <Route path="/dashboard/admin/users" 
+          element={ <LayoutAdmin><Users/></LayoutAdmin> } 
+        />
+        <Route path="/dashboard/admin/Payments" 
+          element={ <LayoutAdmin><Payments /></LayoutAdmin>} 
+        />
+        <Route path="/dashboard/admin/suggestions" 
+          element={<LayoutAdmin><Suggestions/></LayoutAdmin>} 
+        />
+        <Route path="/dashboard/admin/settings" 
+          element={ <LayoutAdmin><Settings /></LayoutAdmin>}
+        />
+        <Route path="/dashboard/admin/plans" 
+          element={ <LayoutAdmin> <Plans /> </LayoutAdmin> } 
+        />
         <Route path="/legal-warning" 
-        element={<AvisoLegalPage />} />
+          element={<AvisoLegalPage />} 
+        />
         <Route path="/privacy" 
-        element={<PrivacityPage />} />
+          element={<PrivacityPage />} 
+        />
         <Route path="/cookies-policy" 
-        element={<PoliticaCookiesPage />} />
+          element={<PoliticaCookiesPage />} 
+        />
         <Route path="/terms-and-conditions" 
-        element={<TermsandConditionsPage />} />
+          element={<TermsandConditionsPage />} 
+        />
         <Route path="/prueba" 
-        element={<EditProfile />} />
+          element={<EditProfile />} 
+        />
         <Route path="/login" 
-        element={<Login />} />
+          element={<Login />} 
+        />
       </Routes>
     </BrowserRouter>
   );

@@ -21,31 +21,31 @@ export const sidebarDataAdmin: SidebarOption[] = [
   {
     id: 10,
     title: "Inicio",
-    url: "/dashboard/start",
+    url: "/dashboard/admin/start",
     Icon: MdDashboard,
   },
   {
     id: 20,
     title: "Afiliados",
-    url: "/dashboard/affiliates",
+    url: "/dashboard/admin/affiliates",
     Icon: Afiliados,
   },
   {
     id: 30,
     title: "Usuarios",
-    url: "/dashboard/users",
+    url: "/dashboard/admin/users",
     Icon: Usuarios,
   },
   {
     id: 40,
     title: "Pagos",
-    url: "/dashboard/Payments",
+    url: "/dashboard/admin/Payments",
     Icon: Pagos,
   },
   {
     id: 50,
     title: "Sugerencias",
-    url: "/dashboard/suggestions",
+    url: "/dashboard/admin/suggestions",
     Icon: Sugerencias,
   },
 ];
