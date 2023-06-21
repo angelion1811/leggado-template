@@ -59,11 +59,11 @@
 }
 
 @font-face {
-  font-family: 'NeuePlakBlack';
+  font-family: 'Neue Plak Black';
   src: url('./assets/fonts/neue-plak/Neue\ Plak\ Black.ttf');
 }
 *{
-  font-family: NeuePlakBlack;
+  font-family: 'Neue Plak Black';
 }
 .ReactCollapse--collapse {
   transition: height 500ms;
