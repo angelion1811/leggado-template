@@ -23,7 +23,7 @@ export const CardPlans = () => {
 export const Plans = () => {
 
   const [isOpen, setOpen] = useState(false);
-  function openModal() {setOpen(true)}
+  //function openModal() {setOpen(true)}
   function closeModal() {setOpen(false)}
   return (
     <>

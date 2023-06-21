@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 import { ImExit } from "react-icons/im";
 import { sidebarDataSuperAdmin } from "../../data/sidebarSuperAdmin";
 import { MenuNavbarAdmin } from "../components/MenuNavbarAdmin";
-import { AjustesSuperAdmin } from "../components/AjustesSuperAdmin"; 
+import { AjustesSuperAdmin } from "../components/AjustesSuperAdmin";
 
 export const SidebarSuperAdmin = () => {
   return (

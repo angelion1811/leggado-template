@@ -25,7 +25,7 @@ export const Settings = () => {
     function closeModal() {setOpen(false)}
 
     const [isOpen2, setOpen2] = useState(false);
-    function openModal2() {setOpen2(true)}
+    //function openModal2() {setOpen2(true)}
     function closeModal2() {setOpen2(false)}
 
     const [isOpen3, setOpen3] = useState(false);
