@@ -23,6 +23,7 @@ import { Plans } from "./app/modules/home/components/plans";
 import { Settings } from "./app/modules/home/components/Settings";
 import { StartSuperAdmin } from "./app/modules/home/components/StartSuperAdmin";
 import { Layoutdashboard } from "./_core/layout/core/index4";
+import { Dashboad } from "./app/modules/home/components/Dashboard";
 
 const Router = () => {
   return (
@@ -87,7 +88,7 @@ const Router = () => {
         <Route path="/dashboard/superadmin/plans" element={ <LayoutSuperAdmin> <Plans /> </LayoutSuperAdmin> } 
         />  
 
-        <Route path="/dashboard/usuario/dashboard" element={<Layoutdashboard> <></> </Layoutdashboard>}
+        <Route path="/dashboard/usuario/dashboard" element={<Layoutdashboard> <Dashboad/> </Layoutdashboard>}
         />
        
       </Routes>
