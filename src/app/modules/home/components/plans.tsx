@@ -82,7 +82,7 @@ export const Plans = () => {
                         
                         <div className="row h-[100%] m-0 p-0 justify-center items-center">
                           <div className="col-12 h-[95%]">
-                            <p className="text-main text-center text-[1.3rem] xl:text-[1.3vw] text-center leading-loose">
+                            <p className="text-main text-center text-[1.1rem] xl:text-[1.3vw] text-center leading-loose">
                               Inventario actualizado <br/> 
                               Comunicación personal <br/>
                               Abogados especialistas en sucesiones. <br/>
@@ -115,7 +115,7 @@ export const Plans = () => {
                   button={
                       <button className="col-6 h-[30%] rounded-md bg-main"
                       onClick={()=>openModal()}>
-                        <h1 className="text-white text-[1rem] xl:text-[1.1vw]">Editar</h1>
+                        <h1 className="text-white text-[0.8rem] xl:text-[1.1vw]">Editar</h1>
                       </button>
                   }
                   />
@@ -153,7 +153,7 @@ export const Plans = () => {
                             
                             <div className="row h-[100%] m-0 p-0 justify-center items-center">
                               <div className="col-12 h-[95%]">
-                                <p className="text-main text-center text-[1.3rem] xl:text-[1.3vw] text-center leading-loose">
+                                <p className="text-main text-center text-[1.1rem] xl:text-[1.3vw] text-center leading-loose">
                                   Inventario actualizado <br/> 
                                   Comunicación personal <br/>
                                   Abogados especialistas en sucesiones. <br/>
@@ -185,7 +185,7 @@ export const Plans = () => {
                     button={
                       <button className="col-6 h-[30%] rounded-md bg-main"
                       onClick={()=>openModal()}>
-                        <h1 className="text-white text-[1rem] xl:text-[1.1vw]">Editar</h1>
+                        <h1 className="text-white text-[0.8rem] xl:text-[1.1vw]">Editar</h1>
                       </button>
                     }
                     />
@@ -223,7 +223,7 @@ export const Plans = () => {
                           
                           <div className="row h-[100%] m-0 p-0 justify-center items-center">
                             <div className="col-12 h-[95%]">
-                              <p className="text-main text-center text-[1.3rem] xl:text-[1.3vw] text-center leading-loose">
+                              <p className="text-main text-center text-[1.1rem] xl:text-[1.3vw] text-center leading-loose">
                                 Inventario actualizado <br/> 
                                 Comunicación personal <br/>
                                 Abogados especialistas en sucesiones. <br/>
@@ -255,7 +255,7 @@ export const Plans = () => {
                   button={
                     <button className="col-6 h-[30%] rounded-md bg-main"
                     onClick={()=>openModal()}>
-                      <h1 className="text-white text-[1rem] xl:text-[1.1vw]">Editar</h1>
+                      <h1 className="text-white text-[0.8rem] xl:text-[1.1vw]">Editar</h1>
                     </button>
                   }
                   />
