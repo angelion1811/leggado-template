@@ -10,7 +10,7 @@ interface Props {
 export const CardPlans = ({title, content, button}:Props) => {
   const cardClasse=[
     `h-[100vh] lg:h[70vh]  xl:h[70vh] m-0 p-0 col-10 md:col-6 lg:col-4 xl:col-3`,
-    `row m-0 p-0 h-[90%] w-[100%] sm:rounded-[1rem] md:rounded-[2rem] lg:rounded-[3rem] xl:rounded-[4rem] shadow-[0_5px_30px_rgb(0,0,0,0.5)]`,
+    `row m-0 p-0 h-[90%] w-[100%] sm:rounded-[1rem] md:rounded-[2rem] lg:rounded-[2rem] xl:rounded-[3rem] shadow-[0_5px_30px_rgb(0,0,0,0.5)]`,
     `row m-0 p-0 h-[10%] w-[100%] justify-center items-center`,
   ]
   return (
@@ -113,7 +113,7 @@ export const Plans = () => {
                   }
                   
                   button={
-                      <button className="col-6 h-[30%] rounded-md bg-main"
+                      <button className="col-6 h-[50%] rounded-md bg-main"
                       onClick={()=>openModal()}>
                         <h1 className="text-white text-[0.8rem] xl:text-[1.1vw]">Editar</h1>
                       </button>
@@ -183,7 +183,7 @@ export const Plans = () => {
                     } 
                     
                     button={
-                      <button className="col-6 h-[30%] rounded-md bg-main"
+                      <button className="col-6 h-[50%] rounded-md bg-main p-2"
                       onClick={()=>openModal()}>
                         <h1 className="text-white text-[0.8rem] xl:text-[1.1vw]">Editar</h1>
                       </button>
@@ -253,7 +253,7 @@ export const Plans = () => {
                   }
 
                   button={
-                    <button className="col-6 h-[30%] rounded-md bg-main"
+                    <button className="col-6 h-[50%] rounded-md bg-main"
                     onClick={()=>openModal()}>
                       <h1 className="text-white text-[0.8rem] xl:text-[1.1vw]">Editar</h1>
                     </button>
