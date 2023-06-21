@@ -58,6 +58,13 @@
   }
 }
 
+@font-face {
+  font-family: 'NeuePlakBlack';
+  src: url('./assets/fonts/neue-plak/Neue\ Plak\ Black.ttf');
+}
+*{
+  font-family: NeuePlakBlack;
+}
 .ReactCollapse--collapse {
   transition: height 500ms;
 }
