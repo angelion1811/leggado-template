@@ -18,7 +18,7 @@ export interface SidebarOption {
   url: string;
 }
 
-export const sidebarDataAdminMobile: SidebarOption[] = [
+export const sidebarDataSuperAdminMobile: SidebarOption[] = [
   {
     id: 10,
     title: "inicio",

@@ -10,6 +10,7 @@ import Properties from "./app/modules/DashBoardUser/pages/Properties";
 import { Suggestions } from "./app/modules/home/components/Suggestions";
 import { Payments } from "./app/modules/home/components/Payments";
 import { LayoutAdmin } from "./_core/layout/core/index2";
+import { LayoutSuperAdmin } from "./_core/layout/core/index3";
 import { Users } from "./app/modules/home/components/Users"
 import { Affiliates } from "./app/modules/home/components/Affiliates";
 import { Start } from "./app/modules/home/components/Start";
@@ -20,6 +21,7 @@ import { Summary } from "./app/modules/home/components/summary";
 import { EditProfile } from "./app/modules/home/components/EditProfile";
 import { Plans } from "./app/modules/home/components/plans";
 import { Settings } from "./app/modules/home/components/Settings";
+import { StartSuperAdmin } from "./app/modules/home/components/StartSuperAdmin";
 
 const Router = () => {
   return (
@@ -27,69 +29,63 @@ const Router = () => {
     
     
       <Routes>
-        <Route path="/" 
-          element={<LandingPage />} 
+        <Route path="/" element={<LandingPage />} 
         />
-        <Route path="/aviso-legal" 
-          element={<AvisoLegalPage />} 
+        <Route path="/aviso-legal" element={<AvisoLegalPage />} 
         />
-        <Route path="/dashboard/usuario" 
-          element={ <DashboadUser/>} 
+         <Route path="/legal-warning" element={<AvisoLegalPage />} 
         />
-        <Route path="/dashboard/usuario/summary" 
-          element={<Layout><Summary /></Layout>} 
+        <Route path="/privacy" element={<PrivacityPage />} 
         />
-        <Route path="/dashboard/usuario/faith-of-life" 
-          element={ <Layout><FaithOfLife/></Layout> } 
+        <Route path="/cookies-policy" element={<PoliticaCookiesPage />} 
         />
-        <Route path="/dashboard/usuario/properties" 
-          element={<Properties/>} 
+        <Route path="/terms-and-conditions" element={<TermsandConditionsPage />} 
         />
-        <Route path="/dashboard/usuario/beneficiaries" 
-          element={ <Layout> <Beneficiaries/> </Layout>}
+        <Route path="/prueba" element={<EditProfile />} 
         />
-        <Route path="/dashboard/admin" 
-          element={ <LayoutAdmin><></></LayoutAdmin> } 
+        <Route path="/login" element={<Login />} 
         />
-        <Route path="/dashboard/admin/start" 
-          element={ <LayoutAdmin> <Start/> </LayoutAdmin> } 
+
+        <Route path="/dashboard/usuario" element={ <DashboadUser/>} 
         />
-        <Route path="/dashboard/admin/affiliates" 
-          element={ <LayoutAdmin><Affiliates /></LayoutAdmin>} 
+        <Route path="/dashboard/usuario/summary" element={<Layout><Summary /></Layout>} 
         />
-        <Route path="/dashboard/admin/users" 
-          element={ <LayoutAdmin><Users/></LayoutAdmin> } 
+        <Route path="/dashboard/usuario/faith-of-life" element={ <Layout><FaithOfLife/></Layout> } 
         />
-        <Route path="/dashboard/admin/Payments" 
-          element={ <LayoutAdmin><Payments /></LayoutAdmin>} 
+        <Route path="/dashboard/usuario/properties" element={<Properties/>} 
         />
-        <Route path="/dashboard/admin/suggestions" 
-          element={<LayoutAdmin><Suggestions/></LayoutAdmin>} 
+        <Route path="/dashboard/usuario/beneficiaries" element={ <Layout> <Beneficiaries/> </Layout>}
         />
-        <Route path="/dashboard/admin/settings" 
-          element={ <LayoutAdmin><Settings /></LayoutAdmin>}
+        <Route path="/dashboard/admin" element={ <LayoutAdmin><></></LayoutAdmin> } 
         />
-        <Route path="/dashboard/admin/plans" 
-          element={ <LayoutAdmin> <Plans /> </LayoutAdmin> } 
+        <Route path="/dashboard/admin/start" element={ <LayoutAdmin> <Start/> </LayoutAdmin> } 
         />
-        <Route path="/legal-warning" 
-          element={<AvisoLegalPage />} 
+        <Route path="/dashboard/admin/affiliates" element={ <LayoutAdmin><Affiliates /></LayoutAdmin>} 
         />
-        <Route path="/privacy" 
-          element={<PrivacityPage />} 
+        <Route path="/dashboard/admin/users" element={ <LayoutAdmin><Users/></LayoutAdmin> } 
         />
-        <Route path="/cookies-policy" 
-          element={<PoliticaCookiesPage />} 
+        <Route path="/dashboard/admin/Payments" element={ <LayoutAdmin><Payments /></LayoutAdmin>} 
         />
-        <Route path="/terms-and-conditions" 
-          element={<TermsandConditionsPage />} 
+        <Route path="/dashboard/admin/suggestions" element={<LayoutAdmin><Suggestions/></LayoutAdmin>} 
         />
-        <Route path="/prueba" 
-          element={<EditProfile />} 
+        <Route path="/dashboard/admin/settings" element={ <LayoutAdmin><Settings /></LayoutAdmin>}
         />
-        <Route path="/login" 
-          element={<Login />} 
+        <Route path="/dashboard/admin/plans" element={ <LayoutAdmin> <Plans /> </LayoutAdmin> } 
         />
+
+        <Route path="/dashboard/superadmin" element={ <LayoutSuperAdmin><></></LayoutSuperAdmin> } 
+        />
+        <Route path="/dashboard/superadmin/start" element={ <LayoutSuperAdmin> <StartSuperAdmin/> </LayoutSuperAdmin> } 
+        />
+        <Route path="/dashboard/superadmin/users" element={ <LayoutSuperAdmin><Users/></LayoutSuperAdmin> } 
+        />
+        <Route path="/dashboard/superadmin/Payments" element={ <LayoutSuperAdmin><Payments /></LayoutSuperAdmin>} 
+        />
+        <Route path="/dashboard/superadmin/settings" element={ <LayoutSuperAdmin><Settings /></LayoutSuperAdmin>}
+        />
+        <Route path="/dashboard/superadmin/plans" element={ <LayoutSuperAdmin> <Plans /> </LayoutSuperAdmin> } 
+        />  
+       
       </Routes>
     </BrowserRouter>
   );
