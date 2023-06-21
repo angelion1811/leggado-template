@@ -2,9 +2,9 @@ import { useEffect } from "react";
 import "../../css/layout.css";
 import { Props } from "../../interfaces/global";
 import { Content } from "./Content";
-import { TopNavbar } from "./TopNavbar";
 import { HeaderMobileUsers } from "./HeaderMobileUsers";
 import { NavbarUsers } from "./NavbarUsers";
+import { TopNavbarDashboard } from "./TopNavbarDashboard";
 
 export const Layoutdashboard = ({ children }: Props) => {
   useEffect(() => {
@@ -23,7 +23,7 @@ export const Layoutdashboard = ({ children }: Props) => {
       <div className="flex">
         <NavbarUsers />
         <Content >
-          <TopNavbar />
+          <TopNavbarDashboard />
           <div className="md:mt-10 lg:mt-2">{children}</div>
         </Content>
       </div>
