@@ -89,7 +89,7 @@ export const Settings = () => {
 
                                     <div className="row m-0 h-[80%] p-0 justify-center items-center">
                                         <div className="col-6 h-[50%] m-0 p-0">
-                                            <Icon2 className="w-[100%] h-[100%] "/>
+                                            <Icon2 className="w-[100%] h-[100%]"/>
                                         </div>
                                     </div>
                                 </button>
@@ -97,15 +97,20 @@ export const Settings = () => {
 
                         <div className="col-10 md:col-3 mx-[1%]">
                             
-                            <button className="mt-3  box-container w-[100%] h-[80%] md:h-[95%] relative bg-white rounded-[2.5rem] shadow-[0_0_20px_rgba(0,0,0,0.5)] active:bg-blue-300 overflow-hidden"
-                            onClick={()=>openModal2()}>
-                                <div className="row m-0 h-[100%] p-0 justify-center items-center">
-                                    <div className="col-8 h-[100%] m-0 p-0">
-                                        <Icon3 className="w-[100%] h-[100%]"/>
+                        <button className="mt-3  box-container w-[100%] h-[80%] md:h-[95%] relative bg-white rounded-[2.5rem] shadow-[0_0_20px_rgba(0,0,0,0.5)] active:bg-blue-300"
+                                onClick={()=>openModal4()}>
+                                    <div className="row m-0 h-[20%] p-0 justify-center items-center">
+                                        <div className="col-10 h-[90%] m-0 p-0">
+                                            <h1 className="text-[4vw] md:text-[2vw] font-bold font-sans text-main">Cambiar Logo</h1>
+                                        </div>
                                     </div>
-                                </div>
-                            
-                            </button>
+
+                                    <div className="row m-0 h-[80%] p-0 justify-center items-center">
+                                        <div className="col-12 h-[100%] m-0 p-0 flex justify-center">
+                                            <Icon3 className="w-[52%] h-[78%] "/>
+                                        </div>
+                                    </div>
+                                </button>
                         </div>
 
                         <div className="col-10 md:col-3 mx-[1%]">
@@ -132,7 +137,7 @@ export const Settings = () => {
                             onClick={()=>openModal3()}>
                                 <div className="row m-0 h-[20%] p-0 justify-center items-center">
                                         <div className="col-11 h-[90%] m-0 p-0">
-                                            <h1 className="text-[4vw] md:text-[2vw] font-bold font-sans text-main">Cambiar método de pago</h1>
+                                            <h1 className="text-[4vw] md:text-[1.7vw] font-bold font-sans text-main">Cambiar método de pago</h1>
                                         </div>
                                     </div>
 
