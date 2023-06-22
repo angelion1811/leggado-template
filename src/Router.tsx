@@ -88,7 +88,7 @@ const Router = () => {
         <Route path="/dashboard/superadmin/plans" element={ <LayoutSuperAdmin> <Plans /> </LayoutSuperAdmin> } 
         />  
 
-        <Route path="/dashboard/usuario/dashboard" element={<Layoutdashboard> <Dashboad/> </Layoutdashboard>}
+        <Route path="dashboard/affiliates" element={<Layoutdashboard> <Dashboad/> </Layoutdashboard>}
         />
        
       </Routes>

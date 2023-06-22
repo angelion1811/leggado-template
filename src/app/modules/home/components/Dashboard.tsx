@@ -47,11 +47,11 @@ export const Dashboad = () => {
           </div>
         </section>
 
-        <div className="row min-h-[80vh] md:min-h-[40vh] mt-10 m-0 p-0 gap-[50%] md:gap-[3%] justify-center ">
-            <div className="col-10 md:col-7 bg-white rounded-3xl drop-shadow-md"> 
+        <div className="row min-h-[80vh] md:min-h-[40vh] mt-10 m-0 p-0 gap-[100%] md:gap-[3%] justify-center ">
+            <div className="col-10 xl:col-7 bg-white rounded-3xl drop-shadow-md"> 
               holas
             </div>
-            <div className="col-10 mt-2 md:mt-0 md:col-4 bg-white rounded-3xl drop-shadow-md"> 
+            <div className="col-10 xl:col-4 mt-2 md:mt-5 xl:mt-0 bg-white rounded-3xl drop-shadow-md"> 
               holas 2
             </div>
           </div>
@@ -68,7 +68,7 @@ export const Dashboad = () => {
                   </div>
                 </div>
 
-                <div className="col-12 md:col-8 text-[2.3vw] md:text-[1.7vw] text-main font-bold flex justify-center items-center">
+                <div className="col-12 md:col-8 text-[3.6vw] md:text-[1.7vw] text-main font-bold flex justify-center items-center">
                   <h1 className="">https://leggado.digital/admin</h1>
                 </div>
                 

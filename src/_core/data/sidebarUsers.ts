@@ -14,7 +14,7 @@ export const sidebarDataUsers: SidebarOption[] = [
   {
     id: 10,
     title: "Dashboard",
-    url: "/dashboard/usuario/dashboard",
+    url: "",
     Icon: Inicio,
   }
 ];

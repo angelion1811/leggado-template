@@ -15,7 +15,7 @@ export const EditTablePayments = ({closeEdit}:Props) => {
           <button onClick={() => closeEdit()} className="w-[10%] text-main text-xl">x</button>
         </div>
         
-        <form className="ml-2 grid gap-1 overflow-y-scroll">
+        <form className="ml-2 grid gap-1 ">
           <label htmlFor="users" className="mt-2 font-bold text-main text-xl">Usuario</label>          
           <input type="text" id="users" className="shadow-xl border border-gray-400 rounded-md w-[60%] md:w-[45%] outline-none"/>
 
