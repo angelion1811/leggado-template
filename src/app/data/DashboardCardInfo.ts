@@ -7,7 +7,7 @@ export const DashboardCardInfo = {
     {
       title: "VENTAS",
       Icon: USUARIOS,
-      cantidad: "1520",
+      cantidad: "1,520",
       color: "[#312976]",
       fill: "fill-[#312976]",
       porcentaje: 12,
@@ -16,7 +16,7 @@ export const DashboardCardInfo = {
     {
       title: "INGRESOS",
       Icon: PAGOS,
-      cantidad: "1520",
+      cantidad: "1,520",
       color: "[#4B9E65]",
       fill: "fill-[#4B9E65]",
       porcentaje: 12,
@@ -25,7 +25,7 @@ export const DashboardCardInfo = {
     {
       title: "COMPARTIDO",
       Icon: AFILIADOS,
-      cantidad: "1520",
+      cantidad: "1,520",
       color: "[#F1A300]",
       fill: "fill-[#F1A300]",
       porcentaje: 12,
