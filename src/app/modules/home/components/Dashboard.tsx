@@ -1,5 +1,7 @@
-import { SummaryCards } from "./SummaryCards";
-import { SummaryCardInfo } from "../../../data/SummaryCardInfo";
+import { DashboardCards } from "./DashboardCards";
+import { DashboardCardInfo } from "../../../data/DashboardCardInfo";
+import { ReactComponent as Copy } from "../../../../assets/media/svg/copy.svg";
+import { ReactComponent as Share } from "../../../../assets/media/svg/share.svg";
 
 export const Dashboad = () => {
   
@@ -8,20 +10,87 @@ export const Dashboad = () => {
       
         
         <section className="mx-auto bg-white rounded-3xl drop-shadow-md p-3">
+          <div className="row m-0 mb-5 p-0  gap-[40%]">
+                    <div className="col-5 p-2 pl-10">
+                      <h1 className="text-base xl:text-[1.5vw]  font-bold font-sans text-main">DESCRIPCIÓN GENERAL</h1>
+                    </div>
 
-          <div className="p-2 pl-10">
-            <h1 className="text-base xl:text-2xl font-bold font-sans text-main">DESCRIPCIÓN GENERAL</h1>
+                    <div className="col-2 flex justify-center items-center ">
+                      <div className="row h-[50%] md:h-[80%] m-0 p-0 justify-center ">
+                        <select className="col-12 border border-main outline-none rounded-lg ">
+                          <option value="Lunes">Lunes</option>
+                          <option value="Martes">Martes</option>
+                          <option value="Miercoles">Miercoles</option>
+                          <option value="Jueves">Jueves</option>
+                          <option value="Viernes">Viernes</option>
+                          <option value="Sabado">Sabado</option>
+                          <option value="Domingo">Domingo</option>
+                        </select>
+                      </div>
+                    </div>
           </div>
 
           <div className="box-container mx-auto row flex justify-center">
 
-            {SummaryCardInfo.first.map((elem) => (
-              <SummaryCards title={elem.title} Icon={elem.Icon} cantidad={elem.cantidad} text={elem.text}/>
+            {DashboardCardInfo.first.map((elem, index) => (
+              <DashboardCards  
+              key={`StartCardInfo-${index}`}
+              title={elem.title} 
+              Icon={elem.Icon} 
+              cantidad={elem.cantidad} 
+              color={elem.color}
+              fill={elem.fill}
+              porcentaje={elem.porcentaje}
+              signo={elem.signo} />
             ))}
 
           </div>
-          
         </section>
+
+        <div className="row min-h-[80vh] md:min-h-[40vh] mt-10 m-0 p-0 gap-[50%] md:gap-[3%] justify-center ">
+            <div className="col-10 md:col-7 bg-white rounded-3xl drop-shadow-md"> 
+              holas
+            </div>
+            <div className="col-10 mt-2 md:mt-0 md:col-4 bg-white rounded-3xl drop-shadow-md"> 
+              holas 2
+            </div>
+          </div>
+
+          <div className="row mt-10 m-0 p-0 gap-[10%] justify-center">
+            <div className="col-8 min-h-[8vh] bg-white rounded-3xl drop-shadow-md">
+              <div className="row m-0 p-0 h-[100%]">
+                
+              <div className="col-2 ">
+                  <div className="row m-0 h-[100%] p-0 justify-center items-center">
+                    <div className="col-8 h-[73%] m-0 p-0 rounded-full flex justify-center items-center">
+                        <Copy className="w-[50%] h-[50%] fill-main"/>
+                    </div>
+                  </div>
+                </div>
+
+                <div className="col-8 text-[2.3vw] md:text-[1.7vw] text-main font-bold flex justify-center items-center">
+                  <h1 className="">https://leggado.digital/admin</h1>
+                </div>
+                
+                <div className="col-1">
+                  <div className="row m-0 h-[100%] p-0 justify-center items-center">
+                    <div className="col-8 h-[73%] m-0 p-0 rounded-full bg-main flex justify-center items-center">
+                        <Copy className="w-[50%] h-[50%] fill-white"/>
+                    </div>
+                  </div>
+                </div>
+                  
+                <div className="col-1">
+                  <div className="row m-0 h-[100%] p-0 justify-center items-center">
+                    <div className="col-8 h-[73%] m-0 p-0 rounded-full bg-main flex justify-center items-center">
+                        <Share className="w-[50%] h-[50%] fill-white"/>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
     </>
   );
 };
