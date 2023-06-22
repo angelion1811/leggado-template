@@ -7,14 +7,14 @@ export const AddUsers = ({ closeAgg }:Props) => {
   
   return (
     <div className="box-content mx-auto md:ml-[21%]  w-[77%] h-[37rem]">
-      <div className="box-container relative mx-auto top-[15%] w-[100%] md:w-[40%] h-[78%] bg-white rounded-xl ">
+      <div className="box-container relative mx-auto top-[15%] w-[100%] md:w-[40%] h-[85%] bg-white rounded-xl ">
         
         <div className="flex w-full">
           <h1 className="w-[90%] pl-[38%] md:pl-[42%] text-main text-xl font-bold">Añadir</h1>
           <button onClick={() => closeAgg()} className="w-[10%] text-main text-xl">x</button>
         </div>
         
-        <form className="ml-2 grid gap-1 overflow-y-scroll">
+        <form className="ml-2 grid gap-1 ">
           <label htmlFor="name" className="mt-2 font-bold text-main text-xl">Nombre y Apellido</label>          
           <input type="text" id="name" className="shadow-xl border border-gray-400 rounded-md w-[60%] md:w-[45%] outline-none"/>
 

@@ -60,7 +60,7 @@ export const Dashboad = () => {
             <div className="col-8 min-h-[8vh] bg-white rounded-3xl drop-shadow-md">
               <div className="row m-0 p-0 h-[100%]">
                 
-              <div className="col-2 ">
+              <div className="invisible md:visible col-2 ">
                   <div className="row m-0 h-[100%] p-0 justify-center items-center">
                     <div className="col-8 h-[73%] m-0 p-0 rounded-full flex justify-center items-center">
                         <Copy className="w-[50%] h-[50%] fill-main"/>
@@ -68,11 +68,11 @@ export const Dashboad = () => {
                   </div>
                 </div>
 
-                <div className="col-8 text-[2.3vw] md:text-[1.7vw] text-main font-bold flex justify-center items-center">
+                <div className="col-12 md:col-8 text-[2.3vw] md:text-[1.7vw] text-main font-bold flex justify-center items-center">
                   <h1 className="">https://leggado.digital/admin</h1>
                 </div>
                 
-                <div className="col-1">
+                <div className="invisible md:visible col-1">
                   <div className="row m-0 h-[100%] p-0 justify-center items-center">
                     <div className="col-8 h-[73%] m-0 p-0 rounded-full bg-main flex justify-center items-center">
                         <Copy className="w-[50%] h-[50%] fill-white"/>
@@ -80,7 +80,7 @@ export const Dashboad = () => {
                   </div>
                 </div>
                   
-                <div className="col-1">
+                <div className=" invisible md:visible col-1">
                   <div className="row m-0 h-[100%] p-0 justify-center items-center">
                     <div className="col-8 h-[73%] m-0 p-0 rounded-full bg-main flex justify-center items-center">
                         <Share className="w-[50%] h-[50%] fill-white"/>
