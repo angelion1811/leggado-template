@@ -136,7 +136,7 @@ export const Settings = () => {
                             <div className="col-10 md:col-3 mx-[1%]">
                             
                                 <button className="mt-3  box-container w-[100%] h-[80%] md:h-[80%] relative bg-white rounded-[2.5rem] shadow-[0_0_20px_rgba(0,0,0,0.5)] active:bg-blue-300"
-                                onClick={()=>openModal()}>
+                                onClick={()=>openModal3()}>
                                     <div className="row m-0 h-[20%] p-0 justify-center items-center">
                                         <div className="col-10 h-[90%] m-0 p-0">
                                             <h1 className="text-[4vw] md:text-[1.8vw] font-bold font-sans text-main">Cambiar favicon</h1>
