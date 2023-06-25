@@ -4,6 +4,7 @@ import { useState } from "react";
 import { ModalUsers } from "./modalUsers";
 import { Settings } from "./modalSettings";
 import {ReactComponent as Tuerca} from "../../../../assets/media/svg/DASHBOARD USUARIO/tuerca.svg"
+import { ModalTutoStep5 } from "./modaltutostep5";
 
 export const FaithOfLifeguia = () => {
   const Icon = Tuerca;
@@ -11,9 +12,14 @@ export const FaithOfLifeguia = () => {
   function openModal() {setOpen(true)}
   function closeModal() {setOpen(false)}
   
-  
+  const isOpenguia = useState(false);
+
   return (
     <>
+
+      <ModalUsers isOpen={isOpenguia}>
+        <ModalTutoStep5 link={"/dashboard/usuario/summary"} close={"/dashboard/usuario/faith-of-life"}/>
+      </ModalUsers>
 
     <ModalUsers isOpen={isOpen}>
       <Settings close={closeModal}/>
@@ -25,7 +31,7 @@ export const FaithOfLifeguia = () => {
         <h1 className="text-sm lg:text-xl font-bold font-sans text-main ">FE DE VIDA</h1>
       </div>
       
-      <div className="mx-auto mt-2 mb-4 overflow-auto w-[95%]">
+      <div className="mx-auto mt-2 mb-4 overflow-auto w-[95%] min-h-[20rem]">
         <table className="mt-2 w-[100%] h-auto table-fixed">
           
           <thead>
