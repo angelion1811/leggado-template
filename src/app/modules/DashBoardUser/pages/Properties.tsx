@@ -12,6 +12,8 @@ export const Properties = () =>{
     function closeModal() {setOpen(false)}
     return (
         <Layout>
+
+
             
             <ModalUsers isOpen={isOpen}>
                 <Email close={closeModal}/>

@@ -24,6 +24,9 @@ import { Settings } from "./app/modules/home/components/Settings";
 import { StartSuperAdmin } from "./app/modules/home/components/StartSuperAdmin";
 import { Layoutdashboard } from "./_core/layout/core/index4";
 import { Dashboad } from "./app/modules/home/components/Dashboard";
+import { Beneficiariesguia } from "./app/modules/home/components/Beneficiaries copy";
+import Propertiesguia from "./app/modules/DashBoardUser/pages/Propertiesguia";
+import { FaithOfLifeguia } from "./app/modules/home/components/FaithOfLife copy";
 
 const Router = () => {
   return (
@@ -54,9 +57,15 @@ const Router = () => {
         />
         <Route path="/dashboard/usuario/faith-of-life" element={ <Layout><FaithOfLife/></Layout> } 
         />
+        <Route path="/dashboard/usuario/faith-of-life." element={ <Layout><FaithOfLifeguia/></Layout> } 
+        />
         <Route path="/dashboard/usuario/properties" element={<Properties/>} 
         />
+        <Route path="/dashboard/usuario/properties." element={<Propertiesguia/>} 
+        />
         <Route path="/dashboard/usuario/beneficiaries" element={ <Layout> <Beneficiaries/> </Layout>}
+        />
+        <Route path="/dashboard/usuario/beneficiaries." element={ <Layout> <Beneficiariesguia/> </Layout>}
         />
         <Route path="/dashboard/admin" element={ <LayoutAdmin><></></LayoutAdmin> } 
         />

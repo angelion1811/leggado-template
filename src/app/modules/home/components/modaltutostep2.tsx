@@ -1,13 +1,14 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
 
+import { Link } from "react-router-dom";
 import perfil from "../../../../assets/media/images/Leggado-perfil.png";
 
 interface Props {
-  open: any;
+  link: string;
   closeStep: any;
   close: any;
 }
-export const ModalTutoStep2 = ({open, close, closeStep}:Props) => {
+export const ModalTutoStep2 = ({link, close, closeStep}:Props) => {
   
   return (
     
@@ -22,18 +23,28 @@ export const ModalTutoStep2 = ({open, close, closeStep}:Props) => {
             
             <hr className="bg-main ml-[1.1rem] md:ml-0 h-[0.13rem] w-[85%] md:w-[100%] "/>
             
-            <div className="row mt-[4rem] md:mt-[2rem] justify-center md:justify-end ">
-              <div className="col-4 md:col-2 flex justify-center ">
-                <button className="text-center"
-                onClick={()=>close()}>
-                  <h1 className="text-main text-[1rem] md:text-[1rem]">Omitir</h1>
-                </button>
+            <div className="row mt-[4rem] md:mt-[2rem] justify-center md:justify-around ">
+              
+              <div className="col-2">
+                <p className="text-[1rem]">1/5</p>
               </div>
-              <div className="col-4 md:col-4">
-                <button className="bg-main text-center rounded-full"
-                onClick={()=>open()}>
-                  <h1 className="py-1 px-6 text-white font-bold text-[1rem] md:text-[1rem]" >siguiente</h1>
-                </button>
+
+              <div className="row justify-start gap-3 md:justify-between">
+                <div className="col-4 md:col-2 flex justify-center ">
+                  <button className="text-center"
+                  onClick={()=>close()}>
+                    <h1 className="text-main text-[1rem] md:text-[1rem]">Omitir</h1>
+                  </button>
+                </div>
+                <div className="col-4 md:col-4">
+                  <Link
+                  to={link}
+                  >
+                    <div  className="bg-main w-[7rem] text-center rounded-full">
+                      <h1 className="py-1 px-6 text-white font-bold text-[1rem] md:text-[1rem]" >siguiente</h1>
+                    </div>
+                  </Link>
+                </div>
               </div>
             </div>
           </div>

@@ -28,7 +28,7 @@ export const Summary = () => {
     </ModalUsers>
       
     <ModalUsers isOpen={isOpen2}>
-      <ModalTutoStep2 open={openModal3} close={closeModal2} closeStep = {closeModal}/>
+      <ModalTutoStep2 link={"/dashboard/usuario/beneficiaries."} close={closeModal2} closeStep = {closeModal}/>
     </ModalUsers>
 
     <ModalUsers isOpen={isOpen3}>
