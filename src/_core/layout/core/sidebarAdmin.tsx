@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 import { ImExit } from "react-icons/im";
 import { sidebarDataAdmin } from "../../data/sidebarAdmin";
 import { MenuNavbarAdmin } from "../components/MenuNavbarAdmin";
-import { Ajustes } from "../components/Ajustes";
+import { AjustesAdmin } from "../components/AjustesAdmin";
 
 export const SidebarAdmin = () => {
   return (
@@ -12,7 +12,7 @@ export const SidebarAdmin = () => {
           <MenuNavbarAdmin key={elem.id} item={elem}/>
         ))}
 
-        <Ajustes/>      
+        <AjustesAdmin/>      
       </ul>
       
       

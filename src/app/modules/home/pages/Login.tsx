@@ -9,7 +9,7 @@ export const Login = () => {
   const navigate = useNavigate();
   const goToDashBoard = () =>{
     console.log("qui")
-    navigate("/Dashboard");
+    navigate("/Dashboard/usuario/summary");
   }
   return (
     <section className="bg-cover bg-formContact bg-center ">

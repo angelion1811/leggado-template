@@ -35,7 +35,7 @@ export const TablePayments = ({cant, search, edit}: prop ) => {
                   <th className="px-2 text-xs  lg:text-lg font-bold text-main">Fecha</th>
                   <th className="px-2 text-xs  lg:text-lg font-bold text-main">Hora</th>
                   <th className="px-2 text-xs  lg:text-lg font-bold text-main">Metodo</th>
-                  <th className="px-2 text-xs  lg:text-lg font-bold text-main">factura</th>
+                  <th className="px-2 text-xs  lg:text-lg font-bold text-main">Factura</th>
                   <th className="px-2 text-xs  lg:text-lg font-bold text-main">Opciones</th>
               
                 </tr>

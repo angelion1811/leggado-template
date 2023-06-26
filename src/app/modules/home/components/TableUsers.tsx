@@ -36,8 +36,8 @@ export const TableUsers = ({cant, search, edit}: prop ) => {
                   <th className="px-2 text-xs w-[10%] lg:text-lg font-bold text-main">Registros</th>
                   <th className="px-2 text-xs lg:text-lg font-bold text-main">Correo electronico</th>
                   <th className="px-2 text-xs w-[10%] lg:text-lg font-bold text-main">Suscripción</th>
-                  <th className="px-2 text-xs w-[10%]  lg:text-lg font-bold text-main">afiliado</th>
-                  <th className="px-2 text-xs w-[10%]  lg:text-lg font-bold text-main">fe de vida</th>
+                  <th className="px-2 text-xs w-[10%]  lg:text-lg font-bold text-main">Afiliado</th>
+                  <th className="px-2 text-xs w-[10%]  lg:text-lg font-bold text-main">Fe de vida</th>
                   <th className="px-2 text-xs w-[10%]  lg:text-lg font-bold text-main">Opciones</th>
               
                 </tr>

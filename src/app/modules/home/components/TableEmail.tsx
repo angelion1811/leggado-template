@@ -12,9 +12,9 @@ export const TableEmail = () => {
             <thead>
               <tr>
                 <th className="text-xs  lg:text-base font-bold text-main ">Correo</th>
-                <th className="text-xs  lg:text-base font-bold text-main">ubicacion de la contraseña</th>
-                <th className="text-xs  lg:text-base font-bold text-main">beneficiario</th>
-                <th className="text-xs  lg:text-base font-bold text-main">valor</th>
+                <th className="text-xs  lg:text-base font-bold text-main">Ubicacion de la contraseña</th>
+                <th className="text-xs  lg:text-base font-bold text-main">Beneficiario</th>
+                <th className="text-xs  lg:text-base font-bold text-main">Valor</th>
             
               </tr>
             </thead>

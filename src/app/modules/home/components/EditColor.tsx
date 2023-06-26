@@ -127,7 +127,7 @@ export const EditColor = ({ close }:Props) => {
                 
                 <div className="row  mt-1 m-0 p-0 w-[90%] md:w-full h-[30%] md:h-[7%] justify-end">
                   <div className="col-2 relative">
-                    <button onClick={() => close()} className="bg-main text-white px-1 rounded-lg text-[1rem] absolute top-[5%]">guardar</button>
+                    <button onClick={() => close()} className="bg-main text-white px-1 rounded-lg text-[1rem] absolute right-[50%] top-[5%]">Guardar</button>
                   </div>
                 </div>
                 

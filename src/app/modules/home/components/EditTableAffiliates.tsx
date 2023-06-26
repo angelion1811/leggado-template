@@ -16,7 +16,7 @@ export const EditTableAffiliates = ({closeEdit}:Props) => {
         </div>
         
         <form className="ml-2 grid gap-1">
-          <label htmlFor="name" className="mt-2 font-bold text-main text-xl">Nombre y apellido</label>          
+          <label htmlFor="name" className="mt-2 font-bold text-main text-xl">Nombre y Apellido</label>          
           <input type="text" id="name" className="shadow-xl border border-gray-400 rounded-md w-[60%] md:w-[45%] outline-none"/>
 
           <label htmlFor="records" className="mt-2 font-bold text-main text-xl">Registros</label>
@@ -28,8 +28,8 @@ export const EditTableAffiliates = ({closeEdit}:Props) => {
           <label htmlFor="redirection" className="mt-2 font-bold text-main text-xl">Redireccion</label> 
           <input type="url" id="redirection" className="shadow-xl border border-gray-400 rounded-md w-[60%] md:w-[45%] appearance-none outline-none"/>
 
-          <div className="relative top-7 left-[35%] md:left-[40%] text-center w-[30%] md:w-[13%] h-[100%] bg-main rounded-md">
-            <input className="text-white cursor-pointer" type="submit" value="agregar" />
+          <div className="relative top-7 left-[35%] md:left-[40%] text-center w-[30%] md:w-[25%] h-[100%] bg-main rounded-md">
+            <input className="text-white cursor-pointer" type="submit" value="Agregar" />
           </div>
         </form>
       </div>

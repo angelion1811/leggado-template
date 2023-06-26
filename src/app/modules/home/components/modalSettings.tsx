@@ -17,14 +17,14 @@ export const Settings = ({ close }:Props) => {
         <form className="w-full grid gap-1 justify-items-center">
           
 
-          <label htmlFor="relation" className="mt-2 font-bold text-main text-base md:text-xl">prioridad</label>
+          <label htmlFor="relation" className="mt-2 font-bold text-main text-base md:text-xl">Prioridad</label>
           <select id="relation" className="shadow-xl border border-gray-400 rounded-md w-[60%] md:w-[45%] outline-none">
-            <option>semanal</option>
-            <option>mensual</option>
-            <option>anual</option>
+            <option>Semanal</option>
+            <option>Mensual</option>
+            <option>Anual</option>
           </select>
           
-          <label htmlFor="name" className="mt-2 font-bold text-main text-base md:text-xl">pin</label>          
+          <label htmlFor="name" className="mt-2 font-bold text-main text-base md:text-xl">Pin</label>          
           <input type="password" id="name" className="shadow-xl border border-gray-400 rounded-md w-[60%] md:w-[45%] outline-none"/>
           
           
