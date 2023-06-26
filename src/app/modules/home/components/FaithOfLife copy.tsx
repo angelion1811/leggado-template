@@ -18,7 +18,7 @@ export const FaithOfLifeguia = () => {
     <>
 
       <ModalUsers isOpen={isOpenguia}>
-        <ModalTutoStep5 link={"/dashboard/usuario/summary"} close={"/dashboard/usuario/faith-of-life"}/>
+        <ModalTutoStep5 link={"/dashboard/usuario/summary."} close={"/dashboard/usuario/faith-of-life"}/>
       </ModalUsers>
 
     <ModalUsers isOpen={isOpen}>

@@ -21,14 +21,14 @@ export const ModalTutoStep4 = ({link, close, }:Props) => {
             
             <hr className="bg-main ml-[1.1rem] md:ml-[1.1rem] h-[0.13rem] w-[85%] md:w-[90%] "/>
             
-            <div className="row mt-[1.3rem] md:mt-[2rem] justify-center md:justify-around">
+            <div className="row mt-[1.3rem] md:mt-[2rem] justify-center gap-2 lg:gap-0 lg:justify-around">
               
-              <div className="col-2">
+              <div className="col-2 ">
                 <p className="text-[1rem]">3/5</p>
               </div>
 
-              <div className="row justify-start gap-3 md:gap-9 ">
-                <div className="col-4 md:col-2 flex justify-center ">
+              <div className="row justify-start  lg:gap-9">
+                <div className="col-4 md:col-2 flex justify-center">
                   <Link className="text-center"
                   to={close}>
                     <h1 className="text-main text-[1rem] md:text-[1rem]">Omitir</h1>

@@ -27,6 +27,7 @@ import { Dashboad } from "./app/modules/home/components/Dashboard";
 import { Beneficiariesguia } from "./app/modules/home/components/Beneficiaries copy";
 import Propertiesguia from "./app/modules/DashBoardUser/pages/Propertiesguia";
 import { FaithOfLifeguia } from "./app/modules/home/components/FaithOfLife copy";
+import { Summaryguia } from "./app/modules/home/components/summaryguia";
 
 const Router = () => {
   return (
@@ -54,6 +55,8 @@ const Router = () => {
         <Route path="/dashboard/usuario" element={ <DashboadUser/>} 
         />
         <Route path="/dashboard/usuario/summary" element={<Layout><Summary /></Layout>} 
+        />
+        <Route path="/dashboard/usuario/summary." element={<Layout><Summaryguia/></Layout>} 
         />
         <Route path="/dashboard/usuario/faith-of-life" element={ <Layout><FaithOfLife/></Layout> } 
         />
