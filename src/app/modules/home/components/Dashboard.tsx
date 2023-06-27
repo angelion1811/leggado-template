@@ -3,6 +3,7 @@ import { DashboardCardInfo } from "../../../data/DashboardCardInfo";
 import { ReactComponent as Copy } from "../../../../assets/media/svg/copy.svg";
 import { ReactComponent as Share } from "../../../../assets/media/svg/share.svg";
 import {DonutChart} from "../components/DonutChart"
+import {LinesChart2} from "../components/LineChart2"
 export const Dashboad = () => {
   
   return (
@@ -48,17 +49,51 @@ export const Dashboad = () => {
         </section>
 
         <div className="row min-h-[80vh] md:min-h-[40vh] mt-10 m-0 p-0 gap-[100%] md:gap-[3%] justify-center ">
-            <div className="col-10 xl:col-7 bg-white rounded-3xl drop-shadow-md"> 
+          <div className="col-10 xl:col-7 bg-white rounded-3xl drop-shadow-md"> 
               <div  className="row">
                 <div className="col-10 p-2 pl-10">
                   <h1 className="text-base xl:text-[1.5vw]  font-bold font-sans text-main">Estadísticas de ganancias</h1>
                 </div>
+                <div className="col col-12 justify-center">
+                  <div className="row justify-center">
+                    <div className="col-3">
+                      <p>Esta Semana </p>
+                      <p>5,265</p>
+                    </div>
+                    <div className="col-3">
+                      <p>Semana Pasada </p>
+                      <p>1,199</p>
+                    </div>
+                    <div className="col-3">
+                      <div className="row">
+                        <div className="col-12 flex justify-center items-center ">
+                          <div className="row h-[50%] md:h-[80%] m-0 p-0 justify-center ">
+                            <select className="col-12 border border-main outline-none rounded-lg ">
+                              <option value="Lunes">Lunes</option>
+                              <option value="Martes">Martes</option>
+                              <option value="Miercoles">Miercoles</option>
+                              <option value="Jueves">Jueves</option>
+                              <option value="Viernes">Viernes</option>
+                              <option value="Sabado">Sabado</option>
+                              <option value="Domingo">Domingo</option>
+                            </select>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
                 <div className="col col-12">
-
+                  <div className="row justify-center">
+                    <div className="col col-10 justify-center">
+                      <LinesChart2/>
+                    </div>
+                  </div>
                 </div>
               </div>
             </div>
-            <div className="col-10 xl:col-4 mt-2 md:mt-5 xl:mt-0 bg-white rounded-3xl drop-shadow-md"> 
+            
+          </div>
+          <div className="col-10 xl:col-4 mt-2 md:mt-5 xl:mt-0 bg-white rounded-3xl drop-shadow-md"> 
               <div  className="row">
                 <div className="col-10 p-2 pl-10">
                   <h1 className="text-base xl:text-[1.5vw]  font-bold font-sans text-main">DESCRIPCIÓN GENERAL</h1>
@@ -89,8 +124,6 @@ export const Dashboad = () => {
                 </div>
               </div>
             </div>
-          </div>
-
           <div className="row mt-10 m-0 p-0 gap-[10%] justify-center">
             <div className="col-8 min-h-[8vh] bg-white rounded-3xl drop-shadow-md">
               <div className="row m-0 p-0 h-[100%]">
@@ -126,6 +159,7 @@ export const Dashboad = () => {
               </div>
             </div>
           </div>
+        </div>
     </>
   );
 };
