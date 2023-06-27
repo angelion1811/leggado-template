@@ -23,7 +23,7 @@ export const HeaderLandingPage = () => {
                 ))}
               </ul>
               <div>
-                <Link to='registrarse' className="ml-[30px] py-[9px] px-[29px] bg-transparent font-semibold rounded-full
+                <Link to='/register' className="ml-[30px] py-[9px] px-[29px] bg-transparent font-semibold rounded-full
                 transition-all duration-300 text-base cursor-pointer overflow-visible border text-gray-800 opacity-80">{t("check in")}</Link>
               </div>
             </div>

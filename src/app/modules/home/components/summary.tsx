@@ -16,7 +16,7 @@ export const Summary = () => {
   function closeModal2() {setOpen2(false)}
 
   const [isOpen3, setOpen3] = useState(false);
-  function openModal3() {setOpen3(true)}
+  //function openModal3() {setOpen3(true)}
   function closeModal3() {setOpen3(false)}
 
     
@@ -32,7 +32,7 @@ export const Summary = () => {
     </ModalUsers>
 
     <ModalUsers isOpen={isOpen3}>
-      <ModalTutoStep6 close={closeModal3} closeStep = {closeModal2}/>
+      <ModalTutoStep6 close={closeModal3}/>
     </ModalUsers>
         
         <section className="mx-auto bg-white rounded-3xl drop-shadow-md p-3">

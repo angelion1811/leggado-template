@@ -6,7 +6,7 @@ import volundates from "../../../../assets/media/images/Leggado-voluntades.png"
 interface Props {
   close: any;
 }
-export const ModalTutoStep6 = ({ close }:Props) => {
+export const ModalTutoStep6 = ({ close  }:Props) => {
   
   return (
     

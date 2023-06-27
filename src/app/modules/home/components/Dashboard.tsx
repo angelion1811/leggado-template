@@ -2,7 +2,7 @@ import { DashboardCards } from "./DashboardCards";
 import { DashboardCardInfo } from "../../../data/DashboardCardInfo";
 import { ReactComponent as Copy } from "../../../../assets/media/svg/copy.svg";
 import { ReactComponent as Share } from "../../../../assets/media/svg/share.svg";
-
+import {DonutChart} from "../components/DonutChart"
 export const Dashboad = () => {
   
   return (
@@ -49,10 +49,45 @@ export const Dashboad = () => {
 
         <div className="row min-h-[80vh] md:min-h-[40vh] mt-10 m-0 p-0 gap-[100%] md:gap-[3%] justify-center ">
             <div className="col-10 xl:col-7 bg-white rounded-3xl drop-shadow-md"> 
-              holas
+              <div  className="row">
+                <div className="col-10 p-2 pl-10">
+                  <h1 className="text-base xl:text-[1.5vw]  font-bold font-sans text-main">Estadísticas de ganancias</h1>
+                </div>
+                <div className="col col-12">
+
+                </div>
+              </div>
             </div>
             <div className="col-10 xl:col-4 mt-2 md:mt-5 xl:mt-0 bg-white rounded-3xl drop-shadow-md"> 
-              holas 2
+              <div  className="row">
+                <div className="col-10 p-2 pl-10">
+                  <h1 className="text-base xl:text-[1.5vw]  font-bold font-sans text-main">DESCRIPCIÓN GENERAL</h1>
+                </div>
+                <div className="col col-12">
+                  <div className="row justify-center">
+                    <div className="col col-10 justify-center">
+                      <DonutChart/>
+                    </div>
+
+                  </div>
+                </div>
+                <div className="col col-12 justify-center">
+                  <div className="row justify-center">
+                    <div className="col-3">
+                      <p>Verde </p>
+                      <p>5,265</p>
+                    </div>
+                    <div className="col-3">
+                      <p>Morado </p>
+                      <p>1,199</p>
+                    </div>
+                    <div className="col-3">
+                      <p>Celeste </p>
+                      <p>19,535</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
 
