@@ -19,12 +19,12 @@ ChartJS.register(
 
 export const DonutChart =() => {
     const midata = {
-        labels: ["Yes", "No"],
+        labels: ["", "", ""],
         datasets:[{
             label:"Poll",
-            data:[ 3 , 6 ],
-            backgroundColor: ["orange", "red"],
-            borderColor: ["orange", "red"],
+            data:[ 3 , 6, 7 ],
+            backgroundColor: ["#4B9E65", "#312976", "#F1A300"],
+            borderColor: ["#4B9E65", "#312976", "#F1A300"],
         }]
         
     };

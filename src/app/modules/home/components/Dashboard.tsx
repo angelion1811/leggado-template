@@ -58,11 +58,11 @@ export const Dashboad = () => {
                   <div className="row justify-center">
                     <div className="col-3">
                       <p>Esta Semana </p>
-                      <p>5,265</p>
+                      <p className="font-bold text-xl text-[rgba(37, 41, 88, 0.5)]">• 5,265</p>
                     </div>
                     <div className="col-3">
                       <p>Semana Pasada </p>
-                      <p>1,199</p>
+                      <p className="font-bold text-xl text-[rgba(2, 51, 91, 0.5)]"> • 1,199</p>
                     </div>
                     <div className="col-3">
                       <div className="row">
@@ -106,19 +106,48 @@ export const Dashboad = () => {
 
                   </div>
                 </div>
-                <div className="col col-12 justify-center">
-                  <div className="row justify-center">
+                <div className="col col-12 justify-center py-5">
+                  <div className="row justify-center pl-5">
                     <div className="col-3">
-                      <p>Verde </p>
-                      <p>5,265</p>
+                      <div className="row">
+                        <div className="col col-1 justify-center items-center">
+                          <span className="text-center text-3xl text-[#4B9E65] font-bold">
+                          •
+                          </span>
+                        </div>
+                        <div className="col col-8 mx-0 px-0">
+                          <p className="font-bold text-main text-md">Verde </p>
+                          <p className="font-bold text-[#4B9E65] text-lg ">5,265</p>
+                        </div>
+                      </div>
                     </div>
                     <div className="col-3">
-                      <p>Morado </p>
-                      <p>1,199</p>
+                      <div className="row">
+                        <div className="col col-1 justify-center items-center">
+                          <span className="text-center text-3xl text-[#312976] font-bold">
+                          •
+                          </span>
+                        </div>
+                        <div className="col col-8 mx-0 px-0">
+                          <p className="font-bold text-main text-md">Morado </p>
+                          <p className="font-bold text-[#312976] text-lg ">1,199</p>
+                        </div>
+                      </div>
                     </div>
                     <div className="col-3">
-                      <p>Celeste </p>
-                      <p>19,535</p>
+                      <div className="row">
+                        <div className="col col-1 justify-center items-center">
+                          <span className="text-center text-3xl text-[#F1A300] font-bold">
+                          •
+                          </span>
+                        </div>
+                        <div className="col col-8 mx-0 px-0">
+                          <p className="font-bold text-main text-md">Celeste </p>
+                          <p className="font-bold text-[#F1A300] text-lg ">19,535</p>
+                        </div>
+
+                      </div>
+                     
                     </div>
                   </div>
                 </div>
