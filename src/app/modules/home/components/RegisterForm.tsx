@@ -8,62 +8,53 @@ export const RegisterForm = () => {
   const { formik, loading } = useRegisterForm();
   const {t} = useTranslation("RegisterForm")
   return (
-    <div className="flex-grow-0 flex-shrink-0 basis-full lg:basis-1/2 max-w-full lg:max-w-1/2 py-7 px-12 block bg-main">
+    <div className=" max-w-full  py-7 px-12 block">
       <div className="row justify-center">
-        <div className="col col-10 text-center">
-          <h3 className="text-white font-bold text-3xl">{t("Form")}</h3>
+        <div className="col-12 md:col-10 text-center">
+          <h3 className="text-main font-bold text-[5.7vw] md:text-[2.7vw]">{t("Form")}</h3>
         </div>
-        <div className="col col-10 text-center">
-          <h6 className="text-[gray] text-xl mb-12">{t("Form1")}</h6>
+        <div className="col-12 md:col-10 text-center">
+          <h6 className="text-main text-[4vw] md:text-[1.5vw] mb-12">{t("Form1")}</h6>
         </div>
       </div>
       <FormikProvider value={formik}>
         <form className="row justify-center" onSubmit={formik.handleSubmit}>
-          <RegisterFormInput placeholder={t("name")} {...formik.getFieldProps("name")} />
           <RegisterFormInput
+            className ="py-[1vw] rounded-xl w-full drop-shadow-[0_5px_10px_rgba(0,0,0,0.5)] placeholder:pl-5 placeholder:text-[4vw] md:placeholder:text-[1.5vw]"
             placeholder={t("email")}
             {...formik.getFieldProps("email")}
           />
-          <RegisterFormInput
-            placeholder={t("password")}
-            {...formik.getFieldProps("password")}
-            type={'password'}
-
-          />
-          <RegisterFormInput
-            placeholder={t("confirm_password")}
-            {...formik.getFieldProps("confirm_password")}
-            type={'password'}
-          />
+          
+          
           <div className="col col-10 pt-3">
-            <div className="flex flex-wrap items-center mr-auto">
+            <div className="flex flex-wrap justify-center items-center mr-auto">
               <input
                 type="checkbox"
-                className="input border mr-2"
+                className="input border mr-5"
                 id="acepted"
                 {...formik.getFieldProps("agree")}
               />
               <label
-                className="cursor-pointer select-none text-white opacity-90"
+                className="cursor-pointer select-none opacity-90 text-[4vw] md:text-[1vw]"
                 htmlFor="acepted"
               >
                 {t("paragraph1")}
               </label>
               <Link
                 to="/legal-warning"
-                className="text-homeExt opacity-80 ml-1 font-medium hover:opacity-100 transition-all duration-300 text-lg"
+                className="text-main ml-2 font-bold underline  hover:opacity-100 transition-all duration-300 text-[4vw] md:text-[1vw]"
               >
                 {t("paragraph2")}
               </Link>
               <label
-                className="cursor-pointer select-none text-white opacity-90 mx-2"
+                className="cursor-pointer select-none opacity-90 mx-2 text-[4vw] md:text-[1vw]"
                 htmlFor="acepted"
               >
                 {` ${t("and")} `}
               </label>
               <Link
                 to="/privacy"
-                className="text-homeExt opacity-80 ml-1 font-medium hover:opacity-100 transition-all duration-300 text-lg"
+                className="text-main font-bold underline hover:opacity-100 transition-all duration-300 text-[4vw] md:text-[1vw]"
               >
                 {t("paragraph3")}
               </Link>
@@ -76,11 +67,11 @@ export const RegisterForm = () => {
               </div>
             )}
           </div>
-          <div className="col col-11 my-4">
+          <div className="col col-11 my-4 flex justify-center">
             <button
               disabled={loading || !formik.isValid}
               type="submit"
-              className="bg-homeExt opacity-80 hover:opacity-100 disabled:cursor-not-allowed disabled:hover:opacity-80 text-white font-semibold block py-3 px-2 text-center w-full shadow-sm rounded-2xl"
+              className="bg-main disabled:cursor-not-allowed disabled:hover:opacity-80 text-white font-semibold block py-3 px-2 text-center text-[4vw] md:text-[1vw] w-[100%] md:w-[50%] shadow-sm rounded-2xl"
             >
               {t("register")}
             </button>
