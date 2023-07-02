@@ -8,53 +8,54 @@ export const RegisterForm = () => {
   const { formik, loading } = useRegisterForm();
   const {t} = useTranslation("RegisterForm")
   return (
-    <div className=" max-w-full  py-7 px-12 block">
+    <div className=" max-w-full  py-1 px-12 block">
       <div className="row justify-center">
         <div className="col-12 md:col-10 text-center">
-          <h3 className="text-main font-bold text-[5.7vw] md:text-[2.7vw]">{t("Form")}</h3>
+          <h3 className="text-main font-bold text-[5.7vw] md:text-[2vw]">{t("Form")}</h3>
         </div>
-        <div className="col-12 md:col-10 text-center">
-          <h6 className="text-main text-[4vw] md:text-[1.5vw] mb-12">{t("Form1")}</h6>
+        <div className="col-12 md:col-5 text-center">
+          <h6 className="text-main text-[4vw] md:text-[1vw] mb-5">{t("Form1")}</h6>
         </div>
       </div>
       <FormikProvider value={formik}>
         <form className="row justify-center" onSubmit={formik.handleSubmit}>
-          <RegisterFormInput
-            className ="py-[1vw] rounded-xl w-full drop-shadow-[0_5px_10px_rgba(0,0,0,0.5)] placeholder:pl-5 placeholder:text-[4vw] md:placeholder:text-[1.5vw]"
-            placeholder={t("email")}
-            {...formik.getFieldProps("email")}
-          />
-          
+          <div className="col-10 flex justify-center">
+            <RegisterFormInput
+              className ="py-2 w-full rounded-xl drop-shadow-[0_5px_10px_rgba(0,0,0,0.5)] placeholder:pl-10"
+              placeholder={t("email")}
+              {...formik.getFieldProps("email")}
+            />
+          </div>
           
           <div className="col col-10 pt-3">
             <div className="flex flex-wrap justify-center items-center mr-auto">
               <input
                 type="checkbox"
-                className="input border mr-5"
+                className="input border mr-3"
                 id="acepted"
                 {...formik.getFieldProps("agree")}
               />
               <label
-                className="cursor-pointer select-none opacity-90 text-[4vw] md:text-[1vw]"
+                className="cursor-pointer select-none opacity-90 text-[4vw] md:text-[0.8vw]"
                 htmlFor="acepted"
               >
                 {t("paragraph1")}
               </label>
               <Link
                 to="/legal-warning"
-                className="text-main ml-2 font-bold underline  hover:opacity-100 transition-all duration-300 text-[4vw] md:text-[1vw]"
+                className="text-main ml-2 font-bold underline  hover:opacity-100 transition-all duration-300 text-[4vw] md:text-[0.8vw]"
               >
                 {t("paragraph2")}
               </Link>
               <label
-                className="cursor-pointer select-none opacity-90 mx-2 text-[4vw] md:text-[1vw]"
+                className="cursor-pointer select-none opacity-90 mx-2 text-[4vw] md:text-[0.8vw]"
                 htmlFor="acepted"
               >
                 {` ${t("and")} `}
               </label>
               <Link
                 to="/privacy"
-                className="text-main font-bold underline hover:opacity-100 transition-all duration-300 text-[4vw] md:text-[1vw]"
+                className="text-main font-bold underline hover:opacity-100 transition-all duration-300 text-[4vw] md:text-[0.8vw]"
               >
                 {t("paragraph3")}
               </Link>
@@ -71,7 +72,7 @@ export const RegisterForm = () => {
             <button
               disabled={loading || !formik.isValid}
               type="submit"
-              className="bg-main disabled:cursor-not-allowed disabled:hover:opacity-80 text-white font-semibold block py-3 px-2 text-center text-[4vw] md:text-[1vw] w-[100%] md:w-[50%] shadow-sm rounded-2xl"
+              className="bg-main disabled:cursor-not-allowed disabled:hover:opacity-80 text-white font-semibold block py-3 px-2 text-center text-[4vw] md:text-[1vw] w-[100%] md:w-[30%] shadow-sm rounded-2xl"
             >
               {t("register")}
             </button>
@@ -81,3 +82,7 @@ export const RegisterForm = () => {
     </div>
   );
 };
+
+
+
+""
