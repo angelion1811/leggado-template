@@ -5,7 +5,6 @@ import { ReactComponent as Share } from "../../../../assets/media/svg/share.svg"
 import {DonutChart} from "../components/DonutChart"
 import {LinesChart2} from "../components/LineChart2"
 export const Dashboad = () => {
-  
   return (
     <>
       
