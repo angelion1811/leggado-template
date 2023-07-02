@@ -18,7 +18,7 @@ export const Register = () => {
           </div>
         </div>
         <div className="row px-3 justify-center">
-          <div className="col-10 md:col-6 bg-[green]">
+          <div className="col-10 md:col-6">
             <RegisterSection/>
           </div>
         </div>
