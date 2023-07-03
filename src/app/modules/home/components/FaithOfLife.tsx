@@ -28,7 +28,7 @@ export const FaithOfLife = () => {
       <div className="mx-auto mt-2 mb-4 overflow-auto w-[95%] min-h-[20rem]">
         <table className="mt-2 w-[100%] h-auto table-fixed">
           
-          <thead>
+          <thead className="border-b border-main">
             <tr>
               <th className="text-xs lg:text-lg font-bold">Fecha</th>
               <th className="text-xs  lg:text-lg font-bold">Hora</th>
