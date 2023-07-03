@@ -10,8 +10,8 @@ export const EditProfile = ({ close }:Props) => {
   const Icon = edit
   
   return (
-    <div className="mx-auto mt-[10%] md:mt-[3%] max-w-[70%] md:max-w-[27rem] h-[30rem] md:h-[32rem]">
-      <div className="m-auto w-full h-full bg-white rounded-xl">
+    <div className="mx-auto mt-[10%] md:mt-[3%] max-w-[70%] md:max-w-[27rem] min-h-[38rem] md:min-h-[35rem] bg-white rounded-[2rem]">
+      <div className="m-auto">
         
         <div className="flex">
           <h1 className="w-[90%] pl-3 text-main text-xl font-bold">Ajustes</h1>
@@ -76,6 +76,8 @@ export const EditProfile = ({ close }:Props) => {
               <option value="si">si</option>
               <option value="no">no</option>
             </select>
+
+            <input className="ml-[32%] md:ml-36 mt-5 mb-5 md:mt-1 bg-main py-1 rounded-2xl text-white w-[40%]" type="submit" value="guardar" />
           </div>
           
         </form>
