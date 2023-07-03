@@ -35,10 +35,10 @@ export const Summary = () => {
       <ModalTutoStep6 close={closeModal3}/>
     </ModalUsers>
         
-        <section className="mx-auto bg-white rounded-3xl drop-shadow-md p-3">
+        <section className="md:min-h-[18.5vw] mx-auto bg-white rounded-3xl drop-shadow-md p-3">
 
           <div className="p-2 pl-10">
-            <h1 className="text-base xl:text-2xl font-bold font-sans text-main">DESCRIPCIÓN GENERAL</h1>
+            <h1 className="text-base xl:text-[1vw] font-bold font-sans text-main">DESCRIPCIÓN GENERAL</h1>
           </div>
 
           <div className="box-container mx-auto row flex justify-center">
