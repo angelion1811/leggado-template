@@ -29,6 +29,7 @@ import Propertiesguia from "./app/modules/DashBoardUser/pages/Propertiesguia";
 import { FaithOfLifeguia } from "./app/modules/home/components/FaithOfLife copy";
 import { Summaryguia } from "./app/modules/home/components/summaryguia";
 import { Register } from "./app/modules/home/pages/Register";
+import { LoginEmail } from "./app/modules/home/pages/LoginEmail";
 
 const Router = () => {
   return (
@@ -40,7 +41,7 @@ const Router = () => {
         />
         <Route path="/aviso-legal" element={<AvisoLegalPage />} 
         />
-         <Route path="/legal-warning" element={<AvisoLegalPage />} 
+        <Route path="/legal-warning" element={<AvisoLegalPage />} 
         />
         <Route path="/privacy" element={<PrivacityPage />} 
         />
@@ -49,6 +50,8 @@ const Router = () => {
         <Route path="/terms-and-conditions" element={<TermsandConditionsPage />} 
         />
         <Route path="/prueba" element={<EditProfile />} 
+        />
+        <Route path="/login-Email" element={<LoginEmail/>} 
         />
         <Route path="/login" element={<Login />} 
         />
