@@ -1,4 +1,4 @@
-import LogoAzul from "../../../../assets/media/logo/Leggado-logo.png"
+import LogoAzul from "../../../../assets/media/logo/Leggado-logoasul.png"
 import { useNavigate  } from "react-router-dom";
 import { RegisterSection } from "../components/sectionsLandingPage/RegisterSection";
 import { InfoTableRegister } from "../../../data/infoTabeRegister";

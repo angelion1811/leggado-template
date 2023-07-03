@@ -1,14 +1,14 @@
 import { FaFacebookF, FaInstagram, FaTiktok, FaYoutube } from "react-icons/fa";
 
 export const FooterLinks = [
-  {
+  /*{
     title: "Nadie Me Espera",
     url: "",
   },
   {
     title: "Planes",
     url: "",
-  },
+  },*/
   {
     title: "Síguenos",
     url: "",
