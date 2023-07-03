@@ -21,10 +21,26 @@ export const RegisterForm = () => {
         <form className="row justify-center" onSubmit={formik.handleSubmit}>
           <div className="col-10 flex justify-center">
             <RegisterFormInput
-              className ="py-2 w-full rounded-xl drop-shadow-[0_5px_10px_rgba(0,0,0,0.5)] placeholder:pl-10"
+              className ="py-2 pl-5 w-full rounded-xl drop-shadow-[0_5px_10px_rgba(0,0,0,0.5)] outline-none"
               placeholder={t("email")}
               {...formik.getFieldProps("email")}
             />
+          </div>
+          <div className="col-10 flex justify-center">
+            <RegisterFormInput
+            className = "py-2 pl-5 w-full rounded-xl drop-shadow-[0_5px_10px_rgba(0,0,0,0.5)] outline-none"
+            placeholder={t("password")}
+            {...formik.getFieldProps("password")}
+            type={'password'}
+            />
+          </div>
+          <div className="col-10 flex justify-center">
+          <RegisterFormInput
+            className = "py-2 pl-5 w-full rounded-xl drop-shadow-[0_5px_10px_rgba(0,0,0,0.5)] outline-none"
+            placeholder={t("confirm_password")}
+            {...formik.getFieldProps("confirm_password")}
+            type={'password'}
+          />
           </div>
           
           <div className="col col-10 pt-3">

@@ -6,7 +6,7 @@ export const RegisterFormInput = ({ ...props }: any) => {
   const [field, meta] = useField(props)
 
   return (
-    <div className={`col col-10 bg-[white]  my-3 rounded-2xl`}>
+    <div className={`col col-10 bg-gray-100  my-3 rounded-2xl`}>
       <div className="relative py-1 ">
         <label htmlFor="" className="text-main text-lg font-medium">
           {props.label}
@@ -20,7 +20,7 @@ export const RegisterFormInput = ({ ...props }: any) => {
         />
         {meta.touched && Boolean(meta.error) && (
           <div className="text-left mt-1 mb-3 relative">
-            <div className="text-white opacity-80 text-base font-medium">
+            <div className="text-main opacity-80 text-base font-medium">
               {meta.error}
             </div>
           </div>
