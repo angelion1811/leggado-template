@@ -4,12 +4,17 @@ import { useState } from "react";
 import { ModalUsers } from "./modalUsers";
 import { Settings } from "./modalSettings";
 import {ReactComponent as Tuerca} from "../../../../assets/media/svg/DASHBOARD USUARIO/tuerca.svg"
+import { Verify } from "./modalVerify";
 
 export const FaithOfLife = () => {
   const Icon = Tuerca;
   const [isOpen, setOpen] = useState(false);
   function openModal() {setOpen(true)}
   function closeModal() {setOpen(false)}
+
+  const [isOpen2, setOpen2] = useState(false);
+  function openModal2() {setOpen2(true)}
+  function closeModal2() {setOpen2(false)}
   
   
   return (
@@ -17,6 +22,10 @@ export const FaithOfLife = () => {
 
     <ModalUsers isOpen={isOpen}>
       <Settings close={closeModal}/>
+    </ModalUsers>
+
+    <ModalUsers isOpen={isOpen2}>
+      <Verify close={closeModal2}/>
     </ModalUsers>
 
     <section className="bg-white rounded-3xl drop-shadow-md">
@@ -50,7 +59,10 @@ export const FaithOfLife = () => {
 
       <div className="px-10 flex w-full h-24 justify-between">
 
-        <button className="h-7 w-32 rounded-2xl bg-main text-white text-xs">DAR FE DE VIDA</button>
+        <button className="h-7 w-32 rounded-2xl bg-main text-white text-xs"
+        onClick={()=>openModal2()}>
+          DAR FE DE VIDA
+        </button>
         
         <button className="h-16 w-16 rounded-full bg-main text-white text-xs flex justify-center items-center"
         onClick={()=>openModal()}>
