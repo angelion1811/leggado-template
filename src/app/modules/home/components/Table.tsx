@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-explicit-any */
 import { Collapse } from "react-collapse";
 import { useFrequentQuestionsCard } from "../hooks/useFrequentQuestionsCard";
 import { FaMinus, FaPlus } from "react-icons/fa";
@@ -23,15 +24,15 @@ export const Table = ({ title, subtitle, margin, description, link, details, tab
       flex flex-col min-w-0 break-words bg-white bg-clip-border ${margin ? "mt-4" : ""
         } animate__animated animate__fadeIn`}
     >
-      <div className="border-none mb-[-1px] rounded-full p-0 bg-claroWhite">
+      <div className="border-none mb-[-1px] rounded-full p-0 bg-White">
         <h2 className="mb-4 text-2xl md:text-5xl shadow-md">
           <button
-            className={` ${!collapsed ? 'bg-[#6BCDCC]' : ``}  mr-1 py-3 px-12 flex w-full `}
+            className={` ${!collapsed ? 'bg-[#6BCDCC]' : ``}  mr-1 py-3 px-12 flex w-full justify-between`}
           >
-            <span className={`${!collapsed ? 'text-white ' : 'text-main'} text-lg font-bold w-[408px] text-left`}>{title}</span>
-            <span className={`${!collapsed ? 'text-white ' : 'text-main'} text-lg font-bold w-4/5 text-right`}>{description}</span>
+            <span className={`${!collapsed ? 'text-white ' : 'text-main'} text-[3.3vw] sm:text-[1.5vw] md:text-[1.2vw] font-bold text-left`}>{title}</span>
+            <span className={`${!collapsed ? 'text-white ' : 'text-main'} text-[2.7vw] sm:text-[1.6vw] md:text-[1.2vw] font-bold text-right`}>{description}</span>
             
-            <div className="absolute top-5 right-7 text-[#85878f] text-xl">
+            <div className="absolute top-[25%] right-3 text-[#85878f] text-xl">
               {collapsed ? <FaPlus /> : <FaMinus />}
             </div>
           </button>

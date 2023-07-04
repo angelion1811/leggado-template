@@ -9,49 +9,175 @@ export interface InfoTable {
 export const InfoTable :InfoTable[] = [
   {
     title: "WordPress", 
-    details: "",
-    subtitle: "",
+    details: "Estos datos no se comparten con terceros. Para más información, por favor, lee la política de privacidad de Complianz.",
+    subtitle: "Compartir datos",
     link: "#", 
     description: "Funcional",
 
     table: [
       {
-        title: "",
+        title: "complianz_policy_id",
         link: "#",
-        expiration: "",
-        func: ""
+        expiration: "365 Dias",
+        func: "Función Almacenar la ID de la política de cookies aceptada"
+      },
+      {
+        title: "complianz_consent_status",
+        link: "#",
+        expiration: "365 Dias",
+        func: "Guardar preferencias de consentimiento de cookies"
+      },
+      {
+        title: "cmplz_marketing",
+        link: "#",
+        expiration: "365 Dias",
+        func: "Guardar preferencias de consentimiento de cookies"
+      },
+      {
+        title: "cmplz_policy_id",
+        link: "#",
+        expiration: "365 Dias",
+        func: "To store accepted cookie policy ID"
+      },
+      {
+        title: "cmplz_functional",
+        link: "#",
+        expiration: "365 Dias",
+        func: "Guardar preferencias de consentimiento de cookies"
+      },
+      {
+        title: "cmplz_statistics-anonymous",
+        link: "#",
+        expiration: "365 Dias",
+        func: "Guardar preferencias de consentimiento de cookies"
+      },
+      {
+        title: "cmplz_event_*",
+        link: "#",
+        expiration: "365 Dias",
+        func: "Guardar preferencias de consentimiento de cookies"
+      },
+      {
+        title: "cmplz_consent_status",
+        link: "#",
+        expiration: "365 Dias",
+        func: "Guardar preferencias de consentimiento de cookies"
       }
     ]
   },
   {
     title: "Instagram", 
-    details: "",
-    subtitle: "",
+    details: "Estos datos no se comparten con terceros. Para más información, por favor, lee la política de privacidad de Complianz.",
+    subtitle: "Compartir datos",
     link: "#", 
     description: "Marketing/Seguimiento",
 
     table: [
       {
-        title: "",
+        title: "complianz_policy_id",
         link: "#",
-        expiration: "",
-        func: ""
+        expiration: "365 Dias",
+        func: "Función Almacenar la ID de la política de cookies aceptada"
+      },
+      {
+        title: "complianz_consent_status",
+        link: "#",
+        expiration: "365 Dias",
+        func: "Guardar preferencias de consentimiento de cookies"
+      },
+      {
+        title: "cmplz_marketing",
+        link: "#",
+        expiration: "365 Dias",
+        func: "Guardar preferencias de consentimiento de cookies"
+      },
+      {
+        title: "cmplz_policy_id",
+        link: "#",
+        expiration: "365 Dias",
+        func: "To store accepted cookie policy ID"
+      },
+      {
+        title: "cmplz_functional",
+        link: "#",
+        expiration: "365 Dias",
+        func: "Guardar preferencias de consentimiento de cookies"
+      },
+      {
+        title: "cmplz_statistics-anonymous",
+        link: "#",
+        expiration: "365 Dias",
+        func: "Guardar preferencias de consentimiento de cookies"
+      },
+      {
+        title: "cmplz_event_*",
+        link: "#",
+        expiration: "365 Dias",
+        func: "Guardar preferencias de consentimiento de cookies"
+      },
+      {
+        title: "cmplz_consent_status",
+        link: "#",
+        expiration: "365 Dias",
+        func: "Guardar preferencias de consentimiento de cookies"
       }
     ]
   },
   {
     title: "Facebook", 
-    details: "",
-    subtitle: "",
+    details: "Estos datos no se comparten con terceros. Para más información, por favor, lee la política de privacidad de Complianz.",
+    subtitle: "Compartir datos",
     link: "#", 
     description: "Marketing/Seguimiento, Funcional",
 
     table: [
       {
-        title: "",
+        title: "complianz_policy_id",
         link: "#",
-        expiration: "",
-        func: ""
+        expiration: "365 Dias",
+        func: "Función Almacenar la ID de la política de cookies aceptada"
+      },
+      {
+        title: "complianz_consent_status",
+        link: "#",
+        expiration: "365 Dias",
+        func: "Guardar preferencias de consentimiento de cookies"
+      },
+      {
+        title: "cmplz_marketing",
+        link: "#",
+        expiration: "365 Dias",
+        func: "Guardar preferencias de consentimiento de cookies"
+      },
+      {
+        title: "cmplz_policy_id",
+        link: "#",
+        expiration: "365 Dias",
+        func: "To store accepted cookie policy ID"
+      },
+      {
+        title: "cmplz_functional",
+        link: "#",
+        expiration: "365 Dias",
+        func: "Guardar preferencias de consentimiento de cookies"
+      },
+      {
+        title: "cmplz_statistics-anonymous",
+        link: "#",
+        expiration: "365 Dias",
+        func: "Guardar preferencias de consentimiento de cookies"
+      },
+      {
+        title: "cmplz_event_*",
+        link: "#",
+        expiration: "365 Dias",
+        func: "Guardar preferencias de consentimiento de cookies"
+      },
+      {
+        title: "cmplz_consent_status",
+        link: "#",
+        expiration: "365 Dias",
+        func: "Guardar preferencias de consentimiento de cookies"
       }
     ]
   },
@@ -115,81 +241,291 @@ export const InfoTable :InfoTable[] = [
   },
   {
     title: "Google Analytics", 
-    details: "",
-    subtitle: "",
+    details: "Estos datos no se comparten con terceros. Para más información, por favor, lee la política de privacidad de Complianz.",
+    subtitle: "Compartir datos",
     link: "#", 
     description: "Estadísticas, Funcional",
 
     table: [
       {
-        title: "",
+        title: "complianz_policy_id",
         link: "#",
-        expiration: "",
-        func: ""
+        expiration: "365 Dias",
+        func: "Función Almacenar la ID de la política de cookies aceptada"
+      },
+      {
+        title: "complianz_consent_status",
+        link: "#",
+        expiration: "365 Dias",
+        func: "Guardar preferencias de consentimiento de cookies"
+      },
+      {
+        title: "cmplz_marketing",
+        link: "#",
+        expiration: "365 Dias",
+        func: "Guardar preferencias de consentimiento de cookies"
+      },
+      {
+        title: "cmplz_policy_id",
+        link: "#",
+        expiration: "365 Dias",
+        func: "To store accepted cookie policy ID"
+      },
+      {
+        title: "cmplz_functional",
+        link: "#",
+        expiration: "365 Dias",
+        func: "Guardar preferencias de consentimiento de cookies"
+      },
+      {
+        title: "cmplz_statistics-anonymous",
+        link: "#",
+        expiration: "365 Dias",
+        func: "Guardar preferencias de consentimiento de cookies"
+      },
+      {
+        title: "cmplz_event_*",
+        link: "#",
+        expiration: "365 Dias",
+        func: "Guardar preferencias de consentimiento de cookies"
+      },
+      {
+        title: "cmplz_consent_status",
+        link: "#",
+        expiration: "365 Dias",
+        func: "Guardar preferencias de consentimiento de cookies"
       }
     ]
   },
   {
     title: "MailOptin", 
-    details: "",
-    subtitle: "",
+    details: "Estos datos no se comparten con terceros. Para más información, por favor, lee la política de privacidad de Complianz.",
+    subtitle: "Compartir datos",
     link: "#", 
     description: "Propósito pendiente de investigación",
 
     table: [
       {
-        title: "",
+        title: "complianz_policy_id",
         link: "#",
-        expiration: "",
-        func: ""
+        expiration: "365 Dias",
+        func: "Función Almacenar la ID de la política de cookies aceptada"
+      },
+      {
+        title: "complianz_consent_status",
+        link: "#",
+        expiration: "365 Dias",
+        func: "Guardar preferencias de consentimiento de cookies"
+      },
+      {
+        title: "cmplz_marketing",
+        link: "#",
+        expiration: "365 Dias",
+        func: "Guardar preferencias de consentimiento de cookies"
+      },
+      {
+        title: "cmplz_policy_id",
+        link: "#",
+        expiration: "365 Dias",
+        func: "To store accepted cookie policy ID"
+      },
+      {
+        title: "cmplz_functional",
+        link: "#",
+        expiration: "365 Dias",
+        func: "Guardar preferencias de consentimiento de cookies"
+      },
+      {
+        title: "cmplz_statistics-anonymous",
+        link: "#",
+        expiration: "365 Dias",
+        func: "Guardar preferencias de consentimiento de cookies"
+      },
+      {
+        title: "cmplz_event_*",
+        link: "#",
+        expiration: "365 Dias",
+        func: "Guardar preferencias de consentimiento de cookies"
+      },
+      {
+        title: "cmplz_consent_status",
+        link: "#",
+        expiration: "365 Dias",
+        func: "Guardar preferencias de consentimiento de cookies"
       }
     ]
   },
   {
     title: "Google Adsense", 
-    details: "",
-    subtitle: "",
+    details: "Estos datos no se comparten con terceros. Para más información, por favor, lee la política de privacidad de Complianz.",
+    subtitle: "Compartir datos",
     link: "#", 
     description: "Marketing/Seguimiento",
 
     table: [
       {
-        title: "",
+        title: "complianz_policy_id",
         link: "#",
-        expiration: "",
-        func: ""
+        expiration: "365 Dias",
+        func: "Función Almacenar la ID de la política de cookies aceptada"
+      },
+      {
+        title: "complianz_consent_status",
+        link: "#",
+        expiration: "365 Dias",
+        func: "Guardar preferencias de consentimiento de cookies"
+      },
+      {
+        title: "cmplz_marketing",
+        link: "#",
+        expiration: "365 Dias",
+        func: "Guardar preferencias de consentimiento de cookies"
+      },
+      {
+        title: "cmplz_policy_id",
+        link: "#",
+        expiration: "365 Dias",
+        func: "To store accepted cookie policy ID"
+      },
+      {
+        title: "cmplz_functional",
+        link: "#",
+        expiration: "365 Dias",
+        func: "Guardar preferencias de consentimiento de cookies"
+      },
+      {
+        title: "cmplz_statistics-anonymous",
+        link: "#",
+        expiration: "365 Dias",
+        func: "Guardar preferencias de consentimiento de cookies"
+      },
+      {
+        title: "cmplz_event_*",
+        link: "#",
+        expiration: "365 Dias",
+        func: "Guardar preferencias de consentimiento de cookies"
+      },
+      {
+        title: "cmplz_consent_status",
+        link: "#",
+        expiration: "365 Dias",
+        func: "Guardar preferencias de consentimiento de cookies"
       }
     ]
   },
   {
     title: "Google Maps", 
-    details: "",
-    subtitle: "",
+    details: "Estos datos no se comparten con terceros. Para más información, por favor, lee la política de privacidad de Complianz.",
+    subtitle: "Compartir datos",
     link: "#", 
     description: "Marketing/Seguimiento",
 
     table: [
       {
-        title: "",
+        title: "complianz_policy_id",
         link: "#",
-        expiration: "",
-        func: ""
+        expiration: "365 Dias",
+        func: "Función Almacenar la ID de la política de cookies aceptada"
+      },
+      {
+        title: "complianz_consent_status",
+        link: "#",
+        expiration: "365 Dias",
+        func: "Guardar preferencias de consentimiento de cookies"
+      },
+      {
+        title: "cmplz_marketing",
+        link: "#",
+        expiration: "365 Dias",
+        func: "Guardar preferencias de consentimiento de cookies"
+      },
+      {
+        title: "cmplz_policy_id",
+        link: "#",
+        expiration: "365 Dias",
+        func: "To store accepted cookie policy ID"
+      },
+      {
+        title: "cmplz_functional",
+        link: "#",
+        expiration: "365 Dias",
+        func: "Guardar preferencias de consentimiento de cookies"
+      },
+      {
+        title: "cmplz_statistics-anonymous",
+        link: "#",
+        expiration: "365 Dias",
+        func: "Guardar preferencias de consentimiento de cookies"
+      },
+      {
+        title: "cmplz_event_*",
+        link: "#",
+        expiration: "365 Dias",
+        func: "Guardar preferencias de consentimiento de cookies"
+      },
+      {
+        title: "cmplz_consent_status",
+        link: "#",
+        expiration: "365 Dias",
+        func: "Guardar preferencias de consentimiento de cookies"
       }
     ]
   },
   {
     title: "Varios", 
-    details: "",
-    subtitle: "",
+    details: "Estos datos no se comparten con terceros. Para más información, por favor, lee la política de privacidad de Complianz.",
+    subtitle: "Compartir datos",
     link: "#", 
     description: "Propósito pendiente de investigación",
 
     table: [
       {
-        title: "",
+        title: "complianz_policy_id",
         link: "#",
-        expiration: "",
-        func: ""
+        expiration: "365 Dias",
+        func: "Función Almacenar la ID de la política de cookies aceptada"
+      },
+      {
+        title: "complianz_consent_status",
+        link: "#",
+        expiration: "365 Dias",
+        func: "Guardar preferencias de consentimiento de cookies"
+      },
+      {
+        title: "cmplz_marketing",
+        link: "#",
+        expiration: "365 Dias",
+        func: "Guardar preferencias de consentimiento de cookies"
+      },
+      {
+        title: "cmplz_policy_id",
+        link: "#",
+        expiration: "365 Dias",
+        func: "To store accepted cookie policy ID"
+      },
+      {
+        title: "cmplz_functional",
+        link: "#",
+        expiration: "365 Dias",
+        func: "Guardar preferencias de consentimiento de cookies"
+      },
+      {
+        title: "cmplz_statistics-anonymous",
+        link: "#",
+        expiration: "365 Dias",
+        func: "Guardar preferencias de consentimiento de cookies"
+      },
+      {
+        title: "cmplz_event_*",
+        link: "#",
+        expiration: "365 Dias",
+        func: "Guardar preferencias de consentimiento de cookies"
+      },
+      {
+        title: "cmplz_consent_status",
+        link: "#",
+        expiration: "365 Dias",
+        func: "Guardar preferencias de consentimiento de cookies"
       }
     ]
   },

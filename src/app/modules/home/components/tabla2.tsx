@@ -8,7 +8,7 @@ interface Props {
   details: string;
   margin?: boolean;
 }
-export const TableV2 = ({ title, margin, description, details}: Props) => {
+export const TableV2  = ({ title, margin, description, details}: Props) => {
   const { collapsed, hanldeCollapsed } = useFrequentQuestionsCard();
   return (
     <div

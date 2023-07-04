@@ -11,12 +11,12 @@ export const InfoTableV2 :InfoTableV2[] = [
   },
   {
     title: "Estadísticas",
-    details: "",
-    description: ""
+    details: "El almacenamiento o acceso técnico es estrictamente necesario para el propósito legítimo de permitir el uso de un servicio específico explícitamente solicitado por el abonado o usuario, o con el único propósito de llevar a cabo la transmisión de una comunicación a través de una red de comunicaciones electrónicas.",
+    description: "Siempre activo"
   },
   {
     title: "Marketing",
-    details: "",
-    description: ""
+    details: "El almacenamiento o acceso técnico es estrictamente necesario para el propósito legítimo de permitir el uso de un servicio específico explícitamente solicitado por el abonado o usuario, o con el único propósito de llevar a cabo la transmisión de una comunicación a través de una red de comunicaciones electrónicas.",
+    description: "Siempre activo"
   },
 ];
