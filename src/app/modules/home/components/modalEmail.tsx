@@ -5,7 +5,7 @@ import { TableEmail } from "./TableEmail";
 interface Props {
   close: any;
 }
-export const Email = ({ close }:Props) => {
+export const ModalEmail = ({ close }:Props) => {
   
   return (
     <div className="box-content mx-auto p-5 b">

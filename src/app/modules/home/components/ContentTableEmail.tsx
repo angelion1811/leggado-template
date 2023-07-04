@@ -11,7 +11,7 @@ export const ContentTableEmail = ({correo, ubi, benef, val} : prop) => {
 
   return (
     
-    <tr className=" border-t border-b border-main">
+    <tr className=" border-t border-main">
       <td className="h-[5] text-xs lg:text-sm text-center ">{correo}</td>
       <td className="h-[5] text-xs lg:text-sm text-center">{ubi}</td>
       <td className="h-[5] text-xs lg:text-sm text-center">{benef}</td>

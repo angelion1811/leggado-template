@@ -59,7 +59,7 @@ export const Beneficiariesguia = () => {
               <tbody className="container mx-auto border-t">
 
                 {InfoBeneficiaries.map((elem) => (
-                  <TableBeneficiaries name={elem.name} relation={elem.relation} phone={elem.phone} typeOfAccess={elem.typeOfAccess} Email = {elem.Email} edit={openModal2} />
+                  <TableBeneficiaries name={elem.name} relation={elem.relation} phone={elem.phone} typeOfAccess={elem.typeOfAccess} Email = {elem.Email} password={elem.password} edit={openModal2} />
                 ))}  
                   
                 
