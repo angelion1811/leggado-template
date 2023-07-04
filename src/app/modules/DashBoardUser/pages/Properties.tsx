@@ -33,6 +33,10 @@ import { ModalCrypto } from "../../home/components/modalCrypto"
 import { ModalExchanges } from "../../home/components/modalExchanges"
 import { ModalHosting } from "../../home/components/modalHosting"
 import { ModalWebs } from "../../home/components/modalWebs"
+import { ModalAcuerdo } from "../../home/components/modalAcuerdo"
+import { ModalEmpresa } from "../../home/components/modalEmpresa"
+import { ModalAfiliados } from "../../home/components/modalAfiliados"
+import { ModalDeudas } from "../../home/components/modalDeudas"
 
 
 
@@ -45,6 +49,11 @@ export const Properties = () =>{
     const [isExchange, openExchange, closeExchange] = Modal(false)
     const [isHosting, openHosting, closeHosting] = Modal(false)
     const [isWebs, openWebs, closeWebs] = Modal(false)
+    const [isAcuerdo, openAcuerdo, closeAcuerdo] = Modal(false)
+    const [isEmpresa, openEmpresa, closeEmpresa] = Modal(false)
+    const [isAfiliados, openAfiliados, closeAfiliados] = Modal(false)
+    const [isDeudas, openDeudas, closeDeudas] = Modal(false)
+    const [isDominios, openDominios, closeDominios] = Modal(false)
 
     return (
         <Layout>
@@ -83,6 +92,23 @@ export const Properties = () =>{
                 <ModalWebs close={closeWebs}/>
             </ModalUsers>
 
+            <ModalUsers isOpen={isAcuerdo}>
+                <ModalAcuerdo close={closeAcuerdo}/>
+            </ModalUsers>
+
+            <ModalUsers isOpen={isEmpresa}>
+                <ModalEmpresa close={closeEmpresa}/>
+            </ModalUsers>
+
+            <ModalUsers isOpen={isAfiliados}>
+                <ModalAfiliados close={closeAfiliados}/>
+            </ModalUsers>
+
+            <ModalUsers isOpen={isDeudas}>
+                <ModalDeudas close={closeDeudas}/>
+            </ModalUsers>
+
+
             <div className="col lg:col-12">
                 <div className="bg-white rounded-3xl shadow-2xl text-main">
                     <div className="p-1 pl-10">
@@ -106,17 +132,17 @@ export const Properties = () =>{
 
                         <PropertiesCards title="Webs" Icon={Webs} cantidad="€1,520" OpenModal={openWebs}/>
 
- {/*                       <PropertiesCards title="Acuerdos Privados" Icon={Acuerdo} cantidad="€1,520" OpenModal={}/>
+                        <PropertiesCards title="Acuerdos Privados" Icon={Acuerdo} cantidad="€1,520" OpenModal={openAcuerdo}/>
 
-                        <PropertiesCards title="Empresas y sociedades" Icon={Empr} cantidad="€1,520" OpenModal={}/>
+                        <PropertiesCards title="Empresas y sociedades" Icon={Empr} cantidad="€1,520" OpenModal={openEmpresa}/>
 
-                        <PropertiesCards title="Afiliados" Icon={Affi} cantidad="€1,520" OpenModal={}/>
+                        <PropertiesCards title="Afiliados" Icon={Affi} cantidad="€1,520" OpenModal={openAfiliados}/>
 
-                        <PropertiesCards title="Deudas con terceros" Icon={Deudas} cantidad="€1,520" OpenModal={}/>
+                        <PropertiesCards title="Deudas con terceros" Icon={Deudas} cantidad="€1,520" OpenModal={openDeudas}/>
 
-                        <PropertiesCards title="Dominios" Icon={Dominios} cantidad="€1,520" OpenModal={}/>
+                        <PropertiesCards title="Dominios" Icon={Dominios} cantidad="€1,520" OpenModal={openDominios}/>
 
-                        <PropertiesCards title="Fondos Indexados" Icon={Fondos} cantidad="€1,520" OpenModal={}/>
+  {/*                       <PropertiesCards title="Fondos Indexados" Icon={Fondos} cantidad="€1,520" OpenModal={}/>
 
                         <PropertiesCards title="Clientes (Trabajos Pendiente)" Icon={Cliente} cantidad="€1,520" OpenModal={}/>
                         
