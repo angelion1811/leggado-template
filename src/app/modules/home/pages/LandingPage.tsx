@@ -1,4 +1,5 @@
 import { HeaderLandingPage } from "../components/HeaderLandingPage";
+import { HeaderLandingPageNew } from "../components/HeaderLandingPageNew";
 import { SectionAboutDetails } from "../components/sectionsLandingPage/AboutDetails";
 import { SectionAffiliate } from "../components/sectionsLandingPage/Affiliate";
 import { SectionCarousel } from "../components/sectionsLandingPage/Carousel";
@@ -17,7 +18,7 @@ import { SectionPricing } from "../components/sectionsLandingPage/Pricing";
 export const LandingPage = () => {
   return (
     <>
-      <HeaderLandingPage />
+      <HeaderLandingPageNew />
       <main className="overflow-x-hidden">
         <SectionHome />
         <SectionFreeTrials />
