@@ -7,11 +7,7 @@ import { useState } from "react";
 import { ModalTutoStep4 } from "../../home/components/modaltutostep4";
 
 export const Propertiesguia = () =>{
-    const [isOpen, setOpen] = useState(false);
-    function openModal() {setOpen(true)}
-    function closeModal() {setOpen(false)}
-
-    
+  
     const isOpenguia = useState(true);
     return (
         <Layout>
@@ -29,7 +25,7 @@ export const Propertiesguia = () =>{
                     <div className="mx-auto row flex justify-center">
                             
                             {PropertiesCardInfo.first.map((elem) => (
-                                <PropertiesCards title={elem.title} Icon={elem.Icon} cantidad={elem.cantidad} OpenModal={openModal}/>
+                                <PropertiesCards title={elem.title} Icon={elem.Icon} cantidad={elem.cantidad} OpenModal={()=>{}}/>
                             ))}
 
                     </div>
