@@ -29,13 +29,6 @@ export const TableTelf = () => {
 
           </table>
 
-          <div className="absolute inset-x-0 bottom-0 w-full h-24">
-            
-            <button className="box-border h-14 w-14 absolute inset-y-5 right-20 rounded-full bg-main text-white text-xl"
-            >+</button>
-
-          </div>
-
         </div>
 
     </section>
