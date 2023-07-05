@@ -6,6 +6,7 @@ export const TopNavbar = () => {
     <div className="top-bar flex-wrap lg:flex-nowrap">
       <TopBarBreadcrumb />
       <div className="flex justify-between lg:justify-end w-full items-center flex-wrap md:flex-nowrap">
+        <div></div>
         <TopBarProfile />
       </div>
     </div>

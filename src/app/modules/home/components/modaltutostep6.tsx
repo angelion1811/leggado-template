@@ -2,6 +2,7 @@
 
 import { Link } from "react-router-dom";
 import volundates from "../../../../assets/media/images/Leggado-voluntades.png"
+import volundatesMovil from "../../../../assets/media/images/Leggado-voluntades-movil.jpeg"
 
 interface Props {
   close: any;
@@ -48,8 +49,11 @@ export const ModalTutoStep6 = ({ close  }:Props) => {
 
           </div>
           </div>
+          <div className="box-container fixed top-[0rem] w-[100%] p-0 bg-[red]  visible md:invisible">
+            <img src={volundatesMovil} alt="" className="w-[100%]"/>
+          </div>
 
-          <div className="box-container fixed  md:bottom-[4rem] lg:bottom-[4rem] md:left-[3.6rem] w-[15rem] md:w-[13rem] h-[10rem] md:h-[80px] rounded-full bg-white overflow-hidden invisible md:visible">
+          <div className="box-container md:block fixed  md:bottom-[4rem] lg:bottom-[4rem] md:left-[2.6rem] w-[15rem] md:w-[13rem] h-[10rem] md:h-[80px] rounded-full bg-white overflow-hidden invisible md:visible">
             <img src={volundates} alt="" className="w-[13rem] h-[80px]"/>
           </div>
       </div>
