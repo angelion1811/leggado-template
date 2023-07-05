@@ -1,0 +1,65 @@
+/* eslint-disable @typescript-eslint/no-explicit-any */
+
+import { TablePassword } from "./TablePassword";
+
+
+interface Props {
+  close: any;
+}
+export const ModalPassword = ({ close }:Props) => {
+  
+  return (
+    <div className="box-content mx-auto p-5 b">
+      <div className="row flex justify-center p-5">
+        <div className="col-12 md:col-10 lg:col-6">
+        <div className="box-container  mx-auto  min-h-[33.8rem] bg-white rounded-xl">
+          
+          <div className="flex w-full">
+            <h1 className="w-[90%] pl-3 text-main text-xl font-bold">Gestores de Contraseña</h1>
+            <button onClick={() => close()} className="w-[10%] text-main text-xl">x</button>
+          </div>
+          
+          <form className="w-full grid gap-1 justify-items-center">
+            
+
+            <div className="h-[435px]">
+              {
+                //*/
+              <TablePassword />
+
+                //*/
+              }
+            </div>
+            
+            
+            <div className="relative top-7 text-center w-[30%] md:w-[30%] h-[100%] bg-main rounded-md">
+              <button className="text-white text-xs md:text-lg">Agregar</button>
+            </div>
+          </form>
+        </div>
+      </div>
+      </div>
+      
+    </div>
+  );
+};
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

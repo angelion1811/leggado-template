@@ -37,6 +37,14 @@ import { ModalAcuerdo } from "../../home/components/modalAcuerdo"
 import { ModalEmpresa } from "../../home/components/modalEmpresa"
 import { ModalAfiliados } from "../../home/components/modalAfiliados"
 import { ModalDeudas } from "../../home/components/modalDeudas"
+import { ModalFondos } from "../../home/components/modalFondos"
+import { ModalClientes } from "../../home/components/modalClientes"
+import { ModalDominios } from "../../home/components/modalDominios"
+import { ModalRedes } from "../../home/components/modalRedes"
+import { ModalPassword } from "../../home/components/modalPassword"
+import { ModalApp } from "../../home/components/modalApp"
+import { ModalDocumentos } from "../../home/components/modalDocumentos"
+import { ModalInmuebles } from "../../home/components/modalInmuebles"
 
 
 
@@ -54,6 +62,14 @@ export const Properties = () =>{
     const [isAfiliados, openAfiliados, closeAfiliados] = Modal(false)
     const [isDeudas, openDeudas, closeDeudas] = Modal(false)
     const [isDominios, openDominios, closeDominios] = Modal(false)
+    const [isFondos, openFondos, closeFondos] = Modal(false)
+    const [isClientes, openClientes, closeClientes] = Modal(false)
+    const [isRedes, openRedes, closeRedes] = Modal(false)
+    const [isPassword, openPassword, closePassword] = Modal(false)
+    const [isAplicacion, openAplicacion, closeAplicacion] = Modal(false)
+    const [isDocumentos, openDocumentos, closeDocumentos] = Modal(false)
+    const [isInmuebles, openInmuebles, closeInmuebles] = Modal(false)
+
 
     return (
         <Layout>
@@ -108,6 +124,38 @@ export const Properties = () =>{
                 <ModalDeudas close={closeDeudas}/>
             </ModalUsers>
 
+            <ModalUsers isOpen={isFondos}>
+                <ModalFondos close={closeFondos}/>
+            </ModalUsers>
+
+            <ModalUsers isOpen={isClientes}>
+                <ModalClientes close={closeClientes}/>
+            </ModalUsers>
+
+            <ModalUsers isOpen={isDominios}>
+                <ModalDominios close={closeDominios}/>
+            </ModalUsers>
+
+            <ModalUsers isOpen={isRedes}>
+                <ModalRedes close={closeRedes}/>
+            </ModalUsers>
+
+            <ModalUsers isOpen={isPassword}>
+                <ModalPassword close={closePassword}/>
+            </ModalUsers>
+
+            <ModalUsers isOpen={isAplicacion}>
+                <ModalApp close={closeAplicacion}/>
+            </ModalUsers>
+            
+            <ModalUsers isOpen={isDocumentos}>
+                <ModalDocumentos close={closeDocumentos}/>
+            </ModalUsers>
+            
+            <ModalUsers isOpen={isInmuebles}>
+                <ModalInmuebles close={closeInmuebles}/>
+            </ModalUsers>
+
 
             <div className="col lg:col-12">
                 <div className="bg-white rounded-3xl shadow-2xl text-main">
@@ -142,19 +190,19 @@ export const Properties = () =>{
 
                         <PropertiesCards title="Dominios" Icon={Dominios} cantidad="€1,520" OpenModal={openDominios}/>
 
-  {/*                       <PropertiesCards title="Fondos Indexados" Icon={Fondos} cantidad="€1,520" OpenModal={}/>
+                        <PropertiesCards title="Fondos Indexados" Icon={Fondos} cantidad="€1,520" OpenModal={openFondos}/>
 
-                        <PropertiesCards title="Clientes (Trabajos Pendiente)" Icon={Cliente} cantidad="€1,520" OpenModal={}/>
+                        <PropertiesCards title="Clientes (Trabajos Pendiente)" Icon={Cliente} cantidad="€1,520" OpenModal={openClientes}/>
                         
-                        <PropertiesCards title="Redes Sociales" Icon={Redes} cantidad="€1,520" OpenModal={}/>
+                        <PropertiesCards title="Redes Sociales" Icon={Redes} cantidad="€1,520" OpenModal={openRedes}/>
                         
-                        <PropertiesCards title="Gestores de Contraseña" Icon={Password} cantidad="€1,520" OpenModal={}/>
+                        <PropertiesCards title="Gestores de Contraseña" Icon={Password} cantidad="€1,520" OpenModal={openPassword}/>
                         
-                        <PropertiesCards title="Aplicaciones Lifetime" Icon={App} cantidad="€1,520" OpenModal={}/>
+                        <PropertiesCards title="Aplicaciones Lifetime" Icon={App} cantidad="€1,520" OpenModal={openAplicacion}/>
                         
-                        <PropertiesCards title="Documentos Importantes" Icon={Docum} cantidad="€1,520" OpenModal={}/>
+                        <PropertiesCards title="Documentos Importantes" Icon={Docum} cantidad="€1,520" OpenModal={openDocumentos}/>
                         
-                        <PropertiesCards title="Inmuebles" Icon={inmueble} cantidad="€1,520" OpenModal={}/>*/}
+                        <PropertiesCards title="Inmuebles" Icon={inmueble} cantidad="€1,520" OpenModal={openInmuebles}/>
     
                     </div>
 

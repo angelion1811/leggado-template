@@ -57,9 +57,9 @@ export const FaithOfLife = () => {
         </table>
       </div>
 
-      <div className="px-10 flex w-full h-24 justify-between">
+      <div className="px-2 md:px-10 flex w-full h-24 justify-between">
 
-        <button className="h-7 w-32 rounded-2xl bg-main text-white text-xs"
+        <button className="h-7 w-32 rounded-2xl bg-main text-white text-[3vw] md:text-xs"
         onClick={()=>openModal2()}>
           DAR FE DE VIDA
         </button>

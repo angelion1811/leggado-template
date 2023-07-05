@@ -32,13 +32,13 @@ export const DashboardCards = ({ title, cantidad, Icon, color, fill, porcentaje,
               </h1>
             </div>
 
-            <div className="col-2 ">
+            {/*<div className="col-2 ">
               <div className="row m-0 h-[100%] p-0 justify-center items-center">
                 <div className="col-5 m-0 p-0">
                   <Points className={`w-[100%] h-[100%] ${fill}`}/>
                 </div>
               </div>
-            </div>
+            </div>*/}
           </div>
           
           
