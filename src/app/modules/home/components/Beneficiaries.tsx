@@ -35,7 +35,7 @@ export const Beneficiaries = () => {
           </div>
           
           <div className="mx-auto mt-2 mb-4 overflow-auto w-[95%] min-h-[25rem]">
-            <table className="mt-2 h-auto table-fixed min-w-[600px] w-[100%]">
+            <table className="mt-2 h-auto table-fixed min-w-[500px] w-[100%]">
               
               <thead className="border-b border-main">
                 <tr className="p-3">

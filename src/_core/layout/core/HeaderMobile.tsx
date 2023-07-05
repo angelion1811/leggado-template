@@ -43,6 +43,9 @@ export const HeaderMobile = () => {
             />
           ))}
           <li className="max-w-7xl w-full mx-auto">
+            <Link to="/salir" className="py-1 px-3 block rounded-full tooltipstered bg-white mx-3 mb-8">
+              <div className="text-main text-lg font-semibold">Generar voluntades</div>
+            </Link>
             <Link
               to="/salir"
               className="px-5 sm:px-10 h-12 flex items-center text-white no-underline bg-transparent text-2xl"

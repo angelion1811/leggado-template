@@ -36,6 +36,7 @@ export const Add = ({ closeAgg }:Props) => {
           <label htmlFor="access" className="mt-2 font-bold text-main text-xl">Tipo de Acceso</label> 
           <select id="access" className="shadow-xl border border-gray-400 rounded-md w-[60%] outline-none">
             <option>Inmediato sin precio</option>
+            <option>Inmediato con precio</option>
             <option>Después de la defunción</option>
           </select>
           
