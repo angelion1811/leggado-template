@@ -6,7 +6,7 @@ import { EditTableUsers } from "./EditTableUsers";
 
 export const Users = () => {
   
-  const [query, setquery] = useState ("")
+  //const [query, setquery] = useState ("")
   const [cant, setcant] = useState ("5")
 
   const [isOpen, setOpen] = useState(false);
@@ -35,13 +35,13 @@ export const Users = () => {
 
         <section className="p-5 rounded-none">
             
-            <div className="bg-white rounded-3xl drop-shadow-2xl bg-white ">
-              <div className="mb-5 pt-3 flex flex-wrap justify-between">
-                <h1 className="ml-10 text-base xl:text-2xl font-bold text-main">Usuarios</h1>
+            <div className="rounded-[5rem] min-h-[80vh] md:min-h-[85vh] drop-shadow-[0px_0px_10px_rgba(0,0,0,0.4)] bg-white ">
+              <div className="mb-5 pt-5 flex flex-wrap  md:flex-nowrap justify-between">
+                <h1 className="ml-[5%] text-base xl:text-2xl font-bold text-main">Usuarios</h1>
                 
-                <div className="w-full flex justify-between">
-                  <button className="w-36 md:w-52 md:mr-1 bg-main rounded-xl text-white text-sm md:text-lg">Ver fe de vida caducada</button>
-                  <button className="w-16 md:w-20 md:mr-10 bg-main rounded-xl text-white text-sm md:text-lg"
+                <div className="w-full flex justify-around md:justify-end gap-1">
+                  <button className="w-36 md:w-52 md:mr-1 bg-main rounded-md text-white text-sm md:text-lg">Ver fe de vida caducada</button>
+                  <button className="w-16 md:w-20 md:mr-[7%] bg-main rounded-md text-white text-sm md:text-lg"
                   onClick={()=>openModal()}>Añadir +</button>
                 </div>
               </div>
@@ -56,15 +56,15 @@ export const Users = () => {
                   </select>
                 </div>
                 <div className="flex">
-                  <label className="text-main text-base">Buscar: </label>
+                  {/*<label className="text-main text-base">Buscar: </label>
                   <input id="search" type="search" className="ml-2 border border-slate-300 rounded-lg outline-none" 
                   onChange={(e) => setquery(e.target.value)}
-                  />
+                  />*/}
                 </div>
               </div> 
 
-              <div className="h-[435px]">
-                <TableUsers cant = {cant} search={query} edit={openModal2}/>
+              <div className="h-[650px]">
+                <TableUsers cant = {cant} search='' edit={openModal2}/>
               </div>
             </div>
 
