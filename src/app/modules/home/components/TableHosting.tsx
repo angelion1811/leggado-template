@@ -1,6 +1,10 @@
+/* eslint-disable @typescript-eslint/no-explicit-any */
 
 import { ContentTableHosting } from "./ContentTableHosting";
-export const TableHosting = () => {
+interface Props {
+  edit: any; 
+}
+export const TableHosting = ({ edit }:Props) => {
 
   return (
     
@@ -22,7 +26,7 @@ export const TableHosting = () => {
             <tbody className="container mx-auto border-t overflow-auto">
 
             
-                <ContentTableHosting Empresa="Profesionalhosting" Datos="jperez25@gmail.com" benef="María Vívas" Ubicacion="Libreta negra" />
+                <ContentTableHosting Empresa="Profesionalhosting" Datos="jperez25@gmail.com" benef="María Vívas" Ubicacion="Libreta negra" edit= {edit}/>
             </tbody>
 
           </table>

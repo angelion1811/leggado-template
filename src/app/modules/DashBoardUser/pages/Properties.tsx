@@ -54,6 +54,22 @@ import { AddCuentas } from "../../home/components/AddCuentas"
 import { EditTableCuentas } from "../../home/components/EditTableCuentas"
 import { AddNeoBank } from "../../home/components/AddNeoBank"
 import { EditTableNeoBank } from "../../home/components/EditTableNeoBank"
+import { AddCrypto } from "../../home/components/AddCrypto"
+import { EditTableCrypto } from "../../home/components/EditTableCrypto"
+import { AddExchange } from "../../home/components/AddExchange"
+import { EditTableExchange } from "../../home/components/EditTableExchange"
+import { AddHosting } from "../../home/components/AddHosting"
+import { EditTableHosting } from "../../home/components/EditTableHosting"
+import { AddWebs } from "../../home/components/AddWebs"
+import { EditTableWebs } from "../../home/components/EditTableWebs"
+import { AddAcuerdo } from "../../home/components/AddAcuerdo"
+import { EditTableAcuerdo } from "../../home/components/EditTableAcuerdo"
+import { AddEmpresa } from "../../home/components/AddEmpresa"
+import { EditTableEmpresa } from "../../home/components/EditTableEmpresa"
+import { AddAfiliados } from "../../home/components/AddAfiliados"
+import { EditTableAfiliados } from "../../home/components/EditTableAfiliados"
+import { AddDeudas } from "../../home/components/AddDeudas"
+import { EditTableDeudas } from "../../home/components/EditTableDeudas"
 
 
 
@@ -172,37 +188,86 @@ export const Properties = () =>{
                 <EditTableNeoBank closeEdit={closeNeoBankEdit}/>
             </ModalUsers>
 
-            <ModalUsers isOpen={isCrypto}>
-                <ModalCrypto close={closeCrypto}/>
+            <ModalUsers isOpen={isCrypto} >
+                <ModalCrypto close={closeCrypto} Add={openCryptoAdd} Edit={openCryptoEdit}/>
+            </ModalUsers>
+            <ModalUsers isOpen={isCryptoAdd} >
+                <AddCrypto closeAgg = {closeCryptoAdd} />
+            </ModalUsers>
+            <ModalUsers isOpen={isCryptoEdit}>
+                <EditTableCrypto closeEdit={closeCryptoEdit}/>
             </ModalUsers>
 
             <ModalUsers isOpen={isExchange}>
-                <ModalExchanges close={closeExchange}/>
+                <ModalExchanges close={closeExchange} Add={openExchangeAdd} Edit={openExchangeEdit}/>
+            </ModalUsers>
+            <ModalUsers isOpen={isExchangeAdd} >
+                <AddExchange closeAgg = {closeExchangeAdd} />
+            </ModalUsers>
+            <ModalUsers isOpen={isExchangeEdit}>
+                <EditTableExchange closeEdit={closeExchangeEdit}/>
             </ModalUsers>
 
             <ModalUsers isOpen={isHosting}>
-                <ModalHosting close={closeHosting}/>
+                <ModalHosting close={closeHosting} Add={openHostingAdd} Edit={openHostingEdit}/>
+            </ModalUsers>
+            <ModalUsers isOpen={isHostingAdd} >
+                <AddHosting closeAgg = {closeHostingAdd} />
+            </ModalUsers>
+            <ModalUsers isOpen={isHostingEdit}>
+                <EditTableHosting closeEdit={closeHostingEdit}/>
             </ModalUsers>
 
             <ModalUsers isOpen={isWebs}>
-                <ModalWebs close={closeWebs}/>
+                <ModalWebs close={closeWebs} Add={openWebsAdd} Edit={openWebsEdit}/>
+            </ModalUsers>
+            <ModalUsers isOpen={isWebsAdd} >
+                <AddWebs closeAgg = {closeWebsAdd} />
+            </ModalUsers>
+            <ModalUsers isOpen={isWebsEdit}>
+                <EditTableWebs closeEdit={closeWebsEdit}/>
             </ModalUsers>
 
             <ModalUsers isOpen={isAcuerdo}>
-                <ModalAcuerdo close={closeAcuerdo}/>
+                <ModalAcuerdo close={closeAcuerdo} Add={openAcuerdoAdd} Edit={openAcuerdoEdit}/>
+            </ModalUsers>
+            <ModalUsers isOpen={isAcuerdoAdd} >
+                <AddAcuerdo closeAgg = {closeAcuerdoAdd} />
+            </ModalUsers>
+            <ModalUsers isOpen={isAcuerdoEdit}>
+                <EditTableAcuerdo closeEdit={closeAcuerdoEdit}/>
             </ModalUsers>
 
             <ModalUsers isOpen={isEmpresa}>
-                <ModalEmpresa close={closeEmpresa}/>
+                <ModalEmpresa close={closeEmpresa} Add={openEmpresaAdd} Edit={openEmpresaEdit}/>
+            </ModalUsers>
+            <ModalUsers isOpen={isEmpresaAdd} >
+                <AddEmpresa closeAgg = {closeEmpresaAdd} />
+            </ModalUsers>
+            <ModalUsers isOpen={isEmpresaEdit}>
+                <EditTableEmpresa closeEdit={closeEmpresaEdit}/>
             </ModalUsers>
 
             <ModalUsers isOpen={isAfiliados}>
-                <ModalAfiliados close={closeAfiliados}/>
+                <ModalAfiliados close={closeAfiliados} Add={openAfiliadosAdd} Edit={openAfiliadosEdit}/>
+            </ModalUsers>
+            <ModalUsers isOpen={isAfiliadosAdd} >
+                <AddAfiliados closeAgg = {closeAfiliadosAdd} />
+            </ModalUsers>
+            <ModalUsers isOpen={isAfiliadosEdit}>
+                <EditTableAfiliados closeEdit={closeAfiliadosEdit}/>
             </ModalUsers>
 
             <ModalUsers isOpen={isDeudas}>
-                <ModalDeudas close={closeDeudas}/>
+                <ModalDeudas close={closeDeudas} Add={openDeudasAdd} Edit={openDeudasEdit}/>
             </ModalUsers>
+            <ModalUsers isOpen={isDeudasAdd} >
+                <AddDeudas closeAgg = {closeDeudasAdd} />
+            </ModalUsers>
+            <ModalUsers isOpen={isDeudasEdit}>
+                <EditTableDeudas closeEdit={closeDeudasEdit}/>
+            </ModalUsers>
+            
 
             <ModalUsers isOpen={isFondos}>
                 <ModalFondos close={closeFondos}/>

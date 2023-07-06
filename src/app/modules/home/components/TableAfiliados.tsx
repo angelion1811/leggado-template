@@ -1,6 +1,10 @@
-import { ContentTableAfiliados } from "./ContentTableAfiliados";
+/* eslint-disable @typescript-eslint/no-explicit-any */
 
-export const TableAfiliados = () => {
+import { ContentTableAfiliados } from "./ContentTableAfiliados";
+interface Props {
+  edit: any; 
+}
+export const TableAfiliados = ({ edit }:Props) => {
 
   return (
     
@@ -22,7 +26,7 @@ export const TableAfiliados = () => {
             <tbody className="container mx-auto border-t overflow-auto">
 
             
-                <ContentTableAfiliados Plataforma="" Datos="seisdedos@hotmail.com" benef="María Vívas" Ubicacion="Libreta negra" />
+                <ContentTableAfiliados Plataforma="" Datos="seisdedos@hotmail.com" benef="María Vívas" Ubicacion="Libreta negra" edit= {edit}/>
             </tbody>
 
           </table>

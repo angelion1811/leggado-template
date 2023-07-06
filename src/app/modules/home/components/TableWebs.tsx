@@ -1,6 +1,10 @@
+/* eslint-disable @typescript-eslint/no-explicit-any */
 
 import { ContentTableWebs } from "./ContentTableWebs";
-export const TableWebs = () => {
+interface Props {
+  edit: any; 
+}
+export const TableWebs = ({ edit }:Props) => {
 
   return (
     
@@ -22,7 +26,7 @@ export const TableWebs = () => {
             <tbody className="container mx-auto border-t overflow-auto">
 
             
-                <ContentTableWebs Url="montandomelo.online/wp-admin" Datos="seisdedos@hotmail.com" benef="María Vívas" Ubicacion="Libreta negra" />
+                <ContentTableWebs Url="montandomelo.online/wp-admin" Datos="seisdedos@hotmail.com" benef="María Vívas" Ubicacion="Libreta negra" edit= {edit}/>
             </tbody>
 
           </table>

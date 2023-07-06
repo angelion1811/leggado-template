@@ -1,6 +1,10 @@
+/* eslint-disable @typescript-eslint/no-explicit-any */
 
 import { ContentTableAcuerdo } from "./ContentTableAcuerdo";
-export const TableAcuerdo = () => {
+interface Props {
+  edit: any; 
+}
+export const TableAcuerdo = ({ edit }:Props) => {
 
   return (
     
@@ -20,7 +24,7 @@ export const TableAcuerdo = () => {
             <tbody className="container mx-auto border-t overflow-auto">
 
             
-                <ContentTableAcuerdo Acuerdo="montandomelo.online/wp-admin" benef="María Vívas" />
+                <ContentTableAcuerdo Acuerdo="montandomelo.online/wp-admin" benef="María Vívas" edit= {edit}/>
             </tbody>
 
           </table>

@@ -1,6 +1,10 @@
+/* eslint-disable @typescript-eslint/no-explicit-any */
 
 import { ContentTableExchanges } from "./ContentTableExchanges";
-export const TableExchange = () => {
+interface Props {
+  edit: any; 
+}
+export const TableExchange = ({ edit }:Props) => {
 
   return (
     
@@ -22,7 +26,7 @@ export const TableExchange = () => {
             <tbody className="container mx-auto border-t overflow-auto">
 
             
-                <ContentTableExchanges Plataforma="CRYPTO.COM" Datos="seisdedos@hotmail.com" Ubicacion="Libreta de tapa negra" benef="María Vívas"  />
+                <ContentTableExchanges Plataforma="CRYPTO.COM" Datos="seisdedos@hotmail.com" Ubicacion="Libreta de tapa negra" benef="María Vívas" edit= {edit} />
             </tbody>
 
           </table>

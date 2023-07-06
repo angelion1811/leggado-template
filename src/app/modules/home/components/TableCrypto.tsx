@@ -1,6 +1,10 @@
+/* eslint-disable @typescript-eslint/no-explicit-any */
 
 import { ContentTableCrypto } from "./ContentTableCrypto";
-export const TableCrypto = () => {
+interface Props {
+  edit: any; 
+}
+export const TableCrypto = ({ edit }:Props) => {
 
   return (
     
@@ -21,7 +25,7 @@ export const TableCrypto = () => {
             <tbody className="container mx-auto border-t overflow-auto">
 
             
-                <ContentTableCrypto Nombre="Paypal" Ubicacion="Libreta negra" benef="María Vívas"  />
+                <ContentTableCrypto Nombre="Paypal" Ubicacion="Libreta negra" benef="María Vívas" edit= {edit} />
             </tbody>
 
           </table>
