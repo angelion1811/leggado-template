@@ -14,7 +14,7 @@ export const MenuNavbarAdmin = ({ item }: Props) => {
         className="side-menu font-bold"  
       >
         <div className="side-menu__icon__2 text-main mr-2">
-          <svg className="box-container w-5 h-5">
+          <svg className="box-container w-5 h-5 fill-main">
             <Icon/>
           </svg>
         </div>
