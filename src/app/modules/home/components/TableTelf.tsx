@@ -1,6 +1,10 @@
+/* eslint-disable @typescript-eslint/no-explicit-any */
 
 import { ContentTableTelf } from "./ContentTableTelf";
-export const TableTelf = () => {
+interface Props {
+  edit: any; 
+}
+export const TableTelf = ({ edit }:Props) => {
 
   return (
     
@@ -24,7 +28,7 @@ export const TableTelf = () => {
             <tbody className="container mx-auto border-t overflow-auto">
 
             
-                <ContentTableTelf Dispositivo="Iphone X" Desbloqueo="jandlkadñ" Codigo_PIN="1111" Codigo_PUK="300" Beneficiario="No especificado"/>
+                <ContentTableTelf Dispositivo="Iphone X" Desbloqueo="jandlkadñ" Codigo_PIN="1111" Codigo_PUK="300" Beneficiario="No especificado" edit= {edit}/>
             </tbody>
 
           </table>

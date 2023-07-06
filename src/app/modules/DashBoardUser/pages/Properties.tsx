@@ -46,9 +46,21 @@ import { ModalApp } from "../../home/components/modalApp"
 import { ModalDocumentos } from "../../home/components/modalDocumentos"
 import { ModalInmuebles } from "../../home/components/modalInmuebles"
 
+import { AddEmail } from "../../home/components/AddEmail"
+import { EditTableEmail } from "../../home/components/EditTableEmail"
+import { AddTelf } from "../../home/components/AddTelf"
+import { EditTableTelf } from "../../home/components/EditTableTelf"
+import { AddCuentas } from "../../home/components/AddCuentas"
+import { EditTableCuentas } from "../../home/components/EditTableCuentas"
+import { AddNeoBank } from "../../home/components/AddNeoBank"
+import { EditTableNeoBank } from "../../home/components/EditTableNeoBank"
+
+
+
 
 
 export const Properties = () =>{
+    //modals Standard
     const [isEmail, openEmail, closeEmail] = Modal(false)
     const [isTelf, openTelf, closeTelf] = Modal(false)
     const [isCuentas, openCuentas, closeCuentas] = Modal(false)
@@ -70,6 +82,50 @@ export const Properties = () =>{
     const [isDocumentos, openDocumentos, closeDocumentos] = Modal(false)
     const [isInmuebles, openInmuebles, closeInmuebles] = Modal(false)
 
+    //modals Add
+    const [isEmailAdd, openEmailAdd, closeEmailAdd] = Modal(false)
+    const [isTelfAdd, openTelfAdd, closeTelfAdd] = Modal(false)
+    const [isCuentasAdd, openCuentasAdd, closeCuentasAdd] = Modal(false)
+    const [isNeoBankAdd, openNeoBankAdd, closeNeoBankAdd] = Modal(false)
+    const [isCryptoAdd, openCryptoAdd, closeCryptoAdd] = Modal(false)
+    const [isExchangeAdd, openExchangeAdd, closeExchangeAdd] = Modal(false)
+    const [isHostingAdd, openHostingAdd, closeHostingAdd] = Modal(false)
+    const [isWebsAdd, openWebsAdd, closeWebsAdd] = Modal(false)
+    const [isAcuerdoAdd, openAcuerdoAdd, closeAcuerdoAdd] = Modal(false)
+    const [isEmpresaAdd, openEmpresaAdd, closeEmpresaAdd] = Modal(false)
+    const [isAfiliadosAdd, openAfiliadosAdd, closeAfiliadosAdd] = Modal(false)
+    const [isDeudasAdd, openDeudasAdd, closeDeudasAdd] = Modal(false)
+    const [isDominiosAdd, openDominiosAdd, closeDominiosAdd] = Modal(false)
+    const [isFondosAdd, openFondosAdd, closeFondosAdd] = Modal(false)
+    const [isClientesAdd, openClientesAdd, closeClientesAdd] = Modal(false)
+    const [isRedesAdd, openRedesAdd, closeRedesAdd] = Modal(false)
+    const [isPasswordAdd, openPasswordAdd, closePasswordAdd] = Modal(false)
+    const [isAplicacionAdd, openAplicacionAdd, closeAplicacionAdd] = Modal(false)
+    const [isDocumentosAdd, openDocumentosAdd, closeDocumentosAdd] = Modal(false)
+    const [isInmueblesAdd, openInmueblesAdd, closeInmueblesAdd] = Modal(false)
+
+    //modals Edit
+    const [isEmailEdit, openEmailEdit, closeEmailEdit] = Modal(false)
+    const [isTelfEdit, openTelfEdit, closeTelfEdit] = Modal(false)
+    const [isCuentasEdit, openCuentasEdit, closeCuentasEdit] = Modal(false)
+    const [isNeoBankEdit, openNeoBankEdit, closeNeoBankEdit] = Modal(false)
+    const [isCryptoEdit, openCryptoEdit, closeCryptoEdit] = Modal(false)
+    const [isExchangeEdit, openExchangeEdit, closeExchangeEdit] = Modal(false)
+    const [isHostingEdit, openHostingEdit, closeHostingEdit] = Modal(false)
+    const [isWebsEdit, openWebsEdit, closeWebsEdit] = Modal(false)
+    const [isAcuerdoEdit, openAcuerdoEdit, closeAcuerdoEdit] = Modal(false)
+    const [isEmpresaEdit, openEmpresaEdit, closeEmpresaEdit] = Modal(false)
+    const [isAfiliadosEdit, openAfiliadosEdit, closeAfiliadosEdit] = Modal(false)
+    const [isDeudasEdit, openDeudasEdit, closeDeudasEdit] = Modal(false)
+    const [isDominiosEdit, openDominiosEdit, closeDominiosEdit] = Modal(false)
+    const [isFondosEdit, openFondosEdit, closeFondosEdit] = Modal(false)
+    const [isClientesEdit, openClientesEdit, closeClientesEdit] = Modal(false)
+    const [isRedesEdit, openRedesEdit, closeRedesEdit] = Modal(false)
+    const [isPasswordEdit, openPasswordEdit, closePasswordEdit] = Modal(false)
+    const [isAplicacionEdit, openAplicacionEdit, closeAplicacionEdit] = Modal(false)
+    const [isDocumentosEdit, openDocumentosEdit, closeDocumentosEdit] = Modal(false)
+    const [isInmueblesEdit, openInmueblesEdit, closeInmueblesEdit] = Modal(false)
+
 
     return (
         <Layout>
@@ -77,19 +133,43 @@ export const Properties = () =>{
 
             
             <ModalUsers isOpen={isEmail}>
-                <ModalEmail close={closeEmail}/>
+                <ModalEmail close={closeEmail} Add={openEmailAdd} Edit={openEmailEdit}/>
+            </ModalUsers>
+            <ModalUsers isOpen={isEmailAdd} >
+                <AddEmail closeAgg = {closeEmailAdd} />
+            </ModalUsers>
+            <ModalUsers isOpen={isEmailEdit}>
+                <EditTableEmail closeEdit={closeEmailEdit}/>
             </ModalUsers>
 
             <ModalUsers isOpen={isTelf}>
-                <ModalTelf close={closeTelf}/>
+                <ModalTelf close={closeTelf} Add={openTelfAdd} Edit={openTelfEdit}/>
+            </ModalUsers>
+            <ModalUsers isOpen={isTelfAdd}>
+                <AddTelf closeAgg = {closeTelfAdd} />
+            </ModalUsers>
+            <ModalUsers isOpen={isTelfEdit}>
+                <EditTableTelf closeEdit={closeTelfEdit}/>
             </ModalUsers>
 
             <ModalUsers isOpen={isCuentas}>
-                <ModalCuentas close={closeCuentas}/>
+                <ModalCuentas close={closeCuentas} Add={openCuentasAdd} Edit={openCuentasEdit}/>
+            </ModalUsers>
+            <ModalUsers isOpen={isCuentasAdd} >
+                <AddCuentas closeAgg = {closeCuentasAdd} />
+            </ModalUsers>
+            <ModalUsers isOpen={isCuentasEdit}>
+                <EditTableCuentas closeEdit={closeCuentasEdit}/>
             </ModalUsers>
 
-            <ModalUsers isOpen={isNeoBank}>
-                <ModalNeoBank close={closeNeoBank}/>
+            <ModalUsers isOpen={isNeoBank} >
+                <ModalNeoBank close={closeNeoBank} Add={openNeoBankAdd} Edit={openNeoBankEdit}/>
+            </ModalUsers>
+            <ModalUsers isOpen={isNeoBankAdd} >
+                <AddNeoBank closeAgg = {closeNeoBankAdd} />
+            </ModalUsers>
+            <ModalUsers isOpen={isNeoBankEdit}>
+                <EditTableNeoBank closeEdit={closeNeoBankEdit}/>
             </ModalUsers>
 
             <ModalUsers isOpen={isCrypto}>

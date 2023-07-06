@@ -1,6 +1,12 @@
+/* eslint-disable @typescript-eslint/no-explicit-any */
 
 import { ContentTableEmail } from "./ContentTableEmail";
-export const TableEmail = () => {
+
+interface Props {
+  edit: any; 
+}
+
+export const TableEmail = ({ edit }:Props) => {
 
   return (
     
@@ -22,7 +28,7 @@ export const TableEmail = () => {
             <tbody className="container mx-auto border-t overflow-auto">
 
             
-                <ContentTableEmail correo="jperez25@gmail.com" ubi="libreta tapa negra" benef="María Vívas" val={25150} />
+                <ContentTableEmail correo="jperez25@gmail.com" ubi="libreta tapa negra" benef="María Vívas" val={25150} edit= {edit}/>
             </tbody>
 
           </table>

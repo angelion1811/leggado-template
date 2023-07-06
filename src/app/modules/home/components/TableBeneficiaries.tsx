@@ -25,7 +25,7 @@ export const TableBeneficiaries = ({ name, relation, phone, typeOfAccess, Email,
       <td className="py-1 my-1 text-sm xl:text-lg text-center">{Email}</td>
       <td className="py-1 my-1 text-sm xl:text-lg text-center">
         <div className="row">
-          <div className="col col-9">
+          <div className="col col-8">
             { !showPassword?
             <span>
               ********
@@ -37,7 +37,7 @@ export const TableBeneficiaries = ({ name, relation, phone, typeOfAccess, Email,
             }
           </div>
           <div className="col col-2">
-            <button onClick={()=>setShowPassword(!showPassword)} className="bg-main rounded3x1" >
+            <button onClick={()=>setShowPassword(!showPassword)} className="px-1 bg-main rounded-lg text-white" >
               Ver
             </button>
           </div>

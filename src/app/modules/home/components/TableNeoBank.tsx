@@ -1,6 +1,10 @@
+/* eslint-disable @typescript-eslint/no-explicit-any */
 
 import { ContentTableNeoBank } from "./ContentTableNeoBank";
-export const TableNeoBank = () => {
+interface Props {
+  edit: any; 
+}
+export const TableNeoBank = ({ edit }:Props) => {
 
   return (
     
@@ -22,7 +26,7 @@ export const TableNeoBank = () => {
             <tbody className="container mx-auto border-t overflow-auto">
 
             
-                <ContentTableNeoBank Entidad="Paypal" Datos="jperez25@gmail.com" benef="María Vívas" Ubicacion="Libreta negra" />
+                <ContentTableNeoBank Entidad="Paypal" Datos="jperez25@gmail.com" benef="María Vívas" Ubicacion="Libreta negra" edit= {edit}/>
             </tbody>
 
           </table>

@@ -11,9 +11,9 @@ export const TableDocumentos = () => {
             
             <thead>
               <tr>
-                <th className="text-xs  lg:text-base font-bold text-main ">Documento</th>
-                <th className="text-xs  lg:text-base font-bold text-main">Ubicación de la contraseña</th>
-                <th className="text-xs  lg:text-base font-bold text-main">Beneficiario</th>
+                <th className="text-xs  lg:text-base font-bold text-main ">Documentos Importantes</th>
+                <th className="text-xs  lg:text-base font-bold text-main">Tipo de Documento</th>
+                <th className="text-xs  lg:text-base font-bold text-main">Nota que recibira la persona beneficiaria</th>
             
               </tr>
             </thead>
@@ -21,7 +21,7 @@ export const TableDocumentos = () => {
             <tbody className="container mx-auto border-t overflow-auto">
 
             
-                <ContentTableDocumentos Documento=""  Ubicacion="Libreta negra" benef="María Vívas" />
+                <ContentTableDocumentos Documento=""  Tipo="" Nota="" />
             </tbody>
 
           </table>

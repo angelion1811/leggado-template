@@ -11,8 +11,10 @@ export const TableInmuebles = () => {
             
             <thead>
               <tr>
-                <th className="w-[65%] text-xs lg:text-base font-bold text-main ">Explicación</th>
-                <th className="w-[15%] text-xs lg:text-base font-bold text-main">Beneficiario</th>
+                <th className="text-xs lg:text-base font-bold text-main ">Pais</th>
+                <th className="text-xs lg:text-base font-bold text-main ">Direccion</th>
+                <th className="text-xs lg:text-base font-bold text-main ">Valor</th>
+                <th className="text-xs lg:text-base font-bold text-main">Hipoteca</th>
             
               </tr>
             </thead>
@@ -20,7 +22,7 @@ export const TableInmuebles = () => {
             <tbody className="container mx-auto border-t overflow-auto">
 
             
-                <ContentTableInmuebles Explicacion="" benef="María Vívas" />
+                <ContentTableInmuebles Pais="" Direccion="" Valor="" Hipoteca="" />
             </tbody>
 
           </table>

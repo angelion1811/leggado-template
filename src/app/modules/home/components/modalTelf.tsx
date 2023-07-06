@@ -4,8 +4,10 @@ import { TableTelf } from "./TableTelf";
 
 interface Props {
   close: any;
+  Edit: any;
+  Add: any;
 }
-export const ModalTelf = ({ close }:Props) => {
+export const ModalTelf = ({ close, Add, Edit }:Props) => {
   
   return (
     <div className="box-content mx-auto p-5 b">
@@ -24,17 +26,18 @@ export const ModalTelf = ({ close }:Props) => {
             <div className="h-[435px]">
               {
                 //*/
-              <TableTelf />
+              <TableTelf edit={Edit}/>
 
                 //*/
               }
             </div>
             
-            
-            <div className="relative top-7 left-[30%] text-center w-[30%] md:w-[17%] h-[100%] bg-main rounded-[0.6rem]">
-              <button className="text-white text-xs md:text-[1rem]">Añadir bien</button>
-            </div>
           </form>
+
+          <div className="relative top-7 left-[70%] text-center w-[25%] md:w-[17%] h-[100%] bg-main rounded-[0.6rem] ">
+            <button className="text-white text-xs md:text-[1rem]"
+              onClick={()=> Add()}>Añadir bien</button>
+          </div>
         </div>
       </div>
       </div>

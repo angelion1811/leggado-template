@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-explicit-any */
 
 interface prop {
   Dispositivo: string;
@@ -5,8 +6,9 @@ interface prop {
   Codigo_PIN: string;
   Codigo_PUK: string;
   Beneficiario: string;
+  edit: any;
 }
-export const ContentTableTelf = ({Dispositivo, Desbloqueo, Codigo_PIN, Codigo_PUK, Beneficiario} : prop) => {
+export const ContentTableTelf = ({Dispositivo, Desbloqueo, Codigo_PIN, Codigo_PUK, Beneficiario, edit} : prop) => {
   
 
 
@@ -19,7 +21,10 @@ export const ContentTableTelf = ({Dispositivo, Desbloqueo, Codigo_PIN, Codigo_PU
       <td className="h-[5] text-xs lg:text-sm text-center">{Codigo_PUK}</td>
       <td className="h-[5] text-xs lg:text-sm text-center">{Beneficiario}</td>
       <td className="h-[5] text-xs lg:text-sm text-center text-white w-[10%] h-px">
-        <button className="bg-main rounded-md px-0.1 lg:px-5 lg:py-0.1">Editar</button>
+        <div className="bg-main cursor-pointer rounded-md px-0.1 lg:px-5 lg:py-0.1"
+        onClick={()=>edit()}>
+          Editar
+        </div>
       </td>
     </tr>
     
