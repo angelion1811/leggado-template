@@ -4,7 +4,7 @@ import { RiArrowDownSFill } from "react-icons/ri"
 import { Link } from "react-router-dom"
 
 import { ModalUsers } from "../../../app/modules/home/components/modalUsers"
-import { EditProfile } from "../../../app/modules/home/components/modalEditProfile"
+import { EditProfileAdmin } from "../../../app/modules/home/components/modalEditProfileAdmin"
 
 export const TopBarProfileAdmin = () => {
   const [show, setShow] = useState(false)
@@ -17,7 +17,7 @@ export const TopBarProfileAdmin = () => {
     <>
 
       <ModalUsers isOpen={isOpen}>
-        <EditProfile close={closeModal} />
+        <EditProfileAdmin close={closeModal} />
       </ModalUsers>
 
       <div className="flex items-end relative dropdown">

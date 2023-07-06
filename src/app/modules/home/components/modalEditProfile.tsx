@@ -10,7 +10,7 @@ export const EditProfile = ({ close }:Props) => {
   const Icon = edit
   
   return (
-    <div className="mx-auto mt-[10%] md:mt-[3%] max-w-[70%] md:max-w-[27rem] min-h-[38rem] md:min-h-[35rem] bg-white rounded-[2rem]">
+    <div className="mx-auto mt-[10%] md:mt-[3%] max-w-[70%] md:max-w-[27rem] min-h-[38rem] md:min-h-[36rem] bg-white rounded-[2rem]">
       <div className="m-auto">
         
         <div className="flex">
@@ -32,7 +32,7 @@ export const EditProfile = ({ close }:Props) => {
               </div>
           </div>
 
-          <div className=" px-2 md:pl-[30%] md:mt-1 h-[78%] md:h-[85%] flex flex-col overflow-y-scroll">
+          <div className=" px-2 md:pl-[30%] md:mt-1 h-[78%] md:h-[85%] flex flex-col ">
             <label htmlFor="DNI" className="text-base text-main font-bold">Documento de indentificacion</label>
             <input type="text" name="DNI" className="w-[65%] md:w-[40%] outline-none border-2"/>
 

@@ -22,10 +22,10 @@ ChartJS.register(
     Filler
 );
 
-var beneficios = [0, 56, 20, 36, 80, 40, 30, -20, 25, 30, 12, 60];
-var meses = ["Enero", "Febrero", "Marzo", "Abril", "Mayo", "Junio", "Julio", "Agosto", "Septiembre", "Octubre", "Noviembre", "Diciembre"];
+const beneficios = [0, 56, 20, 36, 80, 40, 30, -20, 25, 30, 12, 60];
+const meses = ["Enero", "Febrero", "Marzo", "Abril", "Mayo", "Junio", "Julio", "Agosto", "Septiembre", "Octubre", "Noviembre", "Diciembre"];
 
-var midata = {
+const midata = {
     labels: meses,
     datasets: [ // Cada una de las líneas del gráfico
         {
@@ -46,7 +46,7 @@ var midata = {
     ],
 };
 
-var misoptions = {
+const misoptions = {
     scales : {
         y : {
             min : 0
@@ -58,7 +58,7 @@ var misoptions = {
 };
 
 export const LinesChart =() => {
-    return <Line data={midata} options={misoptions}/>
+    return <Line className='col col-11  item-center justify-center min-h-[35vh] max-h-[55vh]' data={midata} options={misoptions}/>
 }
 
 export default LinesChart;
