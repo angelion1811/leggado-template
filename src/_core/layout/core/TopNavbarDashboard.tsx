@@ -1,5 +1,4 @@
-import { TopBarBreadcrumbDashboard } from "../components/TopBarBreadcrumbDashboard"
-import { TopBarNotifications } from "../components/TopBarNotifications"
+
 import { TopBarProfileDashboard } from "../components/TopBarProfileDashboard"
 
 export const TopNavbarDashboard = () => {

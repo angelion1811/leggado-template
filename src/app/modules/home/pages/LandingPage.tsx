@@ -1,4 +1,4 @@
-import { HeaderLandingPage } from "../components/HeaderLandingPage";
+//import { HeaderLandingPage } from "../components/HeaderLandingPage";
 import { HeaderLandingPageNew } from "../components/HeaderLandingPageNew";
 import { SectionAboutDetails } from "../components/sectionsLandingPage/AboutDetails";
 import { SectionAffiliate } from "../components/sectionsLandingPage/Affiliate";
