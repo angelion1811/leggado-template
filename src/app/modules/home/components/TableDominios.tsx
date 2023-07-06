@@ -1,6 +1,10 @@
 
+/* eslint-disable @typescript-eslint/no-explicit-any */
 import { ContentTableDominios } from "./ContentTableDominios";
-export const TableDominios = () => {
+interface Props {
+  edit: any; 
+}
+export const TableDominios = ({ edit }:Props) => {
 
   return (
     
@@ -23,7 +27,7 @@ export const TableDominios = () => {
             <tbody className="container mx-auto border-t overflow-auto">
 
             
-                <ContentTableDominios Dominio="Social 4 Sevilla" Registrador="Mauri and Co. SL" Datos="paco@mauriandco.com" benef="María Vívas" Ubicacion="Libreta negra" />
+                <ContentTableDominios Dominio="Social 4 Sevilla" Registrador="Mauri and Co. SL" Datos="paco@mauriandco.com" benef="María Vívas" Ubicacion="Libreta negra" edit= {edit}/>
             </tbody>
 
           </table>

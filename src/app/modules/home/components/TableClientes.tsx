@@ -1,6 +1,11 @@
-import { ContentTableClientes } from "./ContentTableClientes";
+/* eslint-disable @typescript-eslint/no-explicit-any */
 
-export const TableClientes = () => {
+import { ContentTableClientes } from "./ContentTableClientes";
+interface Props {
+  edit: any; 
+}
+
+export const TableClientes = ({ edit }:Props) => {
 
   return (
     
@@ -23,7 +28,7 @@ export const TableClientes = () => {
             <tbody className="container mx-auto border-t overflow-auto">
 
             
-                <ContentTableClientes Nombre="" Trabajo="" Periodicidad="" Contacto="Libreta negra" benef="María Vívas"  />
+                <ContentTableClientes Nombre="" Trabajo="" Periodicidad="" Contacto="Libreta negra" benef="María Vívas" edit= {edit} />
             </tbody>
 
           </table>

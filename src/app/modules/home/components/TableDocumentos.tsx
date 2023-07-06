@@ -1,6 +1,10 @@
 
+/* eslint-disable @typescript-eslint/no-explicit-any */
 import { ContentTableDocumentos } from "./ContentTableDocumentos";
-export const TableDocumentos = () => {
+interface Props {
+  edit: any; 
+}
+export const TableDocumentos = ({ edit }:Props) => {
 
   return (
     
@@ -21,7 +25,7 @@ export const TableDocumentos = () => {
             <tbody className="container mx-auto border-t overflow-auto">
 
             
-                <ContentTableDocumentos Documento=""  Tipo="" Nota="" />
+                <ContentTableDocumentos Documento=""  Tipo="" Nota="" edit= {edit}/>
             </tbody>
 
           </table>

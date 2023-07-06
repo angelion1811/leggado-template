@@ -70,6 +70,22 @@ import { AddAfiliados } from "../../home/components/AddAfiliados"
 import { EditTableAfiliados } from "../../home/components/EditTableAfiliados"
 import { AddDeudas } from "../../home/components/AddDeudas"
 import { EditTableDeudas } from "../../home/components/EditTableDeudas"
+import { AddFondos } from "../../home/components/AddFondos"
+import { EditTableFondos } from "../../home/components/EditTableFondos"
+import { AddClientes } from "../../home/components/AddClientes"
+import { EditTableClientes } from "../../home/components/EditTableClientes"
+import { AddDominios } from "../../home/components/AddDominios"
+import { EditTableDominios } from "../../home/components/EditTableDominios"
+import { AddRedes } from "../../home/components/AddRedes"
+import { EditTableRedes } from "../../home/components/EditTableRedes"
+import { AddPassword } from "../../home/components/AddPassword"
+import { EditTablePassword } from "../../home/components/EditTablePassword"
+import { AddApp } from "../../home/components/AddApp"
+import { EditTableApp } from "../../home/components/EditTableApp"
+import { AddDocumentos } from "../../home/components/AddDocumentos"
+import { EditTableDocumentos } from "../../home/components/EditTableDocumentos"
+import { AddInmuebles } from "../../home/components/AddInmuebles"
+import { EditTableInmuebles } from "../../home/components/EditTableInmuebles"
 
 
 
@@ -270,35 +286,83 @@ export const Properties = () =>{
             
 
             <ModalUsers isOpen={isFondos}>
-                <ModalFondos close={closeFondos}/>
+                <ModalFondos close={closeFondos} Add={openFondosAdd} Edit={openFondosEdit}/>
+            </ModalUsers>
+            <ModalUsers isOpen={isFondosAdd} >
+                <AddFondos closeAgg = {closeFondosAdd} />
+            </ModalUsers>
+            <ModalUsers isOpen={isFondosEdit}>
+                <EditTableFondos closeEdit={closeFondosEdit}/>
             </ModalUsers>
 
             <ModalUsers isOpen={isClientes}>
-                <ModalClientes close={closeClientes}/>
+                <ModalClientes close={closeClientes} Add={openClientesAdd} Edit={openClientesEdit} />
+            </ModalUsers>
+            <ModalUsers isOpen={isClientesAdd} >
+                <AddClientes closeAgg = {closeClientesAdd} />
+            </ModalUsers>
+            <ModalUsers isOpen={isClientesEdit}>
+                <EditTableClientes closeEdit={closeClientesEdit}/>
             </ModalUsers>
 
             <ModalUsers isOpen={isDominios}>
-                <ModalDominios close={closeDominios}/>
+                <ModalDominios close={closeDominios} Add={openDominiosAdd} Edit={openDominiosEdit}/>
+            </ModalUsers>
+            <ModalUsers isOpen={isDominiosAdd} >
+                <AddDominios closeAgg = {closeDominiosAdd} />
+            </ModalUsers>
+            <ModalUsers isOpen={isDominiosEdit}>
+                <EditTableDominios closeEdit={closeDominiosEdit}/>
             </ModalUsers>
 
             <ModalUsers isOpen={isRedes}>
-                <ModalRedes close={closeRedes}/>
+                <ModalRedes close={closeRedes}  Add={openRedesAdd} Edit={openRedesEdit}/>
+            </ModalUsers>
+            <ModalUsers isOpen={isRedesAdd} >
+                <AddRedes closeAgg = {closeRedesAdd}/>
+            </ModalUsers>
+            <ModalUsers isOpen={isRedesEdit}>
+                <EditTableRedes closeEdit={closeRedesEdit}/>
             </ModalUsers>
 
             <ModalUsers isOpen={isPassword}>
-                <ModalPassword close={closePassword}/>
+                <ModalPassword close={closePassword} Add={openPasswordAdd} Edit={openPasswordEdit}/>
+            </ModalUsers>
+            <ModalUsers isOpen={isPasswordAdd} >
+                <AddPassword closeAgg = {closePasswordAdd}/>
+            </ModalUsers>
+            <ModalUsers isOpen={isPasswordEdit}>
+                <EditTablePassword closeEdit={closePasswordEdit}/>
             </ModalUsers>
 
             <ModalUsers isOpen={isAplicacion}>
-                <ModalApp close={closeAplicacion}/>
+                <ModalApp close={closeAplicacion} Add={openAplicacionAdd} Edit={openAplicacionEdit}/>
+            </ModalUsers>
+            <ModalUsers isOpen={isAplicacionAdd} >
+                <AddApp closeAgg = {closeAplicacionAdd}/>
+            </ModalUsers>
+            <ModalUsers isOpen={isAplicacionEdit}>
+                <EditTableApp closeEdit={closeAplicacionEdit}/>
             </ModalUsers>
             
             <ModalUsers isOpen={isDocumentos}>
-                <ModalDocumentos close={closeDocumentos}/>
+                <ModalDocumentos close={closeDocumentos} Add={openDocumentosAdd} Edit={openDocumentosEdit}/>
+            </ModalUsers>
+            <ModalUsers isOpen={isDocumentosAdd} >
+                <AddDocumentos closeAgg = {closeDocumentosAdd}/>
+            </ModalUsers>
+            <ModalUsers isOpen={isDocumentosEdit}>
+                <EditTableDocumentos closeEdit={closeDocumentosEdit}/>
             </ModalUsers>
             
             <ModalUsers isOpen={isInmuebles}>
-                <ModalInmuebles close={closeInmuebles}/>
+                <ModalInmuebles close={closeInmuebles} Add={openInmueblesAdd} Edit={openInmueblesEdit}/>
+            </ModalUsers>
+            <ModalUsers isOpen={isInmueblesAdd} >
+                <AddInmuebles closeAgg = {closeInmueblesAdd}/>
+            </ModalUsers>
+            <ModalUsers isOpen={isInmueblesEdit}>
+                <EditTableInmuebles closeEdit={closeInmueblesEdit}/>
             </ModalUsers>
 
 

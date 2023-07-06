@@ -1,6 +1,11 @@
-import { ContentTableFondos } from "./ContentTableFondos";
+/* eslint-disable @typescript-eslint/no-explicit-any */
 
-export const TableFondos = () => {
+import { ContentTableFondos } from "./ContentTableFondos";
+interface Props {
+  edit: any; 
+}
+
+export const TableFondos = ({ edit }:Props) => {
 
   return (
     
@@ -22,7 +27,7 @@ export const TableFondos = () => {
             <tbody className="container mx-auto border-t overflow-auto">
 
             
-                <ContentTableFondos Empresa="" Datos="" benef="María Vívas" Ubicacion="Libreta negra" />
+                <ContentTableFondos Empresa="" Datos="" benef="María Vívas" Ubicacion="Libreta negra" edit= {edit}/>
             </tbody>
 
           </table>

@@ -1,6 +1,10 @@
+/* eslint-disable @typescript-eslint/no-explicit-any */
 
 import { ContentTableApp } from "./ContentTableApp";
-export const TableApp = () => {
+interface Props {
+  edit: any; 
+}
+export const TableApp = ({ edit }:Props) => {
 
   return (
     
@@ -22,7 +26,7 @@ export const TableApp = () => {
             <tbody className="container mx-auto border-t overflow-auto">
 
             
-                <ContentTableApp Plataforma="" Datos=""  Ubicacion="Libreta negra" benef="María Vívas" />
+                <ContentTableApp Plataforma="" Datos=""  Ubicacion="Libreta negra" benef="María Vívas" edit= {edit}/>
             </tbody>
 
           </table>

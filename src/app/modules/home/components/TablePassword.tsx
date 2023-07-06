@@ -1,6 +1,10 @@
 
+/* eslint-disable @typescript-eslint/no-explicit-any */
 import { ContentTablePassword } from "./ContentTablePassword";
-export const TablePassword = () => {
+interface Props {
+  edit: any; 
+}
+export const TablePassword = ({ edit }:Props) => {
 
   return (
     
@@ -22,7 +26,7 @@ export const TablePassword = () => {
             <tbody className="container mx-auto border-t overflow-auto">
 
             
-                <ContentTablePassword Gestor="" Datos=""  Ubicacion="Libreta negra" benef="María Vívas" />
+                <ContentTablePassword Gestor="" Datos=""  Ubicacion="Libreta negra" benef="María Vívas" edit= {edit}/>
             </tbody>
 
           </table>
