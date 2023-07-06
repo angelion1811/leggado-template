@@ -35,7 +35,7 @@ export const Users = () => {
 
         <section className="p-5 rounded-none">
             
-            <div className="rounded-[5rem] min-h-[80vh] md:min-h-[85vh] drop-shadow-[0px_0px_10px_rgba(0,0,0,0.4)] bg-white ">
+            <div className="rounded-[5rem] min-h-[80vh] md:min-h-[80vh] drop-shadow-[0px_0px_10px_rgba(0,0,0,0.4)] bg-white ">
               <div className="mb-5 pt-5 flex flex-wrap  md:flex-nowrap justify-between">
                 <h1 className="ml-[5%] text-base xl:text-2xl font-bold text-main">Usuarios</h1>
                 
@@ -63,7 +63,7 @@ export const Users = () => {
                 </div>
               </div> 
 
-              <div className="h-[650px]">
+              <div className="h-[550px]">
                 <TableUsers cant = {cant} search='' edit={openModal2}/>
               </div>
             </div>
