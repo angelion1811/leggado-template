@@ -22,16 +22,16 @@ ChartJS.register(
     Filler
 );
 
-var beneficios = [0, 56, 20, 36, 80, 40, 70];
-var dias = ["Lunes", "Martes", "Miercoles", "Jueves", "Viernes", "Sabado", "Domingo"];
-var otraLineaData = [20, 25, 60, 65, 45, 10, 0]
-var midata = {
+const beneficios = [0, 56, 20, 36, 80, 40, 70];
+const dias = ["Lunes", "Martes", "Miercoles", "Jueves", "Viernes", "Sabado", "Domingo"];
+const otraLineaData = [20, 25, 60, 65, 45, 10, 0]
+const midata = {
     labels: dias,
     datasets: [ // Cada una de las líneas del gráfico
         {
             label: '',
             data: beneficios,
-            tension: 1,
+            tension: 0.5,
             fill : false,
             borderColor: 'rgba(37, 41, 88, 0.5)',
             backgroundColor: 'rgba(37, 41, 88, 0.5)',
@@ -53,7 +53,7 @@ var midata = {
     ],
 };
 
-var misoptions = {
+const misoptions = {
     scales : {
         y : {
             min : 0
@@ -65,7 +65,7 @@ var misoptions = {
 };
 
 export const LinesChart2 =() => {
-    return <Line data={midata} options={misoptions}/>
+    return <Line className='col col-12 justify-center min-h-[15rem]  md:min-h-[20rem]' data={midata} options={misoptions}/>
 }
 
 export default LinesChart2;

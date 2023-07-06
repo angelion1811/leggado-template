@@ -22,18 +22,17 @@ export const DonutChart =() => {
         labels: ["", "", ""],
         datasets:[{
             label:"Poll",
-            data:[ 3 , 6, 7 ],
+            data:[ 3 , 6, 7],
             backgroundColor: ["#4B9E65", "#312976", "#F1A300"],
-            borderColor: ["#4B9E65", "#312976", "#F1A300"],
         }]
         
     };
 
     const misoptions = {
-       
+    
     };
 
-    return <Doughnut data={midata} options={misoptions}/>
+    return <Doughnut className='col col-12 md:col-10 justify-center min-h-[15rem] max-h-[15rem]  md:max-h-[18rem] md:min-h-[18rem]' data={midata} options={misoptions}/>
 }
 
 export default DonutChart;

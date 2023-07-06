@@ -47,23 +47,24 @@ export const Dashboad = () => {
           </div>
         </section>
 
-        <div className="row min-h-[80vh] md:min-h-[40vh] mt-10 m-0 p-0 gap-[100%] md:gap-[3%] justify-center ">
-          <div className="col-10 xl:col-7 bg-white rounded-3xl drop-shadow-md"> 
-              <div  className="row">
-                <div className="col-10 p-2 pl-10">
+        <div className="row min-h-[80vw] md:min-h-[40vw] mt-10 m-0 p-0 gap-[100%] md:gap-[3%] justify-center">
+          <div className="col-10 xl:col-7 max-h-[26rem] overflow-scroll bg-white rounded-3xl drop-shadow-md "> 
+              <div  className="row justify-center">
+                <div className="col-10 p-2 pl-1">
                   <h1 className="text-base xl:text-[1.5vw]  font-bold font-sans text-main">Estadísticas de ganancias</h1>
                 </div>
-                <div className="col col-12 justify-center">
-                  <div className="row justify-center">
-                    <div className="col-3">
+                <div className="col col-11 min-h-[360px] justify-center">
+
+                  <div className="row min-w-[29rem] justify-evenly ">
+                    <div className="col-2">
                       <p>Esta Semana </p>
                       <p className="font-bold text-xl text-[rgba(37, 41, 88, 0.5)]">• 5,265</p>
                     </div>
-                    <div className="col-3">
+                    <div className="col-2">
                       <p>Semana Pasada </p>
                       <p className="font-bold text-xl text-[rgba(2, 51, 91, 0.5)]"> • 1,199</p>
                     </div>
-                    <div className="col-3">
+                    <div className="col-2">
                       <div className="row">
                         <div className="col-12 flex justify-center items-center ">
                           <div className="row h-[50%] md:h-[80%] m-0 p-0 justify-center ">
@@ -81,27 +82,28 @@ export const Dashboad = () => {
                       </div>
                     </div>
                   </div>
-                <div className="col col-12">
-                  <div className="row justify-center">
-                    <div className="col col-10 justify-center">
-                      <LinesChart2/>
+
+                  <div className="row min-w-[29rem] md: justify-center">
+                    <div className="col col-12">
+                      <div className="row justify-center">
+                        
+                          <LinesChart2/>
+                        
+                      </div>
                     </div>
                   </div>
-                </div>
               </div>
             </div>
             
           </div>
-          <div className="col-10 xl:col-4 mt-2 md:mt-5 xl:mt-0 bg-white rounded-3xl drop-shadow-md"> 
+          <div className="col-10 xl:col-4 max-h-[26rem]  mt-2 md:mt-5 xl:mt-0 bg-white rounded-3xl drop-shadow-md"> 
               <div  className="row">
                 <div className="col-10 p-2 pl-10">
                   <h1 className="text-base xl:text-[1.5vw]  font-bold font-sans text-main">DESCRIPCIÓN GENERAL</h1>
                 </div>
                 <div className="col col-12">
                   <div className="row justify-center">
-                    <div className="col col-10 justify-center">
                       <DonutChart/>
-                    </div>
 
                   </div>
                 </div>
@@ -146,12 +148,13 @@ export const Dashboad = () => {
                         </div>
 
                       </div>
-                     
+                    
                     </div>
                   </div>
                 </div>
               </div>
             </div>
+
           <div className="row mt-10 m-0 p-0 gap-[10%] justify-center">
             <div className="col-8 min-h-[8vh] bg-white rounded-3xl drop-shadow-md">
               <div className="row m-0 p-0 h-[100%]">
@@ -170,7 +173,7 @@ export const Dashboad = () => {
                 
                 <div className="invisible md:visible col-1">
                   <div className="row m-0 h-[100%] p-0 justify-center items-center">
-                    <div className="col-8 h-[73%] m-0 p-0 rounded-full bg-main flex justify-center items-center">
+                    <div className="col-8 h-[30%] lg:h-[45%] m-0 p-0 rounded-full bg-main flex justify-center items-center">
                         <Copy className="w-[50%] h-[50%] fill-white"/>
                     </div>
                   </div>
@@ -178,7 +181,7 @@ export const Dashboad = () => {
                   
                 <div className=" invisible md:visible col-1">
                   <div className="row m-0 h-[100%] p-0 justify-center items-center">
-                    <div className="col-8 h-[73%] m-0 p-0 rounded-full bg-main flex justify-center items-center">
+                    <div className="col-8 h-[30%] lg:h-[45%] m-0 p-0 rounded-full bg-main flex justify-center items-center">
                         <Share className="w-[50%] h-[50%] fill-white"/>
                     </div>
                   </div>
