@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-explicit-any */
 /* eslint-disable @typescript-eslint/ban-types */
 import { InfoPayments } from "../../../data/InfoPayments";
 import { ContentTablePayments } from "./ContentTablePayments";
@@ -6,10 +7,10 @@ import { SetStateAction, useState } from "react"
 interface prop {
   cant: string;
   search: string;
-  edit: Function;
+  delete: any;
 }
 
-export const TablePayments = ({cant, search, edit}: prop ) => {
+export const TablePayments = ({cant, search }: prop ) => {
   
   const [CurrentPage, setCurrenPage] = useState(1)
   const recordsPerPage = parseInt(cant);
@@ -25,7 +26,7 @@ export const TablePayments = ({cant, search, edit}: prop ) => {
     <section className="m-0 px-3 h-full">
         
         <div className="relative h-[90%] ">
-          <div className="max-h-[310px] overflow-auto">
+          <div className="min-h-[500px] overflow-auto">
             <table className="mt-8 md:w-full h-auto table-fixed">
               
               <thead>
@@ -44,7 +45,7 @@ export const TablePayments = ({cant, search, edit}: prop ) => {
               <tbody className="container mx-auto border-t">
 
                 {records.filter(info=> info.Name.toLocaleLowerCase().includes(search)).map( elem => (
-                  <ContentTablePayments ID={elem.ID} Name={elem.Name} Date={elem.Date} Hours={elem.Hours} Method={elem.Method} invoice={elem.invoice} edit={edit} />
+                  <ContentTablePayments ID={elem.ID} Name={elem.Name} Date={elem.Date} Hours={elem.Hours} Method={elem.Method} invoice={elem.invoice} delete="" />
                 ))
                 }
               </tbody>
