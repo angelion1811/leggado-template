@@ -1,8 +1,10 @@
 import { TableUsers } from "./TableUsers";
 import {useState} from "react"
 import { ModalUsers } from "./modalUsers";
-import { AddUsers } from "./AddUsers";
-import { EditTableUsers } from "./EditTableUsers"; 
+//import { AddUsers } from "./AddUsers";
+//import { EditTableUsers } from "./EditTableUsers"; 
+import { AddUsersNew } from "./AddUsersNew";
+import { EditTableUsersNew } from "./EditTableUsersNew";
 
 export const Users = () => {
   
@@ -23,13 +25,13 @@ export const Users = () => {
     <>
       <ModalUsers isOpen={isOpen}>
 
-        <AddUsers closeAgg = {closeModal} />
+        <AddUsersNew closeAgg = {closeModal} />
 
       </ModalUsers>
 
       <ModalUsers isOpen={isOpen2}>
 
-        <EditTableUsers closeEdit={closeModal2}/>
+        <EditTableUsersNew closeEdit={closeModal2}/>
 
       </ModalUsers>
 
@@ -63,7 +65,7 @@ export const Users = () => {
                 </div>
               </div> 
 
-              <div className="h-[550px]">
+              <div className="h-[68vh]">
                 <TableUsers cant = {cant} search='' edit={openModal2}/>
               </div>
             </div>

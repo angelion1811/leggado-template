@@ -59,7 +59,7 @@ export const Affiliates = () => {
               </div>
             </div> 
 
-            <div className="h-[550px]">
+            <div className="h-[68vh]">
               <TableAffiliates cant = {cant} search="" edit={openModal2} />
             </div>
           </div>

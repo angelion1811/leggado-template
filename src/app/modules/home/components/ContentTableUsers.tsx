@@ -26,7 +26,7 @@ export const ContentTableUsers = ({ID, Name, Register, Email, Subscription, Affi
       <td className="px-2 h-[2.2rem] text-xs lg:text-sm text-center">{Sub}</td>
       <td className="px-2 h-[2.2rem] text-xs lg:text-sm text-center">{aff}</td>
       <td className="px-2 h-[2.2rem] text-xs lg:text-sm text-center text-white w-[10%] h-px">
-        <h1 className="bg-main rounded-md px-0.1 my-1 lg:px-5 lg:py-0.1">{faith_life}</h1>
+        <button className="bg-main rounded-md px-0.1 my-1 lg:px-5 lg:py-0.1">{faith_life}</button>
       </td>
       <td className="px-2 h-[5] text-xs lg:text-sm text-center text-white w-[10%] h-px">
         <button className="bg-main rounded-md px-0.1 lg:px-5 lg:py-0.1"
