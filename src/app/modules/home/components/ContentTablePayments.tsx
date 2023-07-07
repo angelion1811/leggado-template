@@ -17,11 +17,11 @@ export const ContentTablePayments = ({ID, Name, Date, Hours, Method, invoice, }:
   return (
     
     <tr className="border-t border-main">
-      <td className="px-2 h-[2rem] text-xs lg:text-sm text-center">{ID}</td>
-      <td className="px-2 h-[2rem] text-xs lg:text-sm text-center">{Name}</td>
-      <td className="px-2 h-[2rem] text-xs lg:text-sm text-center">{Date}</td>
-      <td className="px-2 h-[2rem] text-xs lg:text-sm text-center">{Hours}</td>
-      <td className="px-2 h-[2rem] text-xs lg:text-sm text-center">{Method}</td>
+      <td className="px-2 h-[2.2rem] text-xs lg:text-sm text-center">{ID}</td>
+      <td className="px-2 h-[2.2rem] text-xs lg:text-sm text-center">{Name}</td>
+      <td className="px-2 h-[2.2rem] text-xs lg:text-sm text-center">{Date}</td>
+      <td className="px-2 h-[2.2rem] text-xs lg:text-sm text-center">{Hours}</td>
+      <td className="px-2 h-[2.2rem] text-xs lg:text-sm text-center">{Method}</td>
       <td className="px-2 h-[2rem] text-xs lg:text-sm text-center text-white w-[10%] h-px">
         { invoice === true 
           ? <button className="bg-main rounded-md px-0.1 lg:px-5 lg:py-0.1">Factura</button>

@@ -23,7 +23,7 @@ export const TableSuggestions = ({cant, search}: prop ) => {
     <section className="m-0 px-3 h-full">
         
         <div className="relative h-[90%]">
-          <div className="max-h-[310px] overflow-auto">
+          <div className="max-h-[500px] overflow-auto">
             <table className="mt-8 w-[40rem] md:w-full h-auto table-fixed ">
               
               <thead>
