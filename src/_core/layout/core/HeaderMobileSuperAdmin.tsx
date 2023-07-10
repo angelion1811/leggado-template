@@ -11,10 +11,10 @@ export const HeaderMobileSuperAdmin = () => {
   return (
     <div className="mobile-menu border-gray-600 md:hidden">
       <div className="mobile-menu-bar">
-        <Link to="" className="flex mr-auto">
+        <Link to="" className="flex mr-auto pl-1 pt-4">
           <img alt="" className="w-36" src={Logo} />
         </Link>
-        <a href="javascript:;" onClick={() => setCollapsed((prev) => !prev)}>
+        <a className="pr-3 pt-4" href="javascript:;" onClick={() => setCollapsed((prev) => !prev)}>
           <svg
             xmlns="http://www.w3.org/2000/svg"
             width={24}
@@ -42,7 +42,7 @@ export const HeaderMobileSuperAdmin = () => {
               click={() => setCollapsed(true)}
             />
           ))}
-          <li className="max-w-7xl w-full mx-auto">
+          <li className="max-w-7xl w-full mx-auto ">
             <Link
               to="/salir"
               className="px-5 sm:px-10 h-12 flex items-center text-white no-underline bg-transparent text-2xl"
