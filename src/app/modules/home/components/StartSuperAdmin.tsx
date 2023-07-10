@@ -3,13 +3,13 @@ import { StartCardInfoSuperaAdmin } from "../../../data/StartCardInfoSuperAdmin"
 import { StartCardSuperAdmin } from "./StartCardSuperAdmin";
 
 export const StartSuperAdmin = () => {
-  
+   
   return (
     
     
     <section className="colum h-[100%]">
       <div className=" h-[5%]">
-        <h1 className="text-2xl py-0 md:pb-2 lg:text-[1.5vw] text-main font-sans font-bold" >Estadistica</h1>
+        <h1 className="pl-7 text-2xl py-0 md:pb-2 lg:text-[1.5vw] text-main font-sans font-bold" >ESTADISTICA</h1>
       </div>
       <div className="row m-0 p-2 pb-0 justify-around">
         {StartCardInfoSuperaAdmin.first.map((elem, index) => (

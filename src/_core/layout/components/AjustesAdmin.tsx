@@ -7,7 +7,7 @@ export const AjustesAdmin = () => {
   const [show, setShow] = useState(false)
   const Icon = ajustes
   return (
-    <>
+    <li>
       <Link to="/dashboard/admin/settings" className="mt-4 pl-2 flex justify-center relative dropdown">
           <svg className="box-container w-5 h-5 mr-3">
             <Icon/>
@@ -38,6 +38,6 @@ export const AjustesAdmin = () => {
         className={`${show ? 'block opacity-0' : 'hidden'} fixed w-screen h-screen z-[19] opacity-0 bottom-0 top-0 right-0 left-0 bg-black bg-opacity-40`}
         onClick={() => setShow(false)}
       />
-    </>
+    </li>
   )
 }

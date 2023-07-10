@@ -11,10 +11,10 @@ export const HeaderMobileAdmin = () => {
   return (
     <div className="mobile-menu border-gray-600 md:hidden">
       <div className="mobile-menu-bar">
-        <Link to="" className="flex mr-auto">
+        <Link to="" className="flex mr-auto pl-1 pt-4">
           <img alt="" className="w-36" src={Logo} />
         </Link>
-        <a href="javascript:;" onClick={() => setCollapsed((prev) => !prev)}>
+        <a className="pr-3 pt-4" href="javascript:;" onClick={() => setCollapsed((prev) => !prev)}>
           <svg
             xmlns="http://www.w3.org/2000/svg"
             width={24}

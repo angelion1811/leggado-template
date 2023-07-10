@@ -5,10 +5,12 @@ import { MenuNavbarAdmin } from "../components/MenuNavbarAdmin";
 import { AjustesAdmin } from "../components/AjustesAdmin";
 
 export const SidebarAdmin = () => {
+  
   return (
     <>
       <ul className="pt-5">
         {sidebarDataAdmin.map((elem) => (
+          
           <MenuNavbarAdmin key={elem.id} item={elem}/>
         ))}
 

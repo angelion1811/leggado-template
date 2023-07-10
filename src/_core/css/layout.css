@@ -227,6 +227,18 @@
   border-radius: 9999px;
 }
 
+.side-nav .side-menu2 {
+  height: 40px;
+  display: flex;
+  align-items: center;
+  padding-left: 1.25rem;
+  --text-opacity: 1;
+  color: #fff;
+  color: rgba(255, 255, 255, var(--text-opacity));
+  margin-bottom: 0.25rem;
+  position: relative;
+}
+
 .side-nav .side-menu .side-menu__title {
   width: 100%;
   margin-left: 0.75rem;

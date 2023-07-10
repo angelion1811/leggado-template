@@ -8,7 +8,7 @@ export const EditFavicon = ({ close }:Props) => {
 
   return (
     <div className="box-content mx-auto md:ml-[21%]  w-[77%] h-[37rem]">
-      <div className="box-container relative mx-auto top-[15%] w-[100%] md:w-[90%] h-[74%] bg-white rounded-xl ">
+      <div className="box-container relative mx-auto top-[15%] w-[100%] md:w-[40%] h-[74%] bg-white rounded-xl ">
 
           <div className="row m-0 p-0">
             <h1 className="col-11 text-main text-center text-xl md:text-[2rem] font-bold">Cambiar Favicon</h1>
