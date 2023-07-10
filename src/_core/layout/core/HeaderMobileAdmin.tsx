@@ -9,7 +9,7 @@ import { MenuNavbarMobileAdmin } from "../components/MenuNavbarMobileAdmin";
 export const HeaderMobileAdmin = () => {
   const [collapsed, setCollapsed] = useState(true);
   return (
-    <div className="mobile-menu border-gray-600 md:hidden">
+    <div className="mobile-menu border-gray-600 md:hidden bg-main">
       <div className="mobile-menu-bar">
         <Link to="" className="flex mr-auto pl-1 pt-4">
           <img alt="" className="w-36" src={Logo} />
