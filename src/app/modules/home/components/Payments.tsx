@@ -50,7 +50,7 @@ function closeModal2() {setOpen2(false)}*/}
                   <option>10</option>
                 </select>
               </div>
-              <div className="flex">
+              <div className=" pt-5 md:pt-0 flex ">
                 <label className="text-main text-base">Buscar: </label>
                 <input id="search" type="search" className="ml-2 border border-slate-300 rounded-lg outline-none" 
                 onChange={(e) => setquery(e.target.value)}

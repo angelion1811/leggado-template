@@ -18,7 +18,7 @@ export const Settings = () => {
     const Icon4 = Favicon;
     const Icon5 = pago;
     const routes = window.location.pathname;
-    const urlSetting = routes.indexOf("super") >= 0? `/dashboard/superadmin`:`/dashboard/admin`
+    const urlSetting = routes.indexOf("super") >= 0? `/dashboard/superadmin/start`:`/dashboard/admin/start`
 
     const [isOpen, setOpen] = useState(false);
     function openModal() {setOpen(true)}

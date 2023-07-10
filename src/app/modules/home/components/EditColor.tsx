@@ -10,12 +10,12 @@ export const EditColor = ({ close }:Props) => {
   const Icon = colors
 
   return (
-    <div className="box-content mx-auto w-[90%] h-[30rem]">
-      <div className="box-container relative mx-auto top-[15%] w-[100%] md:w-[40%] h-[100%] bg-white rounded-xl ">
+    <div className="box-content mx-auto relative w-[100%] h-[50rem]">
+      <div className="box-container relative md:absolute mx-auto top-[25%] right-[0] md:top-[20%] md:left-[0] w-[20rem] md:w-[35rem] h-[65%] md:h-[70%] bg-white rounded-[3rem]">
 
           <div className="row m-0 p-0">
-            <h1 className="col-11 text-main pl-5 pt-2 text-xl md:text-[2rem] font-bold text-center">Cambiar Color</h1>
-            <button onClick={() => close()} className="col-1 text-main text-xl">x</button>
+            <h1 className="col-10 text-main pl-5 pt-2 text-xl md:text-[2rem] font-bold text-center">Cambiar Color</h1>
+            <button onClick={() => close()} className="col-2 text-main text-xl">x</button>
           </div>
 
           <form className="row m-0 p-0 h-[92%]">

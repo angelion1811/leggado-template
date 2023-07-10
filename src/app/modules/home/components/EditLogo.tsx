@@ -7,12 +7,12 @@ interface Props {
 export const EditLogo = ({ close }:Props) => {
 
   return (
-    <div className="box-content mx-auto md:ml-[21%]  w-[77%] h-[37rem]">
-      <div className="box-container relative mx-auto top-[15%] w-[100%] md:w-[40%] h-[74%] bg-white rounded-xl ">
+    <div className="box-content mx-auto relative w-[100%] h-[50rem]">
+      <div className="box-container relative md:absolute mx-auto top-[25%] right-[0] md:top-[20%] md:left-[0] w-[16rem] md:w-[30rem] h-[65%] md:h-[50%] bg-white rounded-[3rem]">
 
           <div className="row m-0 p-0">
-            <h1 className="col-11 text-main text-center text-xl md:text-[2rem] font-bold">Cambiar Logo</h1>
-            <button onClick={() => close()} className="col-1 text-main text-xl">x</button>
+            <h1 className="col-10 pl-16 text-main text-center text-xl md:text-[2rem] font-bold">Cambiar Logo</h1>
+            <button onClick={() => close()} className="col-2 text-main text-xl">x</button>
           </div>
 
           <div className="row m-0 p-0 h-full">

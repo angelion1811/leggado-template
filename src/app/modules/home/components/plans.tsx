@@ -10,7 +10,7 @@ interface Props {
 export const CardPlans = ({title, content, button}:Props) => {
   const cardClasse=[
     `h-[100vh] lg:h-[70vh]  xl:h-[70vh] m-0 p-0 col-10 md:col-6 lg:col-4 xl:col-3`,
-    `row m-0 p-0 h-[90%] w-[100%] sm:rounded-[1rem] md:rounded-[2rem] lg:rounded-[2rem] xl:rounded-[3rem] shadow-[0_5px_30px_rgb(0,0,0,0.5)]`,
+    `row m-0 p-0 h-[90%] w-[100%] rounded-[3rem] shadow-[0_5px_30px_rgb(0,0,0,0.5)]`,
     `row m-0 p-0 h-[10%] w-[100%] justify-center items-center`,
   ]
   return (
@@ -65,7 +65,7 @@ export const Plans = () => {
                   }
                   content={
                     <>
-                      <div className="row h-[20%] m-0 p-0  justify-center ">
+                      <div className="row h-[10%] md:h-[15%] m-0 p-0  justify-center ">
                         <div className="col-10  ">
 
                           <div className="row h-[100%] m-0 p-0 justify-center items-center">
@@ -77,12 +77,12 @@ export const Plans = () => {
                         </div>
                       </div>
 
-                      <div className="row h-[57%] m-0 p-0  justify-center">
+                      <div className="row h-[68%] md:h-[62%] m-0 p-0  justify-center">
                         <div className="col-10 ">
                         
                         <div className="row h-[100%] m-0 p-0 justify-center items-center">
                           <div className="col-12 h-[95%]">
-                            <p className="text-main text-center text-[1.1rem] xl:text-[1.03rem] text-center leading-[3.3rem] md:leading-[3.3rem] lg:leading-loose">
+                            <p className="text-main text-center text-[1.1rem] xl:text-[1.03rem] text-center leading-[7vh] md:leading-[6.5vh] lg:leading-[3.8vh]">
                               Inventario actualizado <br/> 
                               Comunicación personal <br/>
                               Abogados especialistas en sucesiones. <br/>
@@ -136,7 +136,7 @@ export const Plans = () => {
                     
                     content={
                       <>
-                        <div className="row h-[20%] m-0 p-0  justify-center ">
+                        <div className="row h-[10%] md:h-[15%] m-0 p-0  justify-center ">
                           <div className="col-12  ">
 
                             <div className="row h-[100%] m-0 p-0 justify-center items-center">
@@ -148,12 +148,12 @@ export const Plans = () => {
                           </div>
                         </div>
 
-                        <div className="row h-[57%] m-0 p-0  justify-center">
+                        <div className="row h-[68%] md:h-[62%] m-0 p-0  justify-center">
                           <div className="col-10 ">
                             
                             <div className="row h-[100%] m-0 p-0 justify-center items-center">
                               <div className="col-12 h-[95%]">
-                                <p className="text-main text-center text-[1.1rem] xl:text-[1.03rem] text-center leading-loose">
+                                <p className="text-main text-center text-[1.1rem] xl:text-[1.03rem] text-center leading-[7vh] md:leading-[6.5vh] lg:leading-[3.8vh]">
                                   Inventario actualizado <br/> 
                                   Comunicación personal <br/>
                                   Abogados especialistas en sucesiones. <br/>
@@ -206,7 +206,7 @@ export const Plans = () => {
 
                   content={
                     <>
-                      <div className="row h-[20%] m-0 p-0  justify-center ">
+                      <div className="row h-[10%] md:h-[15%] m-0 p-0  justify-center ">
                         <div className="col-10  ">
 
                           <div className="row h-[100%] m-0 p-0 justify-center items-center">
@@ -218,12 +218,12 @@ export const Plans = () => {
                         </div>
                       </div>
 
-                      <div className="row h-[57%] m-0 p-0  justify-center">
+                      <div className="row h-[68%] md:h-[62%] m-0 p-0  justify-center">
                         <div className="col-10 ">
                           
                           <div className="row h-[100%] m-0 p-0 justify-center items-center">
                             <div className="col-12 h-[95%]">
-                              <p className="text-main text-center text-[1.1rem] xl:text-[1.03rem] text-center leading-loose">
+                              <p className="text-main text-center text-[1.1rem] xl:text-[1.03rem] text-center leading-[7vh] md:leading-[6.5vh] lg:leading-[3.8vh]">
                                 Inventario actualizado <br/> 
                                 Comunicación personal <br/>
                                 Abogados especialistas en sucesiones. <br/>
