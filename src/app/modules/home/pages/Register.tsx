@@ -3,8 +3,11 @@ import { useNavigate  } from "react-router-dom";
 import { RegisterSection } from "../components/sectionsLandingPage/RegisterSection";
 import { InfoTableRegister } from "../../../data/infoTabeRegister";
 import { TableRegister } from "../components/tablaRegister";
+import { useTranslation } from "react-i18next";
 
 export const Register = () => { 
+  const {t} = useTranslation("Register")
+  
   const navigate = useNavigate();
   const goToIndex = () =>{
     navigate("/");
@@ -25,14 +28,14 @@ export const Register = () => {
 
         <div className="row px-3 justify-center ">
           <div className="col-10 xl:col-5">
-            <h1 className="text-[7vw] md:text-[1.7vw] text-center font-bold text-main">Preguntas frecuentes</h1>
+            <h1 className="text-[7vw] md:text-[1.7vw] text-center font-bold text-main">{t('questions')}</h1>
           </div>
         </div>
 
         <div className="row mt-4 px-3 justify-center">
           <div className="col-10 xl:col-8 mb-10 ">
             { InfoTableRegister.map(elem => (
-              <TableRegister title = {elem.title} details = {elem.details}/>
+              <TableRegister title = {t(elem.title)} details = {t(elem.details)}/>
             ))}
           </div>
         </div>

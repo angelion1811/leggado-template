@@ -1,11 +1,14 @@
 import { FaStar } from "react-icons/fa";
 import { Carousel } from "../../../data/carousel";
+import { useTranslation } from "react-i18next";
 
 interface Props {
   item: Carousel;
   selected: boolean;
 }
 export const CarouselCard = ({ item, selected }: Props) => {
+  const {t} = useTranslation("Carousel");
+
   const { note, url, user } = item;
   return (
     <div
@@ -23,9 +26,9 @@ export const CarouselCard = ({ item, selected }: Props) => {
           <FaStar class="fill-yellow-500 ml-2" />
           <FaStar class="fill-yellow-500 ml-2" />
         </div>
-        <h2 className={`flex mb-4 ${selected ? "text-xl lg:text-3xl" : "text-2xl"} text-left font-bold`}>{user}</h2>
+        <h2 className={`flex mb-4 ${selected ? "text-xl lg:text-3xl" : "text-2xl"} text-left font-bold`}>{t(user)}</h2>
         <p className={`max-w-[650px] opacity-80 text-gray-700 text-justify ${selected ? "text-xl lg:text-3xl" : "text-2xl"}`}>
-          {note}
+          {t(note)}
         </p>
       </div>
     </div>

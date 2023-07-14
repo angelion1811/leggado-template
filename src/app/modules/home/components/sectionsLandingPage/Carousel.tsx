@@ -4,7 +4,10 @@ import { Carousel } from "react-responsive-carousel";
 import { useState } from "react";
 import { CarouselData } from "../../../../data/carousel";
 import { CarouselCard } from "../CarouselCard";
+import { useTranslation } from "react-i18next";
+
 export const SectionCarousel = () => {
+  const {t} = useTranslation("Carousel")
   const [selected, setSelected] = useState(0);
   return (
     <section className="py-28 block bg-white">
@@ -16,8 +19,8 @@ export const SectionCarousel = () => {
                 title="Otros clientes (aún vivos) que ya"
                 secondary
               />
-              <TitleSection title="disfrutan de los beneficios de" secondary />
-              <TitleSection title="Leggado.Digital" secondary />
+              <TitleSection title={t("title1/1")} secondary />
+              <TitleSection title={t("title1/2")} secondary />
             </div>
           </div>
         </div>
