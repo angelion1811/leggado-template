@@ -43,7 +43,7 @@ export const SectionInformativeVideo = () => {
                 className={`${isPlaying ? 'opacity-100' : 'opacity-0'}`}
               >
                 <source
-                  src="http://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+                  src="https://youtu.be/JVWzD5lzras"
                   type="video/mp4"
                 />
               </video>
