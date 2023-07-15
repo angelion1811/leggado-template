@@ -3,6 +3,7 @@ import { FaPause, FaPlay } from "react-icons/fa";
 import { TitleSection } from "../TitleSection";
 import { useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
+import FileVideo from "../../../../../assets/media/leggado_Video.mp4"
 
 export const SectionInformativeVideo = () => {
   const [isPlaying, setIsPlaying] = useState(false);
@@ -35,6 +36,7 @@ export const SectionInformativeVideo = () => {
               <span className={`${isPlaying ? 'opacity-0' : 'opacity-100'} hover:opacity-100 transition-all duration-300 text-white text-8xl cursor-pointer z-20 absolute`} onClick={togglePlay}>
                 {isPlaying ? <FaPause /> : <FaPlay />}
               </span>
+              
               <video
                 ref={videoRef}
                 width="100%"
@@ -42,10 +44,7 @@ export const SectionInformativeVideo = () => {
                 controls
                 className={`${isPlaying ? 'opacity-100' : 'opacity-0'}`}
               >
-                <source
-                  src="https://youtu.be/JVWzD5lzras"
-                  type="video/mp4"
-                />
+                <source src={FileVideo} type="video/mp4"/>
               </video>
               <div className="absolute"></div>
             </div>
