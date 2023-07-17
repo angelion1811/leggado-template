@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import { TitleSection } from "../TitleSection";
 import { useTranslation } from "react-i18next";
-import ImgHome from "../../../../../assets/media/images/img-obstinado.jpg"
+import ImgHome from "../../../../../assets/media/images/legg-01.webp"
 export const SectionHome = () => {
 
   const {t} = useTranslation("Home")
@@ -17,8 +17,12 @@ export const SectionHome = () => {
                 <p className="mt-[25px] leading-9 text-main">
                   {t("paragraph")} 
                 </p>
-                <Link to="" className="mt-9 bg-external text-white py-2 px-7 font-medium rounded-r-full rounded-bl-full
-                transition-all duration-300 inline-block no-underline cursor-pointer text-4xl">{t("Let us begin")}</Link>
+                <Link to="" className="ml-16 mt-9 bg-external text-white py-2 px-7 font-medium rounded-r-full rounded-bl-full
+                transition-all duration-300 inline-block no-underline cursor-pointer text-4xl">{t("Free Trial")}</Link>
+                
+                <p className=" w-[70%] mt-[30px] text-main text-center text-sm italic">
+                  {t("paragraph2")} 
+                </p>
               </div>
             </div>
             <div className="col lg:col-6">

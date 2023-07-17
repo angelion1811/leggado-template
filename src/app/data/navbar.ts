@@ -14,14 +14,4 @@ export const NavarData = [
     url: "",
     id: 30,
   },
-  {
-    title: "title4",
-    url: "",
-    id: 40,
-  },
-  {
-    title: "title5",
-    url: "",
-    id: 50,
-  },
 ];

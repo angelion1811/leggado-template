@@ -1,12 +1,12 @@
 //import { HeaderLandingPage } from "../components/HeaderLandingPage";
 import { HeaderLandingPageNew } from "../components/HeaderLandingPageNew";
 import { SectionAboutDetails } from "../components/sectionsLandingPage/AboutDetails";
-import { SectionAffiliate } from "../components/sectionsLandingPage/Affiliate";
+//import { SectionAffiliate } from "../components/sectionsLandingPage/Affiliate";
 import { SectionCarousel } from "../components/sectionsLandingPage/Carousel";
 import { SectionContacUs } from "../components/sectionsLandingPage/ContacUs";
 import { SectionFeatures } from "../components/sectionsLandingPage/Features";
 import { SectionFooter } from "../components/sectionsLandingPage/Footer";
-import { SectionFreeTrials } from "../components/sectionsLandingPage/FreeTrials";
+//import { SectionFreeTrials } from "../components/sectionsLandingPage/FreeTrials";
 import { SectionFrequentQuestions } from "../components/sectionsLandingPage/FrequentQuestions";
 import { SectionHome } from "../components/sectionsLandingPage/Home";
 import { SectionInformative } from "../components/sectionsLandingPage/Informative";
@@ -21,7 +21,7 @@ export const LandingPage = () => {
       <HeaderLandingPageNew />
       <main className="overflow-x-hidden">
         <SectionHome />
-        <SectionFreeTrials />
+        {/*<SectionFreeTrials />*/}
         <SectionInformative />
         <SectionInformativeTwo />
         <SectionFeatures />
@@ -31,7 +31,7 @@ export const LandingPage = () => {
         <InformativeThree />
         <SectionPricing />
         <SectionFrequentQuestions />
-        <SectionAffiliate />
+        {/*<SectionAffiliate />*/}
         <SectionContacUs />
         <SectionFooter />
       </main>

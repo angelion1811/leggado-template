@@ -1,4 +1,5 @@
-import { ContacUsForm } from "../ContacUsForm"
+//import { ContacUsForm } from "../ContacUsForm"
+import { ContacUsFormNew } from "../ContacUsFormNew"
 import { ContacUsInfo } from "../ContacUsInfo"
 
 export const SectionContacUs = () => {
@@ -8,7 +9,7 @@ export const SectionContacUs = () => {
         <div className="row justify-center mb-12">
           <div className="col lg:col-12">
             <div className="bg-white overflow-hidden rounded-3xl flex flex-wrap">
-              <ContacUsForm />
+              <ContacUsFormNew />
               <ContacUsInfo />
             </div>
           </div>

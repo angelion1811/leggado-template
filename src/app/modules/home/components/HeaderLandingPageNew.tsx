@@ -32,7 +32,7 @@ export const HeaderLandingPageNew = () => {
               </ul>
               <div>
                 <Link to='/register' className="ml-[30px] py-[9px] px-[29px] bg-transparent font-semibold rounded-full
-                transition-all duration-300 text-base cursor-pointer overflow-visible border border-gray-800 text-gray-800 opacity-80">{t("check in")}</Link>
+                transition-all duration-300 text-lg cursor-pointer overflow-visible border border-gray-800 text-gray-800 opacity-80 inline-block">{t("check in")}</Link>
               </div>
             </div>
             <button className='relative inline-block py-5 px-[25px] text-2xl lg:hidden text-gray-800 outline-none'
