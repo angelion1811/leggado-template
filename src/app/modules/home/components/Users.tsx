@@ -5,6 +5,7 @@ import { ModalUsers } from "./modalUsers";
 //import { EditTableUsers } from "./EditTableUsers"; 
 import { AddUsersNew } from "./AddUsersNew";
 import { EditTableUsersNew } from "./EditTableUsersNew";
+import { AddUsers } from "./AddUsers";
 
 export const Users = () => {
   
@@ -42,7 +43,7 @@ export const Users = () => {
                 <h1 className="ml-[5%] text-base xl:text-2xl font-bold text-main">Usuarios</h1>
                 
                 <div className="w-full flex justify-around md:justify-end gap-1">
-                  <button className="w-36 md:w-52 md:mr-1 bg-main rounded-md text-white text-sm md:text-lg">Ver fe de vida caducada</button>
+                  <button className="w-36 md:w-52 md:mr-1 bg-red-700 rounded-md text-white text-sm md:text-lg">Ver fe de vida caducada</button>
                   <button className="w-16 md:w-20 md:mr-[7%] bg-main rounded-md text-white text-sm md:text-lg"
                   onClick={()=>openModal()}>Añadir +</button>
                 </div>

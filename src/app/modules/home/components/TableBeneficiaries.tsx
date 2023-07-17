@@ -24,8 +24,8 @@ export const TableBeneficiaries = ({ name, relation, phone, typeOfAccess, Email,
       <td className="py-1 my-1 text-sm xl:text-lg text-center">{typeOfAccess}</td>
       <td className="py-1 my-1 text-sm xl:text-lg text-center">{Email}</td>
       <td className="py-1 my-1 text-sm xl:text-lg text-center">
-        <div className="row">
-          <div className="col col-8">
+        <div className="row justify-center gap-4">
+          <div className="col col-6">
             { !showPassword?
             <span>
               ********
@@ -36,16 +36,16 @@ export const TableBeneficiaries = ({ name, relation, phone, typeOfAccess, Email,
             </span>
             }
           </div>
-          <div className="col col-2">
-            <button onClick={()=>setShowPassword(!showPassword)} className="px-1 bg-main rounded-lg text-white" >
+          <div className="col col-2 flex justify-center">
+            <button onClick={()=>setShowPassword(!showPassword)} className="bg-main rounded-md text-white px-1 lg:px-5 lg:py-0.1" >
               Ver
             </button>
           </div>
 
         </div>
       </td>
-      <td className="py-1 my-1 text-sm xl:text-lg text-center text-white w-[10%] h-px">
-            <button className="bg-main rounded-md px-0.1 lg:px-5 lg:py-0.1"
+      <td className="text-sm xl:text-lg text-center text-center text-white ">
+            <button className="bg-main rounded-md px-1 lg:px-5 lg:py-0.1"
             onClick={() => edit()}>Editar</button>
       </td>
     </tr>

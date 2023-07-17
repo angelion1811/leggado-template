@@ -7,7 +7,7 @@ export const AddUsersNew = ({ closeAgg }:Props) => {
   
   return (
     <div className="box-content mx-auto md:ml-[21%]  w-[77%] h-[48rem]">
-      <div className="box-container relative mx-auto top-[3%] w-[100%] md:w-[40%] h-[100%] bg-white rounded-[2rem] ">
+      <div className="box-container relative mx-auto w-[100%] md:w-[40%] h-[120vh] bg-white rounded-[2rem] ">
         
         <div className="flex w-full">
           <h1 className="w-[90%] pl-[38%] md:pl-[42%] text-main text-xl font-bold">Añadir</h1>
@@ -15,7 +15,7 @@ export const AddUsersNew = ({ closeAgg }:Props) => {
         </div>
         
         <form className="ml-5 mr-0.5">
-          <div className="h-[42rem] grid gap-1 overflow-auto" >
+          <div className="grid gap-1" >
           <label htmlFor="name" className="mt-2 font-bold text-main text-xl">Nombre y Apellido</label>          
           <input type="text" id="name" className="shadow-xl border border-gray-400 rounded-md w-[60%] md:w-[45%] outline-none"/>
 
@@ -73,7 +73,7 @@ export const AddUsersNew = ({ closeAgg }:Props) => {
           </select>
           </div>
 
-          <div className="relative top-7 left-[35%] md:left-[40%] text-center w-[30%] md:w-[25%] h-[100%] bg-main rounded-md">
+          <div className="relative top-7 left-[35%] md:left-[40%] text-center md:text-lg w-[30%] md:w-[25%] h-[100%] bg-main rounded-md">
             <input className="text-white cursor-pointer" type="submit" value="Agregar" />
           </div>
         </form>

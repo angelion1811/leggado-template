@@ -19,5 +19,9 @@ export const InfoTableRegister :InfoTableRegister[] = [
     title: "title3", 
     details: "details3",
   },
+  {
+    title: "title4", 
+    details: "details4",
+  },
 
 ];

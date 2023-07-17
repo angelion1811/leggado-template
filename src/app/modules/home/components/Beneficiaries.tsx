@@ -64,8 +64,8 @@ export const Beneficiaries = () => {
 
           <div className="relative bottom-0 w-full h-24">
             
-            <button className="box-border h-14 w-14 absolute inset-y-5 right-20 rounded-full bg-main text-white text-xl"
-            onClick={()=>openModal()}>+</button>
+            <button className="box-border h-9 w-[10.5rem] absolute inset-y-5 right-[2rem] md:right-20 rounded-md bg-main text-white text-lg"
+            onClick={()=>openModal()}>Añadir Beneficiario</button>
 
           </div>
 

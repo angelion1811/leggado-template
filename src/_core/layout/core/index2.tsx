@@ -6,7 +6,7 @@ import { NavbarAdmin } from "./NavbarAdmin";
 import { TopNavbarAdmin } from "./TopNavbarAdmin";
 import { HeaderMobileAdmin } from "./HeaderMobileAdmin";
 
-export const LayoutAdmin = ({ children }: Props) => {
+export const  LayoutAdmin = ({ children }: Props) => {
   useEffect(() => {
     const html = document.querySelector("html");
     html?.classList.add("main");

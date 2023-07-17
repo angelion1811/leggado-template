@@ -7,7 +7,7 @@ export const AddPayments = ({ closeAgg }:Props) => {
   
   return (
     <div className="box-content mx-auto md:ml-[21%]  w-[77%] h-[37rem]">
-      <div className="box-container relative mx-auto top-[15%] w-[100%] md:w-[40%] h-[74%] bg-white rounded-xl ">
+      <div className="box-container relative mx-auto top-[15%] w-[100%] md:w-[40%] h-[74%] bg-white rounded-[3rem]">
         
         <div className="flex w-full">
           <h1 className="w-[90%] pl-[38%] md:pl-[42%] text-main text-xl font-bold">Añadir</h1>
@@ -36,7 +36,7 @@ export const AddPayments = ({ closeAgg }:Props) => {
             <option>No Disponible</option>
           </select>
 
-          <div className="relative top-7 left-[35%] md:left-[40%] text-center w-[30%] md:w-[25%] h-[100%] bg-main rounded-md">
+          <div className="relative top-7 left-[35%] md:left-[40%] text-center text-sm md:text-lg w-[30%] md:w-[25%] h-[100%] bg-main rounded-md">
             <input className="text-white cursor-pointer" type="submit" value="Agregar" />
           </div>
         </form>

@@ -34,8 +34,8 @@ export const ModalEmail = ({ close, Add, Edit }:Props) => {
             
             
           </form>
-            <div className="relative top-7 left-[70%] text-center w-[25%] md:w-[17%] h-[100%] bg-main rounded-[0.6rem] ">
-              <button className="text-white text-xs md:text-[1rem]"
+            <div className="relative top-7 left-[70%] text-center w-[25%] md:w-[17%] h-[100%] bg-main rounded-md ">
+              <button className="text-white text-xs md:text-base"
               onClick={()=> Add()}>Añadir bien</button>
             </div>
         </div>

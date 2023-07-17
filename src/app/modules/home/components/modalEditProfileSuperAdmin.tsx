@@ -65,7 +65,7 @@ export const EditProfileSuperAdmin = ({ close }:Props) => {
               <option value=""></option>
             </select>*/}
 
-            <input className="ml-[32%] md:ml-8 mt-5 mb-5 md:mt-5 bg-main py-1 rounded-2xl text-white w-[40%]" type="submit" value="guardar" />
+            <input className="ml-[32%] md:ml-12 mt-5 mb-5 md:mt-5 bg-main py-1 rounded-md text-white w-[30%]" type="submit" value="guardar" />
           </div>
           
         </form>

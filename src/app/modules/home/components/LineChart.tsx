@@ -58,7 +58,7 @@ const misoptions = {
 };
 
 export const LinesChart =() => {
-    return <Line className='col col-11  item-center justify-center min-h-[35vh] h-[100%]' data={midata} options={misoptions}/>
+    return <Line className='col col-11  item-center justify-center min-h-[35vh]' data={midata} options={misoptions}/>
 }
 
 export default LinesChart;

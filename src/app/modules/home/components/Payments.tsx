@@ -37,7 +37,7 @@ function closeModal2() {setOpen2(false)}*/}
           <div className="bg-white rounded-[5rem] min-h-[80vh] md:min-h-[80vh] drop-shadow-[0px_0px_10px_rgba(0,0,0,0.4)] drop-shadow-2xl bg-white ">
             <div className="mb-5 pt-3 flex flex-wrap justify-between">
               <h1 className="ml-10 text-base xl:text-2xl font-bold text-main">Pagos</h1>
-              <button className="w-20 mr-10 bg-main rounded-xl text-white text-lg"
+              <button className="w-20 mr-10 bg-main rounded-md text-white text-lg"
               onClick={()=>openModal()}>Añadir +</button>
             </div>
 

@@ -15,7 +15,7 @@ export const ModalUsers = ({ children, isOpen}: Props) => {
     {
       //*/
       isOpen &&<div 
-      className={ "w-[100vw]  h-[100%] top-0 left-0 fixed d-flex bg-[rgb(0,0,0,0.5)] z-[100]"}>
+      className={ "w-[100vw]  h-[100%] overflow-auto top-0 left-0 fixed d-flex bg-[rgb(0,0,0,0.5)] z-[100]"}>
         <div className="md:mt-3 lg:mt-2">{children}</div>
       </div>
       //*/
