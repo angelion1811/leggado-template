@@ -16,8 +16,8 @@ export const ContentTableDocumentos = ({Documento, Nota, Tipo, edit} : prop) => 
       <td className="h-[5] text-xs lg:text-sm text-center ">{Documento}</td>
       <td className="h-[5] text-xs lg:text-sm text-center">{Tipo}</td>
       <td className="h-[5] text-xs lg:text-sm text-center">{Nota}</td>
-      <td className="h-[5] text-xs lg:text-sm text-center text-white w-[10%] h-px">
-        <div className="bg-main cursor-pointer rounded-md px-0.1 lg:px-5 lg:py-0.1"
+      <td className="h-[5] text-xs lg:text-sm text-center flex justify-center">
+        <div className="bg-main text-white cursor-pointer rounded-md w-[40%]"
         onClick={()=>edit()}>
           Editar
         </div>

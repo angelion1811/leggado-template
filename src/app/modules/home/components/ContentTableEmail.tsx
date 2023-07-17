@@ -7,7 +7,7 @@ interface prop {
   val: number;
   edit: any;
 }
-export const ContentTableEmail = ({correo, ubi, benef, val, edit} : prop) => {
+export const  ContentTableEmail = ({correo, ubi, benef, val, edit} : prop) => {
   
 
 
