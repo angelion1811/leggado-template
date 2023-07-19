@@ -16,8 +16,8 @@ export const Register = () => {
     
       <div className="bg-gray-100 min-h-[100vh] pt-5 xl:pt-[1rem]">
         <div className="row  px-3 justify-center" >
-          <div className="col-10 py-0">
-            <img src={LogoAzul} alt="" className=' sm:h-[100px] lg:h-[120px] xl:h-[50px] ' onClick={()=>goToIndex()}/>
+          <div className="col-4 md:col-10 py-0">
+            <img src={LogoAzul} alt="" className='h-[40px] sm:h-[50px] lg:h-[50px] xl:h-[50px] ' onClick={()=>goToIndex()}/>
           </div>
         </div>
         <div className="row px-3 justify-center">

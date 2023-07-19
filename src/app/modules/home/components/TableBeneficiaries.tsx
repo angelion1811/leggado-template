@@ -20,10 +20,10 @@ export const TableBeneficiaries = ({ name, relation, phone, typeOfAccess, Email,
     <tr className="border-t border-main">
       <td className="py-1 my-1 text-sm xl:text-lg text-center font-sans">{name}</td>
       <td className="py-1 my-1 text-sm xl:text-lg text-center">{relation}</td>
-      <td className="py-1 my-1 text-sm xl:text-lg text-center">{phone}</td>
-      <td className="py-1 my-1 text-sm xl:text-lg text-center">{typeOfAccess}</td>
-      <td className="py-1 my-1 text-sm xl:text-lg text-center">{Email}</td>
-      <td className="py-1 my-1 text-sm xl:text-lg text-center">
+      <td className="un_last py-1 my-1 text-sm xl:text-lg text-center">{phone}</td>
+      <td className="un_one  py-1 my-1 text-sm xl:text-lg text-center">{typeOfAccess}</td>
+      <td className="un_first py-1 my-1 text-sm xl:text-lg text-center">{Email}</td>
+      <td className="un_first  py-1 my-1 text-sm xl:text-lg text-center">
         <div className="row justify-center gap-4">
           <div className="col col-6">
             { !showPassword?

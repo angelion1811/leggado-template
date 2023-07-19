@@ -2558,3 +2558,26 @@ html.main{
   height: 1.25rem;
   margin-left: auto;
 }
+
+
+
+@media (max-width:1024px) {
+  .un_first{
+          display:none;
+  }
+
+}
+
+@media (max-width:768px) {
+  .un_one{
+          display:none;
+  }
+
+}
+
+@media (max-width:500px) {
+  .un_last{
+          display:none;
+  }
+
+}

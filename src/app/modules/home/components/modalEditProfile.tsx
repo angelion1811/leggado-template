@@ -20,7 +20,7 @@ export const EditProfile = ({ close }:Props) => {
         
         <form className="h-full" >
           
-          <div className=" h-22 md:flex justify-center">
+          <div className="mb-4 md:mb-0 h-22 md:flex justify-center">
             <div className=" flex justify-center">
             <Icon2 className=" w-10 md:w-12"/>
             </div>
@@ -77,7 +77,7 @@ export const EditProfile = ({ close }:Props) => {
               <option value="no">no</option>
             </select>
 
-            <input className="ml-[32%] md:ml-36 mt-5 mb-5 md:mt-1 bg-main py-1 rounded-md text-white w-[25%]" type="submit" value="Guardar" />
+            <input className="ml-[38%] md:ml-36 mt-5 mb-5 md:mt-1 bg-main py-1 rounded-md text-white w-[25%]" type="submit" value="Guardar" />
           </div>
           
         </form>

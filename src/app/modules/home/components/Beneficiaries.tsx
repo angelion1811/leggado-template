@@ -4,7 +4,8 @@ import { ModalUsers } from "./modalUsers";
 import {useState} from "react"
 import { Add } from "./Add";
 import { EditTable } from "./EditTable";
-export const Beneficiaries = () => {
+
+export const  Beneficiaries = () => {
   const [isOpen, setOpen] = useState(false);
   function openModal() {setOpen(true)}
   function closeModal() {setOpen(false)}
@@ -35,16 +36,16 @@ export const Beneficiaries = () => {
           </div>
           
           <div className="mx-auto mt-2 mb-4 overflow-auto w-[95%] min-h-[25rem]">
-            <table className="mt-2 h-auto table-fixed min-w-[500px] w-[100%]">
+            <table className="mt-2 h-auto table-fixed w-[100%]">
               
               <thead className="border-b border-main">
                 <tr className="p-3">
                   <th className="text-xs lg:text-lg font-bold font-sans">Nombre</th>
                   <th className="text-xs lg:text-lg font-bold">Relación</th>
-                  <th className="text-xs lg:text-lg font-bold">Teléfono</th>
-                  <th className="text-xs lg:text-lg font-bold">Tipo de acceso</th>
-                  <th className="text-xs lg:text-lg font-bold">Correo electrónico</th>
-                  <th className="text-xs lg:text-lg font-bold">Contraseña</th>
+                  <th className="collapse md:visible text-xs lg:text-lg font-bold">Teléfono</th>
+                  <th className="invisible md:visible text-xs lg:text-lg font-bold">Tipo de acceso</th>
+                  <th className="invisible md:visible  text-xs lg:text-lg font-bold">Correo electrónico</th>
+                  <th className="invisible md:visible text-xs lg:text-lg font-bold">Contraseña</th>
                   <th className="text-xs lg:text-lg font-bold"></th>
                   
                 </tr>

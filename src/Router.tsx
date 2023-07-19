@@ -15,7 +15,7 @@ import { Users } from "./app/modules/home/components/Users"
 import { Affiliates } from "./app/modules/home/components/Affiliates";
 import { Start } from "./app/modules/home/components/Start";
 import { Login } from "./app/modules/home/pages/Login";
-import { Beneficiaries } from "./app/modules/home/components/Beneficiaries";
+//import { Beneficiaries } from "./app/modules/home/components/Beneficiaries";
 import { FaithOfLife } from "./app/modules/home/components/FaithOfLife";
 import { Summary } from "./app/modules/home/components/summary";
 import { EditProfile } from "./app/modules/home/components/EditProfile";
@@ -30,6 +30,7 @@ import { FaithOfLifeguia } from "./app/modules/home/components/FaithOfLife copy"
 import { Summaryguia } from "./app/modules/home/components/summaryguia";
 import { Register } from "./app/modules/home/pages/Register";
 import { LoginEmail } from "./app/modules/home/pages/LoginEmail";
+import { BeneficiariesNew } from "./app/modules/home/components/Beneficiaries copy 2";
 
 const Router = () => {
   return (
@@ -72,7 +73,7 @@ const Router = () => {
         />
         <Route path="/dashboard/usuario/properties." element={<Propertiesguia/>} 
         />
-        <Route path="/dashboard/usuario/beneficiaries" element={ <Layout> <Beneficiaries/> </Layout>}
+        <Route path="/dashboard/usuario/beneficiaries" element={ <Layout> <BeneficiariesNew/> </Layout>}
         />
         <Route path="/dashboard/usuario/beneficiaries." element={ <Layout> <Beneficiariesguia/> </Layout>}
         />

@@ -9,7 +9,7 @@ import { ImExit } from "react-icons/im";
 export const HeaderMobile = () => {
   const [collapsed, setCollapsed] = useState(true);
   return (
-    <div className="mobile-menu border-gray-600 md:hidden">
+    <div className="mobile-menu border-main md:hidden">
       <div className="mobile-menu-bar">
         <Link to="" className="flex mr-auto">
           <img alt="" className="w-36" src={Logo} />

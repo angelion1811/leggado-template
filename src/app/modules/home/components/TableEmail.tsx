@@ -17,10 +17,10 @@ export const TableEmail = ({ edit }:Props) => {
             
             <thead>
               <tr>
-                <th className="text-xs  lg:text-base font-bold text-main ">Correo</th>
-                <th className="text-xs  lg:text-base font-bold text-main">Ubicacion de la contraseña</th>
-                <th className="text-xs  lg:text-base font-bold text-main">Beneficiario</th>
-                <th className="text-xs  lg:text-base font-bold text-main">Valor</th>
+                <th className="text-xs lg:text-base font-bold text-main ">Correo</th>
+                <th className="un_one text-xs lg:text-base font-bold text-main">Ubicacion de la contraseña</th>
+                <th className="un_last text-xs lg:text-base font-bold text-main">Beneficiario</th>
+                <th className="un_first text-xs lg:text-base font-bold text-main">Valor</th>
             
               </tr>
             </thead>

@@ -19,14 +19,14 @@ export const RegisterForm = () => {
       </div>
       <FormikProvider value={formik}>
         <form className="row justify-center" onSubmit={formik.handleSubmit}>
-          <div className="col-10 flex justify-center">
+          <div className=" col-11 md:col-10 flex justify-center">
             <RegisterFormInput
               className ="py-2 pl-5 w-full rounded-xl drop-shadow-[0_5px_10px_rgba(0,0,0,0.5)] outline-none placeholder:text-[3.5vw] md:placeholder:text-lg"
               placeholder={t("email")}
               {...formik.getFieldProps("email")}
             />
           </div>
-          <div className="col-10 flex justify-center">
+          <div className="col-11 md:col-10 flex justify-center">
             <RegisterFormInput
             className = "py-2 pl-5 w-full rounded-xl drop-shadow-[0_5px_10px_rgba(0,0,0,0.5)] outline-none placeholder:text-[3.5vw] md:placeholder:text-lg"
             placeholder={t("password")}
@@ -34,7 +34,7 @@ export const RegisterForm = () => {
             type={'password'}
             />
           </div>
-          <div className="col-10 flex justify-center">
+          <div className= " col-11 md:col-10 flex justify-center">
           <RegisterFormInput
             className = "py-2 pl-5 w-full rounded-xl drop-shadow-[0_5px_10px_rgba(0,0,0,0.5)] outline-none placeholder:text-[3.5vw] md:placeholder:text-lg"
             placeholder={t("confirm_password")}
@@ -52,26 +52,26 @@ export const RegisterForm = () => {
                 {...formik.getFieldProps("agree")}
               />
               <label
-                className="cursor-pointer select-none opacity-90 text-[4vw] md:text-[0.8vw]"
+                className="cursor-pointer select-none opacity-90 text-[3vw] md:text-[0.8vw]"
                 htmlFor="acepted"
               >
                 {t("paragraph1")}
               </label>
               <Link
                 to="/legal-warning"
-                className="text-main ml-2 font-bold underline  hover:opacity-100 transition-all duration-300 text-[4vw] md:text-[0.8vw]"
+                className="text-main ml-2 font-bold underline  hover:opacity-100 transition-all duration-300 text-[3vw] md:text-[0.8vw]"
               >
                 {t("paragraph2")}
               </Link>
               <label
-                className="cursor-pointer select-none opacity-90 mx-2 text-[4vw] md:text-[0.8vw]"
+                className="cursor-pointer select-none opacity-90 mx-2 text-[3vw] md:text-[0.8vw]"
                 htmlFor="acepted"
               >
                 {` ${t("and")} `}
               </label>
               <Link
                 to="/privacy"
-                className="text-main font-bold underline hover:opacity-100 transition-all duration-300 text-[4vw] md:text-[0.8vw]"
+                className="text-main font-bold underline hover:opacity-100 transition-all duration-300 text-[3vw] md:text-[0.8vw]"
               >
                 {t("paragraph3")}
               </Link>

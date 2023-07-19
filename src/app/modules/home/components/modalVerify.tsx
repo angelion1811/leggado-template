@@ -7,13 +7,13 @@ export const Verify = ({ close }:Props) => {
   
   return (
     <div className="box-content mx-auto md:ml-[35%] lg:ml-[40%] w-[60%] md:w-[48%] xl:max-w-[40%] h-[20rem] lg:h-[23rem]">
-      <div className="relative top-[15%] w-[100%] md:w-[18rem] h-[60%] bg-white rounded-[3rem]">
+      <div className="relative top-[15%] w-[100%] md:w-[18rem] h-[60%] bg-white rounded-[2rem]">
         
-      <div className="row justify-center">
-            <div className="col col-8">
-              <h1 className="pl-[54%] md:pl-[20%] text-center text-main text-[0.8rem] md:text-base font-bold">Dar fe de vida</h1>
+      <div className="pt-1 row justify-center">
+            <div className="col col-8 md:col-10">
+              <h1 className="pl-[10%] md:pl-[20%] text-center text-main text-[0.8rem] md:text-base font-bold">Dar fe de vida</h1>
             </div> 
-            <div className="col col-4 md:col-2">
+            <div className="col-2 md:col-2 pr-3 md:pr-5 flex justify-end md:justify-center">
               <button onClick={() => close()} className="text-main">x</button>
             </div>
       </div>
