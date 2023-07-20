@@ -38,12 +38,12 @@ export const Users = () => {
 
         <section className="p-5 rounded-none">
             
-            <div className="rounded-[5rem] min-h-[80vh] md:min-h-[80vh] drop-shadow-[0px_0px_10px_rgba(0,0,0,0.4)] bg-white ">
+            <div className=" rounded-[2rem] min-h-[80vh] md:min-h-[80vh] drop-shadow-[0px_0px_10px_rgba(0,0,0,0.4)] bg-white ">
               <div className="mb-5 pt-5 flex flex-wrap  md:flex-nowrap justify-between">
-                <h1 className="ml-[5%] text-base xl:text-2xl font-bold text-main">Usuarios</h1>
+                <h1 className="ml-[10%] text-base xl:text-2xl font-bold text-main">Usuarios</h1>
                 
-                <div className="w-full flex justify-around md:justify-end gap-1">
-                  <button className="w-36 md:w-52 md:mr-1 bg-red-700 rounded-md text-white text-sm md:text-lg">Ver fe de vida caducada</button>
+                <div className="mt-5 w-full flex justify-around md:justify-end gap-1">
+                  <button className="w-40 md:w-52 md:mr-1 bg-red-700 rounded-md text-white text-sm md:text-lg">Ver fe de vida caducada</button>
                   <button className="w-16 md:w-20 md:mr-[7%] bg-main rounded-md text-white text-sm md:text-lg"
                   onClick={()=>openModal()}>Añadir +</button>
                 </div>
@@ -66,7 +66,7 @@ export const Users = () => {
                 </div>
               </div> 
 
-              <div className="h-[68vh]">
+              <div className="h-[75vh] md:h-[68vh]">
                 <TableUsers cant = {cant} search='' edit={openModal2}/>
               </div>
             </div>

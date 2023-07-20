@@ -24,14 +24,14 @@ export const TableSuggestions = ({cant, search}: prop ) => {
         
         <div className="relative h-[90%]">
           <div className="max-h-[500px] overflow-auto">
-            <table className="mt-8 w-[40rem] md:w-full h-auto table-fixed ">
+            <table className="mt-8 w-full h-auto table-fixed ">
               
               <thead>
                 <tr>
-                  <th className="text-xs w-[10%] lg:text-lg font-bold text-main ">ID</th>
+                  <th className="un_one text-xs w-[10%] lg:text-lg font-bold text-main ">ID</th>
                   <th className="text-xs w-[15%] lg:text-lg font-bold text-main">Usuarios</th>
-                  <th className="text-xs w-[10%] lg:text-lg font-bold text-main">Fecha</th>
-                  <th className="text-xs w-[10%] lg:text-lg font-bold text-main">Hora</th>
+                  <th className="un_one text-xs w-[10%] lg:text-lg font-bold text-main">Fecha</th>
+                  <th className="un_one text-xs w-[10%] lg:text-lg font-bold text-main">Hora</th>
                   <th className="text-xs w-[55%] lg:text-lg font-bold text-main">Sugerencias</th>
               
                 </tr>

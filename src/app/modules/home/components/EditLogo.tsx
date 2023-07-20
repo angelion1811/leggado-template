@@ -8,7 +8,7 @@ export const EditLogo = ({ close }:Props) => {
 
   return (
     <div className="box-content mx-auto relative w-[100%] h-[50rem]">
-      <div className="box-container relative md:absolute mx-auto top-[25%] right-[0] md:top-[20%] md:left-[0] w-[16rem] md:w-[30rem] h-[65%] md:h-[50%] bg-white rounded-[3rem]">
+      <div className="box-container relative md:absolute mx-auto top-[25%] right-[0] md:top-[20%] md:left-[0] w-[20rem] md:w-[30rem] h-[65%] md:h-[50%] bg-white rounded-[2rem]">
 
           <div className="row m-0 p-0">
             <h1 className="col-10 pl-16 text-main text-center text-xl md:text-[2rem] font-bold">Cambiar Logo</h1>

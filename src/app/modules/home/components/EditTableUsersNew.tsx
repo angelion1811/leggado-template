@@ -12,7 +12,7 @@ export const EditTableUsersNew = ({closeEdit}:Props) => {
         
         <div className="flex w-full">
           <h1 className="w-[90%] pl-[38%] md:pl-[42%] text-main text-xl font-bold">Editar</h1>
-          <button onClick={() => closeEdit()} className="w-[10%] text-main text-xl">x</button>
+          <button onClick={() => closeEdit()} className="w-[20%] md:w-[10%] text-main text-xl">x</button>
         </div>
         
         <form className="ml-5 mr-0.5">

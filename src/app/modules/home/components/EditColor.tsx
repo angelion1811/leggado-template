@@ -11,7 +11,7 @@ export const EditColor = ({ close }:Props) => {
 
   return (
     <div className="box-content mx-auto relative w-[100%] h-[50rem]">
-      <div className="box-container relative md:absolute mx-auto top-[25%] right-[0] md:top-[20%] md:left-[0] w-[20rem] md:w-[35rem] h-[65%] md:h-[70%] bg-white rounded-[3rem]">
+      <div className="box-container relative md:absolute mx-auto top-[25%] right-[0] md:top-[20%] md:left-[0] w-[20rem] md:w-[35rem] h-[75%] md:h-[70%] bg-white rounded-[2rem]">
 
           <div className="row m-0 p-0">
             <h1 className="col-10 text-main pl-5 pt-2 text-xl md:text-[2rem] font-bold text-center">Cambiar Color</h1>
@@ -125,9 +125,9 @@ export const EditColor = ({ close }:Props) => {
                   </div>
                 </div>
                 
-                <div className="row  mt-1 m-0 p-0 w-[90%] md:w-full h-[30%] md:h-[7%] justify-end">
-                  <div className="col-2 relative">
-                    <button onClick={() => close()} className="bg-main text-white px-1 rounded-lg text-[1rem] absolute right-[50%] top-[5%]">Guardar</button>
+                <div className="row mt-5 m-0 p-0 w-full h-[30%] md:h-[20%] justify-center">
+                  <div className="col-8 justify-center">
+                    <button onClick={() => close()} className="bg-main text-white text-xl w-full p-1 rounded-lg">Guardar</button>
                   </div>
                 </div>
                 

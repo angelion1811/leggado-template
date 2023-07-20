@@ -37,7 +37,7 @@ export const TopBarProfileAdmin = () => {
           <div className="dropdown-box__content box bg-white text-main text-base">
             <div className="p-2">
               <button className="flex items-center px-3 transition duration-300 ease-in-out hover:bg-[#f1f5f8] rounded-md" onClick={()=>openModal()}>Configuración de perfil</button>
-              <Link className="flex items-center px-3 transition duration-300 ease-in-out hover:bg-[#f1f5f8] rounded-md" to="">Cerrar sesión</Link>
+              <Link className="un_one flex items-center px-3 transition duration-300 ease-in-out hover:bg-[#f1f5f8] rounded-md" to="">Cerrar sesión</Link>
             </div>
           </div>
         </div>

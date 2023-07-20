@@ -25,18 +25,18 @@ export const TableUsers = ({cant, search, edit}: prop ) => {
     
     <section className="m-0 px-3  h-full">
         
-        <div className="relative h-[90%] ">
+        <div className="relative h-[98%] ">
           <div className="min-h-[500px] overflow-auto">
-            <table className="mt-8 md:w-full h-auto table-fixed">
+            <table className=" mt-8 md:w-full table-fixed">
               
               <thead>
                 <tr>
-                  <th className="px-2 text-xs w-[5%] lg:text-lg font-bold text-main ">ID</th>
+                  <th className="un_one px-2 text-xs w-[5%] lg:text-lg font-bold text-main ">ID</th>
                   <th className="px-2 text-xs w-[15%] lg:text-lg font-bold text-main">Nombre</th>
-                  <th className="px-2 text-xs w-[10%] lg:text-lg font-bold text-main">Registros</th>
-                  <th className="px-2 text-xs lg:text-lg font-bold text-main">Correo electronico</th>
-                  <th className="px-2 text-xs w-[10%] lg:text-lg font-bold text-main">Suscripción</th>
-                  <th className="px-2 text-xs w-[10%]  lg:text-lg font-bold text-main">Afiliado</th>
+                  <th className="un_one px-2 text-xs w-[10%] lg:text-lg font-bold text-main">Registros</th>
+                  <th className="un_one px-2 text-xs lg:text-lg font-bold text-main">Correo electronico</th>
+                  <th className="px-2 text-xs w-[15%] lg:text-lg font-bold text-main">Suscripción</th>
+                  <th className="un_first px-2 text-xs w-[10%]  lg:text-lg font-bold text-main">Afiliado</th>
                   <th className="px-2 text-xs w-[10%]  lg:text-lg font-bold text-main">Fe de vida</th>
                   <th className="px-2 text-xs w-[10%]  lg:text-lg font-bold text-main">Opciones</th>
               

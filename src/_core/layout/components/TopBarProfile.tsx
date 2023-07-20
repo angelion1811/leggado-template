@@ -34,8 +34,8 @@ export const TopBarProfile = () => {
         <div className={`dropdown-box mt-10 absolute w-full top-3 right-0 z-20 ${show ? 'show' : ''}`}>
           <div className="dropdown-box__content box bg-white text-main text-base">
             <div className="p-2">
-              <button className="flex items-center px-3 transition duration-300 ease-in-out hover:bg-[#f1f5f8] rounded-md" onClick={()=>openModal()}>Configuración de perfil</button>
-              <Link className="flex items-center px-3 transition duration-300 ease-in-out hover:bg-[#f1f5f8] rounded-md" to="">Cerrar sesión</Link>
+              <button className="mt-2 flex items-center px-3 transition duration-300 ease-in-out hover:bg-[#f1f5f8] rounded-md" onClick={()=>openModal()}>Configuración de perfil</button>
+              <Link className="un_one mt-2 mb-1 flex items-center px-3 transition duration-300 ease-in-out hover:bg-[#f1f5f8] rounded-md" to="">Cerrar sesión</Link>
             </div>
           </div>
         </div>
