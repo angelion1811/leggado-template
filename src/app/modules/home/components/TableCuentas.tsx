@@ -18,7 +18,7 @@ export const TableCuentas = ({ edit }:Props) => {
             <thead>
               <tr>
                 <th className="text-xs  lg:text-base font-bold text-main ">Entidad</th>
-                <th className="text-xs  lg:text-base font-bold text-main">Oficina (dirección)</th>
+                <th className="un_one text-xs  lg:text-base font-bold text-main">Oficina (dirección)</th>
                 <th className="text-xs  lg:text-base font-bold text-main">Beneficiario</th>
             
               </tr>

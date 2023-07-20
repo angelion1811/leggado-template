@@ -16,7 +16,7 @@ export const TableDeudas = ({ edit }:Props) => {
             <thead>
               <tr>
                 <th className="text-xs  lg:text-base font-bold text-main ">Explicación</th>
-                <th className="text-xs  lg:text-base font-bold text-main">Ubicación de la documentación (si procede)</th>
+                <th className=" un_first text-xs  lg:text-base font-bold text-main">Ubicación de la documentación (si procede)</th>
                 <th className="text-xs  lg:text-base font-bold text-main">Beneficiario</th>
             
               </tr>

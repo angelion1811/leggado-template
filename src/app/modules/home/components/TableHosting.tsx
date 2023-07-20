@@ -16,8 +16,8 @@ export const TableHosting = ({ edit }:Props) => {
             <thead>
               <tr>
                 <th className="text-xs  lg:text-base font-bold text-main ">Empresa</th>
-                <th className="text-xs  lg:text-base font-bold text-main">Datos de acceso (Email o teléfono)</th>
-                <th className="text-xs  lg:text-base font-bold text-main">Ubicación de la contraseña</th>
+                <th className="un_one text-xs  lg:text-base font-bold text-main">Datos de acceso (Email o teléfono)</th>
+                <th className="un_first text-xs  lg:text-base font-bold text-main">Ubicación de la contraseña</th>
                 <th className="text-xs  lg:text-base font-bold text-main">Beneficiario</th>
             
               </tr>
@@ -26,7 +26,7 @@ export const TableHosting = ({ edit }:Props) => {
             <tbody className="container mx-auto border-t overflow-auto">
 
             
-                <ContentTableHosting Empresa="Profesionalhosting" Datos="jperez25@gmail.com" benef="María Vívas" Ubicacion="Libreta negra" edit= {edit}/>
+                <ContentTableHosting Empresa="Profesional hosting" Datos="jperez25@gmail.com" benef="María Vívas" Ubicacion="Libreta negra" edit= {edit}/>
             </tbody>
 
           </table>

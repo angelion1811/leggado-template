@@ -16,8 +16,8 @@ export const TableNeoBank = ({ edit }:Props) => {
             <thead>
               <tr>
                 <th className="text-xs  lg:text-base font-bold text-main ">Entidad</th>
-                <th className="text-xs  lg:text-base font-bold text-main">Datos de acceso (Email o teléfono)</th>
-                <th className="text-xs  lg:text-base font-bold text-main">Ubicación de la contraseña</th>
+                <th className="un_one text-xs  lg:text-base font-bold text-main">Datos de acceso (Email o teléfono)</th>
+                <th className="un_first text-xs  lg:text-base font-bold text-main">Ubicación de la contraseña</th>
                 <th className="text-xs  lg:text-base font-bold text-main">Beneficiario</th>
             
               </tr>

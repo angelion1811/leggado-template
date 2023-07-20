@@ -8,7 +8,7 @@ export const EditTableAcuerdo  = ({closeEdit}:Props) => {
 
   return (
     <div className="box-content mx-auto md:ml-[21%]  w-[77%] h-[37rem]">
-      <div className="box-container relative mx-auto top-[15%] w-[100%] md:w-[40%] h-[40%] bg-white rounded-[3rem]">
+      <div className="box-container relative mx-auto top-[15%] w-[100%] md:w-[40%] h-[40%] bg-white rounded-[2rem]">
         
         <div className="flex w-full">
           <h1 className="w-[85%] pl-[38%] md:pl-[42%] text-main text-xl font-bold">Editar</h1>
@@ -24,7 +24,7 @@ export const EditTableAcuerdo  = ({closeEdit}:Props) => {
             <option>No especificado</option>
           </select>
 
-          <div className="relative top-7 left-[35%] md:left-[32%] text-center w-[30%] md:w-[25%] h-[100%] bg-main rounded-md">
+          <div className="relative top-7 left-[25%] md:left-[32%] text-center w-[30%] md:w-[25%] h-[100%] bg-main rounded-md">
             <input className="text-white cursor-pointer" type="submit" value="Guardar" />
           </div>
         </form>

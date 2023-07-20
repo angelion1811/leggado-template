@@ -16,10 +16,10 @@ export const ContentTableTelf = ({Dispositivo, Desbloqueo, Codigo_PIN, Codigo_PU
     
     <tr className=" border-t border-main">
       <td className="h-[5] text-xs lg:text-sm text-center ">{Dispositivo}</td>
-      <td className="h-[5] text-xs lg:text-sm text-center">{Desbloqueo}</td>
-      <td className="h-[5] text-xs lg:text-sm text-center">{Codigo_PIN}</td>
-      <td className="h-[5] text-xs lg:text-sm text-center">{Codigo_PUK}</td>
-      <td className="h-[5] text-xs lg:text-sm text-center">{Beneficiario}</td>
+      <td className="un_one h-[5] text-xs lg:text-sm text-center">{Desbloqueo}</td>
+      <td className="un_first h-[5] text-xs lg:text-sm text-center">{Codigo_PIN}</td>
+      <td className="un_first h-[5] text-xs lg:text-sm text-center">{Codigo_PUK}</td>
+      <td className="un_last h-[5] text-xs lg:text-sm text-center">{Beneficiario}</td>
       <td className="h-[5] text-xs lg:text-sm text-center flex justify-center">
         <div className="bg-main text-white cursor-pointer rounded-md w-[40%]"
         onClick={()=>edit()}>

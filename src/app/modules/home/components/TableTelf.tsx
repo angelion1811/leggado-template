@@ -16,10 +16,10 @@ export const TableTelf = ({ edit }:Props) => {
             <thead>
               <tr>
                 <th className="text-xs  lg:text-base font-bold text-main ">Dispositivo</th>
-                <th className="text-xs  lg:text-base font-bold text-main">Código de desbloqueo</th>
-                <th className="text-xs  lg:text-base font-bold text-main">Código PIN</th>
-                <th className="text-xs  lg:text-base font-bold text-main">Código PUK</th>
-                <th className="text-xs  lg:text-base font-bold text-main">Beneficiario</th>
+                <th className="un_one text-xs  lg:text-base font-bold text-main">Código de desbloqueo</th>
+                <th className="un_first text-xs  lg:text-base font-bold text-main">Código PIN</th>
+                <th className="un_first text-xs  lg:text-base font-bold text-main">Código PUK</th>
+                <th className="un_last text-xs  lg:text-base font-bold text-main">Beneficiario</th>
                 <th className="text-xs  lg:text-base font-bold text-main"></th>
             
               </tr>

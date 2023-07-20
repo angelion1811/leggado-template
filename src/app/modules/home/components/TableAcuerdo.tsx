@@ -16,7 +16,7 @@ export const TableAcuerdo = ({ edit }:Props) => {
             <thead>
               <tr>
                 <th className="text-xs  lg:text-base font-bold text-main ">Acuerdo</th>
-                <th className="text-xs  lg:text-base font-bold text-main">Beneficiario</th>
+                <th className="un_first text-xs  lg:text-base font-bold text-main">Beneficiario</th>
             
               </tr>
             </thead>

@@ -16,7 +16,7 @@ export const TableCrypto = ({ edit }:Props) => {
             <thead>
               <tr>
                 <th className="text-xs  lg:text-base font-bold text-main ">Nombre y tipo</th>
-                <th className="text-xs  lg:text-base font-bold text-main">Ubicación (clave semilla)</th>
+                <th className="un_first text-xs  lg:text-base font-bold text-main">Ubicación (clave semilla)</th>
                 <th className="text-xs  lg:text-base font-bold text-main">Beneficiario</th>
             
               </tr>

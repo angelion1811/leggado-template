@@ -12,12 +12,12 @@ export const ModalHosting = ({ close, Add, Edit }:Props) => {
   return (
     <div className="box-content mx-auto p-5 b">
       <div className="row flex justify-center p-5">
-        <div className="col-12 md:col-10 lg:col-6">
-        <div className="box-container  mx-auto  min-h-[33.8rem] bg-white rounded-[3rem]">
+        <div className="col-12 md:col-10 lg:col-8">
+        <div className="box-container  mx-auto  min-h-[33.8rem] bg-white rounded-[2rem]">
           
           <div className="flex w-full">
             <h1 className="w-[90%] pl-7 text-main text-xl font-bold">Hosting</h1>
-            <button onClick={() => close()} className="w-[10%] text-main text-xl">x</button>
+            <button onClick={() => close()} className="w-[20%] md:w-[10%] text-main text-xl">x</button>
           </div>
           
           <form className="w-full grid gap-1 justify-items-center">

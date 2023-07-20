@@ -14,8 +14,8 @@ export const ContentTableDeudas = ({Explicacion, benef, Ubicacion, edit} : prop)
     
     <tr className=" border-t border-main">
       <td className="h-[5] text-xs lg:text-sm text-center ">{Explicacion}</td>
-      <td className="h-[5] text-xs lg:text-sm text-center">{Ubicacion}</td>
-      <td className="h-[5] text-xs lg:text-sm text-center">{benef}</td>
+      <td className="un_first h-[5] text-xs lg:text-sm text-center">{Ubicacion}</td>
+      <td className="un_last h-[5] text-xs lg:text-sm text-center">{benef}</td>
       <td className="h-[5] text-xs lg:text-sm text-center flex justify-center">
         <div className="bg-main text-white cursor-pointer rounded-md w-[40%]"
         onClick={()=>edit()}>

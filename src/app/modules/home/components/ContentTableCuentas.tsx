@@ -14,7 +14,7 @@ export const ContentTableCuentas = ({Entidad, Oficina, benef, edit} : prop) => {
     
     <tr className=" border-t border-main">
       <td className="h-[5] text-xs lg:text-sm text-center ">{Entidad}</td>
-      <td className="h-[5] text-xs lg:text-sm text-center">{Oficina}</td>
+      <td className="un_one h-[5] text-xs lg:text-sm text-center">{Oficina}</td>
       <td className="h-[5] text-xs lg:text-sm text-center">{benef}</td>
       <td className="h-[5] text-xs lg:text-sm text-center flex justify-center">
         <div className="bg-main text-white cursor-pointer rounded-md w-[40%]"

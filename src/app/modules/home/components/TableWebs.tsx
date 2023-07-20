@@ -15,10 +15,10 @@ export const TableWebs = ({ edit }:Props) => {
             
             <thead>
               <tr>
-                <th className="w-[30%] text-xs  lg:text-base font-bold text-main ">Url de ADMIN</th>
-                <th className="w-[20%] text-xs  lg:text-base font-bold text-main">Datos de acceso (email de registro)</th>
-                <th className="w-[20%] text-xs  lg:text-base font-bold text-main">Ubicación de la contraseña</th>
-                <th className="w-[10%] text-xs  lg:text-base font-bold text-main">Beneficiario</th>
+                <th className=" text-xs  lg:text-base font-bold text-main ">Url de ADMIN</th>
+                <th className="un_one w-[20%] text-xs  lg:text-base font-bold text-main">Datos de acceso (email de registro)</th>
+                <th className="un_first w-[20%] text-xs  lg:text-base font-bold text-main">Ubicación de la contraseña</th>
+                <th className="un_last w-[10%] text-xs  lg:text-base font-bold text-main">Beneficiario</th>
             
               </tr>
             </thead>
