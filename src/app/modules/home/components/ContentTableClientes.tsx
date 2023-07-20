@@ -16,9 +16,9 @@ export const ContentTableClientes = ({Nombre, Trabajo, Periodicidad, benef, Cont
     
     <tr className=" border-t border-main">
       <td className="h-[5] text-xs lg:text-sm text-center ">{Nombre}</td>
-      <td className="h-[5] text-xs lg:text-sm text-center ">{Trabajo}</td>
-      <td className="h-[5] text-xs lg:text-sm text-center ">{Periodicidad}</td>
-      <td className="h-[5] text-xs lg:text-sm text-center">{Contacto}</td>
+      <td className="un_one h-[5] text-xs lg:text-sm text-center ">{Trabajo}</td>
+      <td className="un_first h-[5] text-xs lg:text-sm text-center ">{Periodicidad}</td>
+      <td className="un_first h-[5] text-xs lg:text-sm text-center">{Contacto}</td>
       <td className="h-[5] text-xs lg:text-sm text-center">{benef}</td>
       <td className="h-[5] text-xs lg:text-sm text-center flex justify-center">
         <div className="bg-main text-white cursor-pointer rounded-md w-[40%]"

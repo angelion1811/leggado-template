@@ -17,9 +17,9 @@ export const TableClientes = ({ edit }:Props) => {
             <thead>
               <tr>
                 <th className="text-xs  lg:text-base font-bold text-main ">Nombre del cliente</th>
-                <th className="text-xs  lg:text-base font-bold text-main ">Trabajo</th>
-                <th className="text-xs  lg:text-base font-bold text-main ">Periodicidad</th>
-                <th className="text-xs  lg:text-base font-bold text-main">Contacto</th>
+                <th className="un_one  lg:text-base font-bold text-main ">Trabajo</th>
+                <th className="un_first text-xs  lg:text-base font-bold text-main ">Periodicidad</th>
+                <th className="un_first text-xs  lg:text-base font-bold text-main">Contacto</th>
                 <th className="text-xs  lg:text-base font-bold text-main">Beneficiario</th>
             
               </tr>

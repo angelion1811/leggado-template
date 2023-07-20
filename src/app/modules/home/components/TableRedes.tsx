@@ -16,8 +16,8 @@ export const TableRedes = ({ edit }:Props) => {
             <thead>
               <tr>
                 <th className="text-xs  lg:text-base font-bold text-main ">Red Social</th>
-                <th className="text-xs  lg:text-base font-bold text-main ">Datos de acceso (email de registro)</th>
-                <th className="text-xs  lg:text-base font-bold text-main">Ubicación de la contraseña</th>
+                <th className="un_first text-xs  lg:text-base font-bold text-main ">Datos de acceso (email de registro)</th>
+                <th className="un_one text-xs  lg:text-base font-bold text-main">Ubicación de la contraseña</th>
                 <th className="text-xs  lg:text-base font-bold text-main">Beneficiario</th>
             
               </tr>

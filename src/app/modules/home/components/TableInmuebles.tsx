@@ -16,8 +16,8 @@ export const TableInmuebles = ({ edit }:Props) => {
             <thead>
               <tr>
                 <th className="text-xs lg:text-base font-bold text-main ">Pais</th>
-                <th className="text-xs lg:text-base font-bold text-main ">Direccion</th>
-                <th className="text-xs lg:text-base font-bold text-main ">Valor</th>
+                <th className="un_one text-xs lg:text-base font-bold text-main ">Direccion</th>
+                <th className="un_first text-xs lg:text-base font-bold text-main ">Valor</th>
                 <th className="text-xs lg:text-base font-bold text-main">Hipoteca</th>
             
               </tr>

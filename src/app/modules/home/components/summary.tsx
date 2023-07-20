@@ -8,7 +8,7 @@ import { ModalTutoStep6 } from "./modaltutostep6";
 
 export const Summary = () => {
   const [isOpen, setOpen] = useState(false);
-  function openModal() {setOpen(true)}
+  //function openModal() {setOpen(true)}
   function closeModal() {setOpen(false)}
 
   const [isOpen2, setOpen2] = useState(false);
@@ -48,10 +48,6 @@ export const Summary = () => {
             ))}
 
           </div>
-
-          <button onClick={()=>openModal()}>
-            tuto
-          </button>
           
         </section>
     </>
