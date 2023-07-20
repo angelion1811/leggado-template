@@ -5,7 +5,7 @@ import { ModalUsers } from "./modalUsers";
 //import { EditTableUsers } from "./EditTableUsers"; 
 import { AddUsersNew } from "./AddUsersNew";
 import { EditTableUsersNew } from "./EditTableUsersNew";
-import { AddUsers } from "./AddUsers";
+//import { AddUsers } from "./AddUsers";
 
 export const Users = () => {
   
