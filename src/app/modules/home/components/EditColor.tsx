@@ -11,7 +11,7 @@ export const EditColor = ({ close }:Props) => {
 
   return (
     <div className="box-content mx-auto relative w-[100%] h-[50rem]">
-      <div className="box-container relative md:absolute mx-auto top-[25%] right-[0] md:top-[20%] md:left-[0] w-[20rem] md:w-[35rem] h-[75%] md:h-[70%] bg-white rounded-[2rem]">
+      <div className="box-container relative md:absolute mx-auto top-[25%] right-[0] md:top-[20%] md:left-[0] w-[20rem] md:w-[35rem] h-[75%] md:h-[80%] bg-white rounded-[2rem]">
 
           <div className="row m-0 p-0">
             <h1 className="col-10 text-main pl-5 pt-2 text-xl md:text-[2rem] font-bold text-center">Cambiar Color</h1>
