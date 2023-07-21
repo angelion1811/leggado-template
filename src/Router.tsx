@@ -5,7 +5,7 @@ import { Layout } from "./_core/layout/core";
 import { PrivacityPage } from "./app/modules/home/pages/PrivacityPage";
 import { PoliticaCookiesPage } from "./app/modules/home/pages/PoliticasCookiesPage";
 import { TermsandConditionsPage } from "./app/modules/home/pages/TermsAndConditionspage";
-import DashboadUser from "./app/modules/DashBoardUser/pages/Index";
+//import DashboadUser from "./app/modules/DashBoardUser/pages/Index";
 import Properties from "./app/modules/DashBoardUser/pages/Properties";
 import { Suggestions } from "./app/modules/home/components/Suggestions";
 import { Payments } from "./app/modules/home/components/Payments";
@@ -58,9 +58,6 @@ const Router = () => {
         />
         <Route path="/Register" element={<Register />} />
 
-
-        <Route path="/dashboard/usuario" element={ <DashboadUser/>} 
-        />
         <Route path="/dashboard/usuario/summary" element={<Layout><Summary /></Layout>} 
         />
         <Route path="/dashboard/usuario/summary." element={<Layout><Summaryguia/></Layout>} 

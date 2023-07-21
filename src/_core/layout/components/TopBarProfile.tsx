@@ -1,7 +1,6 @@
 import { useState } from "react"
 import { FaUser } from "react-icons/fa"
 import { RiArrowDownSFill } from "react-icons/ri"
-import { Link } from "react-router-dom"
 import { ModalUsers } from "../../../app/modules/home/components/modalUsers"
 import { EditProfile } from "../../../app/modules/home/components/modalEditProfile"
 
@@ -35,7 +34,6 @@ export const TopBarProfile = () => {
           <div className="dropdown-box__content box bg-white text-main text-base">
             <div className="p-2">
               <button className="mt-2 flex items-center px-3 transition duration-300 ease-in-out hover:bg-[#f1f5f8] rounded-md" onClick={()=>openModal()}>Configuración de perfil</button>
-              <Link className="un_one mt-2 mb-1 flex items-center px-3 transition duration-300 ease-in-out hover:bg-[#f1f5f8] rounded-md" to="">Cerrar sesión</Link>
             </div>
           </div>
         </div>

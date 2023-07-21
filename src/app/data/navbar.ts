@@ -1,7 +1,7 @@
 export const NavarData = [
   {
     title: "title1",
-    url: "/login",
+    url: "",
     id: 10,
   },
   {
@@ -11,7 +11,7 @@ export const NavarData = [
   },
   {
     title: "title3",
-    url: "",
+    url: "/login",
     id: 30,
   },
 ];
