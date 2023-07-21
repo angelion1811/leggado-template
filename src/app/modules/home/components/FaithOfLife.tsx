@@ -57,12 +57,12 @@ export const FaithOfLife = () => {
 
       <div className="px-2 md:px-10 flex w-full h-24 justify-between">
 
-        <button className="h-7 w-[11rem] md:w-24 rounded-md bg-main text-white text-[3vw] md:text-xs"
+        <button className="h-7 w-[8rem] md:w-24 rounded-md bg-main text-white text-[1rem] md:text-xs"
         onClick={()=>openModal2()}>
           DAR FE DE VIDA
         </button>
         
-        <button className="h-7 w-[16rem] md:w-40 rounded-md bg-main text-white text-[3vw] md:text-xs"
+        <button className="h-7 w-[10rem] md:w-40 rounded-md bg-main text-white text-[0.8rem] md:text-xs"
         onClick={()=>openModal()}>Configuracion Fe de Vida</button>
 
       </div>
