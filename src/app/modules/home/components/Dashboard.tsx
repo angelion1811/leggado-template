@@ -64,7 +64,7 @@ export const Dashboad = () => {
                       <p>Semana Pasada </p>
                       <p className="font-bold text-xl text-[rgba(2, 51, 91, 0.5)]"> • 1,199</p>
                     </div>
-                    <div className="col-2">
+                    {/*<div className="col-2 bg-[green]">
                       <div className="row">
                         <div className="col-12 flex justify-center items-center ">
                           <div className="row h-[50%] md:h-[80%] m-0 p-0 justify-center ">
@@ -80,7 +80,7 @@ export const Dashboad = () => {
                           </div>
                         </div>
                       </div>
-                    </div>
+                    </div>*/}
                   </div>
 
                   <div className="row min-w-[29rem] md: justify-center">
