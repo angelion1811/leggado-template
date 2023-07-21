@@ -17,7 +17,7 @@ export const TableRegister = ({ title, margin, details}: Props) => {
         } animate__animated animate__fadeIn`}
     >
       <div className="border-none mb-[-1px] rounded-full p-0 bg-claroWhite">
-        <h2 className=" mb-4 text-2xl md:text-5xl shadow-md">
+        <h2 className=" mb-4 text-2xl md:text-5xl">
           <button
             className={`pr-11 py-3 px-12 flex w-full `}
           >
