@@ -117,8 +117,8 @@ export const Dashboad = () => {
                           </span>
                         </div>
                         <div className="col col-8 mx-0 px-0">
-                          <p className="font-bold text-main text-md">Verde </p>
-                          <p className="font-bold text-[#4B9E65] text-lg ">5,265</p>
+                          <p className="font-bold text-main text-md">Ingreso</p>
+                          <p className="font-bold text-[#4B9E65] text-lg ">5.265</p>
                         </div>
                       </div>
                     </div>
@@ -130,8 +130,8 @@ export const Dashboad = () => {
                           </span>
                         </div>
                         <div className="col col-8 mx-0 px-0">
-                          <p className="font-bold text-main text-md">Morado </p>
-                          <p className="font-bold text-[#312976] text-lg ">1,199</p>
+                          <p className="font-bold text-main text-md">Ventas </p>
+                          <p className="font-bold text-[#312976] text-lg ">1.199</p>
                         </div>
                       </div>
                     </div>
@@ -143,8 +143,8 @@ export const Dashboad = () => {
                           </span>
                         </div>
                         <div className="col col-8 mx-0 px-0">
-                          <p className="font-bold text-main text-md">Celeste </p>
-                          <p className="font-bold text-[#F1A300] text-lg ">19,535</p>
+                          <p className="font-bold text-main text-md">Compartido </p>
+                          <p className="font-bold text-[#F1A300] text-lg ">19.535</p>
                         </div>
 
                       </div>

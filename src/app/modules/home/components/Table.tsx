@@ -32,7 +32,7 @@ export const Table = ({ title, subtitle, margin, description, link, details, tab
             <span className={`${!collapsed ? 'text-white ' : 'text-main'} text-[3.3vw] sm:text-[1.5vw] md:text-[1.2vw] font-bold text-left`}>{title}</span>
             <span className={`${!collapsed ? 'text-white ' : 'text-main'} text-[2.7vw] sm:text-[1.6vw] md:text-[1.2vw] font-bold text-right`}>{description}</span>
             
-            <div className="absolute top-[25%] right-3 text-[#85878f] text-xl">
+            <div className="absolute top-3 right-3 text-[#85878f] text-xl">
               {collapsed ? <FaPlus /> : <FaMinus />}
             </div>
           </button>

@@ -25,7 +25,7 @@ export const TableV2  = ({ title, margin, description, details}: Props) => {
             <span className={`${!collapsed ? 'text-red-400 ' : 'text-main'} text-lg w-[408px] text-left`}>{title}</span>
             <span className={`${!collapsed ? 'text-red-400 ' : 'text-white'} text-lg w-2/3 text-right`}>{description}</span>
             
-            <div className="absolute top-5 right-7 text-[#85878f] text-xl">
+            <div className="absolute top-5 right-3 text-[#85878f] text-xl">
               {collapsed ? <FaPlus /> : <FaMinus />}
             </div>
           </button>
