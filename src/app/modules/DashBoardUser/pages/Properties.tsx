@@ -373,45 +373,45 @@ export const Properties = () =>{
                     </div>
                     
                     <div className="mx-auto row flex justify-center">
-                        <PropertiesCards title="Correos electronicos" Icon={Email} cantidad="1,520$" OpenModal={openEmail}/>
+                        <PropertiesCards title="Correos electronicos" Icon={Email} cantidad="1.520€" OpenModal={openEmail}/>
 
-                        <PropertiesCards title="Telefonos moviles" Icon={Telf} cantidad="1,520$" OpenModal={openTelf}/>
+                        <PropertiesCards title="Telefonos moviles" Icon={Telf} cantidad="1.520€" OpenModal={openTelf}/>
 
-                        <PropertiesCards title="Cuentas Bancarias Tradicionales" Icon={Bank} cantidad="1,520$" OpenModal={openCuentas}/>
+                        <PropertiesCards title="Cuentas Bancarias Tradicionales" Icon={Bank} cantidad="1.520€" OpenModal={openCuentas}/>
 
-                        <PropertiesCards title="NeoBanco (Banca Digital)" Icon={NeoBanco} cantidad="1,520$" OpenModal={openNeoBank}/>
+                        <PropertiesCards title="NeoBanco (Banca Digital)" Icon={NeoBanco} cantidad="1.520€" OpenModal={openNeoBank}/>
 
-                        <PropertiesCards title="Crypto" Icon={Crypto} cantidad="1,520$" OpenModal={openCrypto}/>
+                        <PropertiesCards title="Crypto" Icon={Crypto} cantidad="1.520€" OpenModal={openCrypto}/>
 
-                        <PropertiesCards title="Exchange" Icon={Exchange} cantidad="1,520$" OpenModal={openExchange}/>
+                        <PropertiesCards title="Exchange" Icon={Exchange} cantidad="1.520€" OpenModal={openExchange}/>
 
-                        <PropertiesCards title="Hosting" Icon={Hosting} cantidad="1,520$" OpenModal={openHosting}/>
+                        <PropertiesCards title="Hosting" Icon={Hosting} cantidad="1.520€" OpenModal={openHosting}/>
 
-                        <PropertiesCards title="Webs" Icon={Webs} cantidad="1,520$" OpenModal={openWebs}/>
+                        <PropertiesCards title="Webs" Icon={Webs} cantidad="1.520€" OpenModal={openWebs}/>
 
-                        <PropertiesCards title="Acuerdos Privados" Icon={Acuerdo} cantidad="1,520$" OpenModal={openAcuerdo}/>
+                        <PropertiesCards title="Acuerdos Privados" Icon={Acuerdo} cantidad="1.520€" OpenModal={openAcuerdo}/>
 
-                        <PropertiesCards title="Empresas y sociedades" Icon={Empr} cantidad="1,520$" OpenModal={openEmpresa}/>
+                        <PropertiesCards title="Empresas y sociedades" Icon={Empr} cantidad="1.520€" OpenModal={openEmpresa}/>
 
-                        <PropertiesCards title="Afiliados" Icon={Affi} cantidad="1,520$" OpenModal={openAfiliados}/>
+                        <PropertiesCards title="Afiliados" Icon={Affi} cantidad="1.520€" OpenModal={openAfiliados}/>
 
-                        <PropertiesCards title="Deudas con terceros" Icon={Deudas} cantidad="1,520$" OpenModal={openDeudas}/>
+                        <PropertiesCards title="Deudas con terceros" Icon={Deudas} cantidad="1.520€" OpenModal={openDeudas}/>
 
-                        <PropertiesCards title="Dominios" Icon={Dominios} cantidad="1,520$" OpenModal={openDominios}/>
+                        <PropertiesCards title="Dominios" Icon={Dominios} cantidad="1.520€" OpenModal={openDominios}/>
 
-                        <PropertiesCards title="Fondos Indexados" Icon={Fondos} cantidad="1,520$" OpenModal={openFondos}/>
+                        <PropertiesCards title="Fondos Indexados" Icon={Fondos} cantidad="1.520€" OpenModal={openFondos}/>
 
-                        <PropertiesCards title="Clientes (Trabajos Pendiente)" Icon={Cliente} cantidad="1,520$" OpenModal={openClientes}/>
+                        <PropertiesCards title="Clientes (Trabajos Pendiente)" Icon={Cliente} cantidad="1.520€" OpenModal={openClientes}/>
                         
-                        <PropertiesCards title="Redes Sociales" Icon={Redes} cantidad="1,520$" OpenModal={openRedes}/>
+                        <PropertiesCards title="Redes Sociales" Icon={Redes} cantidad="1.520€" OpenModal={openRedes}/>
                         
-                        <PropertiesCards title="Gestores de Contraseña" Icon={Password} cantidad="1,520$" OpenModal={openPassword}/>
+                        <PropertiesCards title="Gestores de Contraseña" Icon={Password} cantidad="1.520€" OpenModal={openPassword}/>
                         
-                        <PropertiesCards title="Aplicaciones Lifetime" Icon={App} cantidad="1,520$" OpenModal={openAplicacion}/>
+                        <PropertiesCards title="Aplicaciones Lifetime" Icon={App} cantidad="1.520€" OpenModal={openAplicacion}/>
                         
-                        <PropertiesCards title="Documentos Importantes" Icon={Docum} cantidad="1,520$" OpenModal={openDocumentos}/>
+                        <PropertiesCards title="Documentos Importantes" Icon={Docum} cantidad="1.520€" OpenModal={openDocumentos}/>
                         
-                        <PropertiesCards title="Inmuebles" Icon={inmueble} cantidad="1,520$" OpenModal={openInmuebles}/>
+                        <PropertiesCards title="Inmuebles" Icon={inmueble} cantidad="1.520€" OpenModal={openInmuebles}/>
     
                     </div>
 
