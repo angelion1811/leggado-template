@@ -7,7 +7,7 @@ interface Props {
 export const EditModifyPlans= ({ close }:Props) => {
 
   return (
-    <div className="box-content mx-auto md:ml-[21%]  w-[77%] h-[37rem]">
+    <div className="box-content mx-auto md:ml-[15%]  w-[77%] h-[37rem]">
       <div className="box-container relative mx-auto top-[15%] w-[100%] md:w-[40%] h-[100%] bg-white rounded-md ">
 
           <div className="row m-0 p-0">
