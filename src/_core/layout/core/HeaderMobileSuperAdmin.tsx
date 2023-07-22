@@ -44,7 +44,7 @@ export const HeaderMobileSuperAdmin  = () => {
           ))}
           <li className="max-w-7xl w-full mx-auto ">
             <Link
-              to="/salir"
+              to="/login"
               className="px-5 sm:px-10 h-12 flex items-center text-white no-underline bg-transparent text-2xl"
             >
               <div>

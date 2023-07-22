@@ -47,7 +47,7 @@ export const HeaderMobile = () => {
               <div className="text-main text-lg font-semibold">Generar voluntades</div>
             </Link>
             <Link
-              to="/salir"
+              to="/login"
               className="px-5 sm:px-10 h-12 flex items-center text-white no-underline bg-transparent text-2xl"
             >
               <div>

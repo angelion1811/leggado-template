@@ -15,7 +15,7 @@ export const Sidebar = () => {
         <Link to="/salir" className="py-1 px-3 block rounded-md tooltipstered bg-white ml-3 mb-8">
           <div className="text-main text-lg font-semibold">Generar voluntades</div>
         </Link>
-        <Link to="/salir" className="side-menu text-xl tooltipstered">
+        <Link to="/login" className="side-menu text-xl tooltipstered">
           <div className="side-menu__icon">
             <ImExit stroke={"white"} />
           </div>
