@@ -4,7 +4,7 @@ import { NavarData } from "../../../data/navbar";
 import { LinkHeaderLandingPage } from "./LinkHeaderLandingPage";
 import { useTranslation } from "react-i18next";
 import Logo from '../../../../assets/media/logo/Leggado-logoasul.png'
-import { Navarprivacy } from '../../../data/navbarPrivacy';
+import { NavarDespacho } from '../../../data/navbarDespacho';
 export const HeaderLandingPage = () => {
 
   const {t} = useTranslation("HeaderLanding")
@@ -21,8 +21,8 @@ export const HeaderLandingPage = () => {
             </Link>
             <div className="lg:flex basis-auto flex-grow items-center hidden">
               <ul className="xl:flex-row ml-auto flex pl-0 mb-0 list-none">
-                {routes.indexOf("privacy") >= 0
-                  ? Navarprivacy.map(({ id, title, url }) => (
+                {routes.indexOf("Despacho") >= 0
+                  ? NavarDespacho.map(({ id, title, url }) => (
                       <LinkHeaderLandingPage key={id} title={t(title)} url={url} />)) 
                   : NavarData.map(({ id, title, url }) => (
                       <LinkHeaderLandingPage key={id} title={t(title)} url={url} />)) }

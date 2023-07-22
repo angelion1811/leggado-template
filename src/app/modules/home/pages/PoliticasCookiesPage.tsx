@@ -1,4 +1,5 @@
-import { HeaderLandingPage } from "../components/HeaderLandingPage";
+//import { HeaderLandingPage } from "../components/HeaderLandingPage";
+import { HeaderLandingPageNew } from "../components/HeaderLandingPageNew";
 import { SectionFooter } from "../components/sectionsLandingPage/Footer";
 
 import { PoliticaCookiesContent } from "../components/sectionsLandingPage/PoliticaCookiesContent";
@@ -13,7 +14,7 @@ export const PoliticaCookiesPage = () => {
   return (
 
     <>
-      <HeaderLandingPage />
+      <HeaderLandingPageNew />
       <TitleSection title={t("title")} />
       <PoliticaCookiesContent />
       <SectionFooter />

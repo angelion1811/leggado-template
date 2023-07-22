@@ -10,7 +10,7 @@ export const NavarData = [
     id: 20,
   },
   {
-    title: "title3",
+    title: "title4",
     url: "/login",
     id: 30,
   },

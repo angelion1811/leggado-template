@@ -31,6 +31,7 @@ import { Summaryguia } from "./app/modules/home/components/summaryguia";
 import { Register } from "./app/modules/home/pages/Register";
 import { LoginEmail } from "./app/modules/home/pages/LoginEmail";
 import { BeneficiariesNew } from "./app/modules/home/components/Beneficiaries copy 2";
+import { LandingPageDespacho } from "./app/modules/home/pages/LandingPageDespacho";
 
 const Router = () => {
   return (
@@ -39,6 +40,8 @@ const Router = () => {
     
       <Routes>
         <Route path="/" element={<LandingPage />} 
+        />
+        <Route path="/Despacho" element={<LandingPageDespacho />} 
         />
         <Route path="/aviso-legal" element={<AvisoLegalPage />} 
         />

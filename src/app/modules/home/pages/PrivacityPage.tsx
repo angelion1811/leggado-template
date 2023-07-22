@@ -1,4 +1,5 @@
-import { HeaderLandingPage } from "../components/HeaderLandingPage";
+//import { HeaderLandingPage } from "../components/HeaderLandingPage";
+import { HeaderLandingPageNew } from "../components/HeaderLandingPageNew";
 import { SectionFooter } from "../components/sectionsLandingPage/Footer";
 
 import { PrivacityContent } from "../components/sectionsLandingPage/PrivacityContent";
@@ -10,7 +11,7 @@ export const PrivacityPage = () => {
 
   return (
     <>
-      <HeaderLandingPage />
+      <HeaderLandingPageNew />
       <TitleSection title={t('title')} />
       <PrivacityContent />
       <SectionFooter />

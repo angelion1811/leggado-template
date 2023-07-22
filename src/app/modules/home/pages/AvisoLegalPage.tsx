@@ -1,4 +1,5 @@
-import { HeaderLandingPage } from "../components/HeaderLandingPage";
+//import { HeaderLandingPage } from "../components/HeaderLandingPage";
+import { HeaderLandingPageNew } from "../components/HeaderLandingPageNew";
 import { SectionFooter } from "../components/sectionsLandingPage/Footer";
 
 import { LegalWarningContent } from "../components/sectionsLandingPage/LegalWarningContent";
@@ -11,7 +12,7 @@ export const AvisoLegalPage = () => {
 
   return (
     <>
-      <HeaderLandingPage />
+      <HeaderLandingPageNew />
       <TitleSection title={t("title")} />
       <LegalWarningContent />
       <SectionFooter />

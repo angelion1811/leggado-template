@@ -5,12 +5,14 @@ import { useState } from "react";
 import { MenuMobileLandingPage } from '../../../../_core/layout/components/MenuMobileLandingPage';
 
 import { GiHamburgerMenu } from 'react-icons/gi'
-import { NavarData } from "../../../data/navbar";
 import { LinkHeaderLandingPage } from "./LinkHeaderLandingPage";
 import { useTranslation } from "react-i18next";
 import Logo from '../../../../assets/media/logo/Leggado-logoasul.png'
+import { NavarAlone } from '../../../data/navbarAlone';
 
 export const HeaderLandingPageNew = () => {
+
+  
   
   const [collapsed, setCollapsed] = useState(true);
 
@@ -21,12 +23,12 @@ export const HeaderLandingPageNew = () => {
       <div className="bg-transparent">
         <div className="container mx-auto pr-[15px] pl-[15px]">
           <nav className="p-0 xl:flex-row xl:justify-start xl:flex-nowrap relative flex items-center justify-between">
-            <Link to="" className="block text-3xl leading-none">
+            <Link to="/" className="block text-3xl leading-none">
               <img src={Logo} alt="" className='max-h-[50px]' />
             </Link>
             <div className="lg:flex basis-auto flex-grow items-center hidden">
               <ul className="xl:flex-row ml-auto flex pl-0 mb-0 list-none">
-                {NavarData.map(({ id, title, url }) => (
+                {NavarAlone.map(({ id, title, url }) => (
                   <LinkHeaderLandingPage key={id} title={t(title)} url={url} />
                 ))}
               </ul>
@@ -42,7 +44,7 @@ export const HeaderLandingPageNew = () => {
           </nav>
           <Collapse isOpened={!collapsed}>
               <ul className="py-5 border-t border-gray-600">
-                {NavarData.map(({ id, title, url }) => (
+                {NavarAlone.map(({ id, title, url }) => (
                   <MenuMobileLandingPage
                     key={id} 
                     title={t(title)} 
