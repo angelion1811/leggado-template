@@ -7,8 +7,7 @@ interface Props {
 export const EditModifyPlans= ({ close }:Props) => {
 
   return (
-    <div className="box-content mx-auto  w-[77%] h-[37rem]">
-      <div className="box-container relative mx-auto top-[5%] w-[100%] md:w-[50%] h-[100%] bg-white rounded-[2rem] ">
+      <div className="m-0 p-0 w-[90%] md:w-[40%] h-[37rem] bg-white rounded-[2rem] ">
 
           <div className="row m-0 p-0">
             <h1 className="col-11 text-main pl-5 pt-2 text-xl md:text-[1.5rem] font-bold text-center">Editar</h1>
@@ -56,7 +55,6 @@ export const EditModifyPlans= ({ close }:Props) => {
           </div>
 
       </div>
-    </div>
   );
 };	
 

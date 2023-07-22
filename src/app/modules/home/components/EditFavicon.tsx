@@ -7,8 +7,7 @@ interface Props {
 export const EditFavicon = ({ close }:Props) => {
 
   return (
-    <div className="box-content mx-auto relative w-[100%] h-[50rem]">
-      <div className="box-container relative md:absolute mx-auto top-[25%] right-[0] md:top-[20%] md:left-[0] w-[20rem] md:w-[30rem] h-[65%] md:h-[50%] bg-white rounded-[2rem]">
+     <div className="box-container p-1 relative md:absolute mx-auto top-[20%] right-[0] md:top-[20%] md:left-[0] w-[20rem] md:w-[30rem] h-[65%] md:h-[50%] bg-white rounded-[2rem]">
 
           <div className="row m-0 p-0">
             <h1 className="col-10 pl-16 text-main text-center text-xl md:text-[2rem] font-bold">Cambiar Favicon</h1>
@@ -23,7 +22,7 @@ export const EditFavicon = ({ close }:Props) => {
                 <div className="row m-0 p-0 h-full items-center">
                     <div className="col-12 md:col-12 h-[70%] md:h-[50%] m-0 p-0">
                       
-                      <div className="row m-0 p-0 h-[20%] md:h-[10%] justify-center">
+                      <div className="row m-0 p-0 h-[20%] md:h-[10%] justify-center mb-1">
                         <div className="col-10 m-0 p-0">
                           <h1 className="text-gray-500 text-[0.8rem]">Vista previa:</h1>
                         </div>
@@ -46,7 +45,7 @@ export const EditFavicon = ({ close }:Props) => {
                         
                         <div className="row m-0 p-0 h-[20%] md:h-[30%] items-center justify-center">
                           <div className="col-8 bg-[gray] h-full mx-2 p-0 ">
-                                <button className="bg-main rounded-lg text-white w-full h-full text-[1rem] p-0.5 ">Seleccionar Imagen</button>\
+                                <button className="bg-main rounded-lg text-white w-full h-full text-[1rem] p-0.5 ">Seleccionar Imagen</button>
                           </div>
                         </div>
                         <div className="row mt-2 m-0 p-0 h-[100%] h-[70%] justify-center">
@@ -73,7 +72,6 @@ export const EditFavicon = ({ close }:Props) => {
 
 
       </div>
-    </div>
   );
 };	
 

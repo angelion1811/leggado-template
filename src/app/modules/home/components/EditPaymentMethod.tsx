@@ -7,8 +7,7 @@ interface Props {
 export const EditPaymentMethod = ({ close }:Props) => {
 
   return (
-    <div className="box-content mx-auto relative w-[100%] h-[50rem]">
-      <div className="box-container relative md:absolute mx-auto top-[25%] right-[0] md:top-[20%] md:left-[0] w-[20rem] md:w-[30rem] h-[50%] md:h-[50%] bg-white rounded-[2rem]">
+      <div className="box-container relative md:absolute mx-auto top-[5%] right-[0] md:top-[20%] md:left-[0] w-[20rem] md:w-[30rem] h-[50%] md:h-[50%] bg-white rounded-[2rem]">
 
           <div className="row m-0 p-0">
             <h1 className="col-10 text-main pl-10 pt-5 text-xl md:text-[1.8rem] font-bold">Metodo De Pago</h1>
@@ -52,7 +51,6 @@ export const EditPaymentMethod = ({ close }:Props) => {
 
 
       </div>
-    </div>
   );
 };	
 
