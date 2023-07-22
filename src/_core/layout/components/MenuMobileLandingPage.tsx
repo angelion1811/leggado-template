@@ -11,7 +11,8 @@ export const MenuMobileLandingPage = ({ title, url, click }: Props) => {
       <Link
         to={url}
         onClick={() => click()}
-        className="px-5 sm:px-10 h-12 flex items-center text-text-gray-800 no-underline bg-transparent text-2xl"
+        className="hover:text-external font-semibold py-[29px] px-[25px] inline-block transition-all
+        duration-300 no-underline bg-transparent cursor-pointer group text-gray-800 opacity-80 text-lg"
       >
         <div className="w-full ml-3 flex items-center">{title}</div>
       </Link>

@@ -10,7 +10,7 @@ import { useTranslation } from "react-i18next";
 import Logo from '../../../../assets/media/logo/Leggado-logoasul.png'
 import { NavarAlone } from '../../../data/navbarAlone';
 
-export const HeaderLandingPageNew = () => {
+export const  HeaderLandingPageNew = () => {
 
   
   
@@ -55,7 +55,7 @@ export const HeaderLandingPageNew = () => {
                 <li className="max-w-7xl w-full mx-auto">
                   <Link
                     to='/register'
-                    className="px-5 sm:px-10 h-12 flex items-center text-text-gray-800 no-underline bg-transparent text-2xl"
+                    className="px-5 sm:px-10 h-12 flex items-center no-underline bg-transparent text-gray-800 opacity-80 text-lg"
                   >
                     <div className="w-full ml-3 flex items-center">{t("check in")}</div>
                   </Link>
