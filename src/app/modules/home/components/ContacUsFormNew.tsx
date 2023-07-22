@@ -38,7 +38,7 @@ export const ContacUsFormNew = () => {
                 {t("paragraph1")}
               </label>
               <Link
-                to=""
+                to="/privacy"
                 className="text-homeExt opacity-80 ml-1 font-medium hover:opacity-100 transition-all duration-300 text-lg"
               >
                 {t("paragraph2")}

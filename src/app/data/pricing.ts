@@ -55,7 +55,6 @@ export const PricingData: Pricing[] = [
       monthly:19,
       yearly:35
     },
-    top: true,
     opt: [
       {
         title: "Inventario actualizado",
@@ -79,7 +78,6 @@ export const PricingData: Pricing[] = [
         title: "y Albacea Digital.",
       },
     ],
-    ribbon: 'Premium'
   },
   {
     title: "Plan de Negocios",

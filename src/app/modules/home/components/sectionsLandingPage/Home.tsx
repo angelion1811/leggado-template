@@ -10,7 +10,7 @@ export const SectionHome = () => {
     <section className="relative overflow-hidden block bg-section">
       <div className="pt-[178px] pb-[110px] block">
         <div className="container mx-auto px-[15px]">
-          <div className="row">
+          <div className="row flex flex-wrap-reverse">
             <div className="col lg:col-6">
               <div className="block">
                 <TitleSection title={t("title")}/>

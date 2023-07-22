@@ -18,7 +18,7 @@ export const FooterLinks = [
 export const FooterLinksSocialNetworks = [
   {
     Icon: FaFacebookF,
-    url: "",
+    url: "https://www.facebook.com/Leggadoes",
   },
   {
     Icon: FaInstagram,
