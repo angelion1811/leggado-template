@@ -7,7 +7,6 @@ import {LinesChart2} from "../components/LineChart2"
 export const Dashboad_Scroll = () => {
     const copiar = () =>{
       navigator.clipboard.writeText('https://leggado.digital/admin')
-      alert("link copiado")
     }
 
   return (

@@ -7,7 +7,7 @@ interface Props {
 export const EditFavicon = ({ close }:Props) => {
 
   return (
-     <div className="box-container p-1 relative md:absolute mx-auto top-[20%] right-[0] md:top-[20%] md:left-[0] w-[20rem] md:w-[30rem] h-[65%] md:h-[50%] bg-white rounded-[2rem]">
+     <div className="w-[20rem] md:w-[30rem] h-[65%] md:h-[50%] bg-white rounded-[2rem]">
 
           <div className="row m-0 p-0">
             <h1 className="col-10 pl-16 text-main text-center text-xl md:text-[2rem] font-bold">Cambiar Favicon</h1>
