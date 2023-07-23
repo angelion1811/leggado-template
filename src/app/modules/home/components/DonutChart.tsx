@@ -19,10 +19,10 @@ ChartJS.register(
 
 export const DonutChart =() => {
     const midata = {
-        labels: ["", "", ""],
+        labels: ["ingresos", "ventas", "compartidos"],
         datasets:[{
-            label:"Poll",
-            data:[ 3 , 6, 7],
+            label:"cant",
+            data:[ 5.265 , 1.199, 9.535],
             backgroundColor: ["#4B9E65", "#312976", "#F1A300"],
         }]
         
@@ -32,7 +32,7 @@ export const DonutChart =() => {
     
     };
 
-    return <Doughnut className='col col-12 md:col-10 justify-center min-h-[15rem] max-h-[15rem]  md:max-h-[18rem] md:min-h-[18rem]' data={midata} options={misoptions}/>
+    return <Doughnut className='min-h-[15rem] md:min-h-[18rem] ' data={midata} options={misoptions}/>
 }
 
 export default DonutChart;

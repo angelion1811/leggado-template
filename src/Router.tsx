@@ -32,6 +32,7 @@ import { Register } from "./app/modules/home/pages/Register";
 import { LoginEmail } from "./app/modules/home/pages/LoginEmail";
 import { BeneficiariesNew } from "./app/modules/home/components/Beneficiaries copy 2";
 import { LandingPageDespacho } from "./app/modules/home/pages/LandingPageDespacho";
+import { Dashboad_Scroll } from "./app/modules/home/components/Dashboard_Scroll";
 
 const Router = () => {
   return (
@@ -106,7 +107,7 @@ const Router = () => {
         <Route path="/dashboard/superadmin/plans" element={ <LayoutSuperAdmin> <Plans /> </LayoutSuperAdmin> } 
         />  
 
-        <Route path="dashboard/affiliates" element={<Layoutdashboard> <Dashboad/> </Layoutdashboard>}
+        <Route path="dashboard/affiliates" element={<Layoutdashboard> <Dashboad_Scroll/> </Layoutdashboard>}
         />
       
       </Routes>

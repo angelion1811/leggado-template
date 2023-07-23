@@ -15,7 +15,7 @@ export const Dashboad_Scroll = () => {
                       <h1 className="text-base xl:text-[1.5vw]  font-bold font-sans text-main">DESCRIPCIÓN GENERAL</h1>
                     </div>
 
-                    <div className="col-2 flex justify-center items-center ">
+                    {/*<div className="col-2 flex justify-center items-center ">
                       <div className="row h-[50%] md:h-[80%] m-0 p-0 justify-center ">
                         <select className="col-12 border border-main outline-none rounded-lg ">
                           <option value="Lunes">Lunes</option>
@@ -27,7 +27,7 @@ export const Dashboad_Scroll = () => {
                           <option value="Domingo">Domingo</option>
                         </select>
                       </div>
-                    </div>
+                    </div>*/}
           </div>
 
           <div className="box-container mx-auto row flex justify-center">
@@ -48,71 +48,72 @@ export const Dashboad_Scroll = () => {
         </section>
 
         <div className="row mt-10 m-0 p-0 gap-[100%] md:gap-[3%] justify-center">
+
           <div className="col-10 xl:col-7 bg-white rounded-3xl drop-shadow-md "> 
               <div  className="row  justify-center">
                 <div className="col col-11">
                 
-                <div className="row h-[5%]  justify-start">
-                  <div className="col-10 p-2 pl-1">
-                    <h1 className="text-base xl:text-[1.5vw]  font-bold font-sans text-main">Estadísticas de ganancias</h1>
+                  <div className="row justify-start">
+                    <div className="col-10 p-2 pl-1">
+                      <h1 className="text-base xl:text-[1.5vw]  font-bold font-sans text-main">Estadísticas de ganancias</h1>
+                    </div>
                   </div>
-                </div>
-                
-                <div className="row h-[5%]  justify-center ">
-                    <div className="col-6 text-center">
-                      <p>Esta Semana </p>
-                      <p className="font-bold text-xl text-[rgba(37, 41, 88, 0.5)]">• 5,265</p>
-                    </div>
-                    <div className="col-6 text-center">
-                      <p>Semana Pasada </p>
-                      <p className="font-bold text-xl text-[rgba(2, 51, 91, 0.5)]"> • 1,199</p>
-                    </div>
-                    {/*<div className="col-2 bg-[green]">
-                      <div className="row">
-                        <div className="col-12 flex justify-center items-center ">
-                          <div className="row h-[50%] md:h-[80%] m-0 p-0 justify-center ">
-                            <select className="col-12 border border-main outline-none rounded-lg ">
-                              <option value="Lunes">Lunes</option>
-                              <option value="Martes">Martes</option>
-                              <option value="Miercoles">Miercoles</option>
-                              <option value="Jueves">Jueves</option>
-                              <option value="Viernes">Viernes</option>
-                              <option value="Sabado">Sabado</option>
-                              <option value="Domingo">Domingo</option>
-                            </select>
+                  
+                  <div className="mt-5 row justify-center ">
+                      <div className="col-6 text-center">
+                        <p>Esta Semana </p>
+                        <p className="font-bold text-xl text-[rgba(37, 41, 88, 0.5)]">• 5,265</p>
+                      </div>
+                      <div className="col-6 text-center">
+                        <p>Semana Pasada </p>
+                        <p className="font-bold text-xl text-[rgba(2, 51, 91, 0.5)]"> • 1,199</p>
+                      </div>
+                      {/*<div className="col-2 bg-[green]">
+                        <div className="row">
+                          <div className="col-12 flex justify-center items-center ">
+                            <div className="row h-[50%] md:h-[80%] m-0 p-0 justify-center ">
+                              <select className="col-12 border border-main outline-none rounded-lg ">
+                                <option value="Lunes">Lunes</option>
+                                <option value="Martes">Martes</option>
+                                <option value="Miercoles">Miercoles</option>
+                                <option value="Jueves">Jueves</option>
+                                <option value="Viernes">Viernes</option>
+                                <option value="Sabado">Sabado</option>
+                                <option value="Domingo">Domingo</option>
+                              </select>
+                            </div>
                           </div>
                         </div>
-                      </div>
-                    </div>*/}
+                      </div>*/}
                   </div>
 
-                <div className="row h-[90%] justify-center">
+                  <div className="row justify-center">
                     <div className="col col-12">
-                      <div className="row justify-center ">
+                      <div className="row justify-center">
                         
                           <LinesChart2/>
                         
                       </div>
                     </div>
+                  </div>
+
                 </div>
-              
-              </div>
             </div>
             
           </div>
-          <div className="col-12 xl:col-4 mt-2 md:mt-5 xl:mt-0 bg-white rounded-3xl drop-shadow-md"> 
-              <div  className="row">
-                <div className="col-10 p-2 pl-10">
+          <div className="col-10 xl:col-4 mt-2 md:mt-5 xl:mt-0 bg-white rounded-3xl drop-shadow-md"> 
+              <div  className="row justify-center">
+                <div className="col-10 p-2 pl-1">
                   <h1 className="text-base xl:text-[1.5vw]  font-bold font-sans text-main">DESCRIPCIÓN GENERAL</h1>
                 </div>
                 <div className="col col-12">
                   <div className="row justify-center">
                       <DonutChart/>
-
-                  </div>
                 </div>
-                <div className="col col-12 justify-center py-5">
-                  <div className="row justify-center pl-5">
+                </div>
+                <div className="col col-12 justify-center py-2">
+                  <div className="row justify-center">
+
                     <div className="col-3">
                       <div className="row">
                         <div className="col col-1 justify-center items-center">
@@ -121,12 +122,12 @@ export const Dashboad_Scroll = () => {
                           </span>
                         </div>
                         <div className="col col-8 mx-0 px-0">
-                          <p className="font-bold text-main text-md">Ingreso</p>
+                          <p className="font-bold text-main text-xs md:text-md">Ingreso</p>
                           <p className="font-bold text-[#4B9E65] text-lg ">5.265</p>
                         </div>
                       </div>
                     </div>
-                    <div className="col-3">
+                    <div className="col-3 ">
                       <div className="row">
                         <div className="col col-1 justify-center items-center">
                           <span className="text-center text-3xl text-[#312976] font-bold">
@@ -134,12 +135,12 @@ export const Dashboad_Scroll = () => {
                           </span>
                         </div>
                         <div className="col col-8 mx-0 px-0">
-                          <p className="font-bold text-main text-md">Ventas </p>
+                          <p className="font-bold text-main text-xs md:text-md">Ventas </p>
                           <p className="font-bold text-[#312976] text-lg ">1.199</p>
                         </div>
                       </div>
                     </div>
-                    <div className="col-3">
+                    <div className="col-3 ">
                       <div className="row">
                         <div className="col col-1 justify-center items-center">
                           <span className="text-center text-3xl text-[#F1A300] font-bold">
@@ -147,7 +148,7 @@ export const Dashboad_Scroll = () => {
                           </span>
                         </div>
                         <div className="col col-8 mx-0 px-0">
-                          <p className="font-bold text-main text-md">Compartido </p>
+                          <p className="font-bold text-main text-xs md:text-md">Compartido </p>
                           <p className="font-bold text-[#F1A300] text-lg ">19.535</p>
                         </div>
 
@@ -158,8 +159,9 @@ export const Dashboad_Scroll = () => {
                 </div>
               </div>
             </div>
+        </div>
 
-          <div className="row mt-10 m-0 p-0 gap-[10%] justify-center">
+        <div className="row mt-10 m-0 p-0 gap-[10%] justify-center">
             <div className="col-8 min-h-[8vh] bg-white rounded-3xl drop-shadow-md">
               <div className="row m-0 p-0 h-[100%]">
                 
@@ -194,7 +196,8 @@ export const Dashboad_Scroll = () => {
               </div>
             </div>
           </div>
-        </div>
+
+
     </>
   );
 };

@@ -10,12 +10,12 @@ export const Dashboad = () => {
       
         
         <section className="mx-auto bg-white rounded-3xl drop-shadow-md p-3">
-          <div className="row m-0 mb-5 p-0  gap-[40%]">
+          <div className="row m-0 mb-5 p-0 gap-[40%]">
                     <div className="col-5 p-2 pl-10">
                       <h1 className="text-base xl:text-[1.5vw]  font-bold font-sans text-main">DESCRIPCIÓN GENERAL</h1>
                     </div>
 
-                    <div className="col-2 flex justify-center items-center ">
+                    {/*<div className="col-2 flex justify-center items-center ">
                       <div className="row h-[50%] md:h-[80%] m-0 p-0 justify-center ">
                         <select className="col-12 border border-main outline-none rounded-lg ">
                           <option value="Lunes">Lunes</option>
@@ -27,7 +27,7 @@ export const Dashboad = () => {
                           <option value="Domingo">Domingo</option>
                         </select>
                       </div>
-                    </div>
+                    </div>*/}
           </div>
 
           <div className="box-container mx-auto row flex justify-center">
