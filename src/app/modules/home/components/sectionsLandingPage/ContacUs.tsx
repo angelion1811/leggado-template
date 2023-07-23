@@ -4,7 +4,7 @@ import { ContacUsInfo } from "../ContacUsInfo"
 
 export const SectionContacUs = () => {
   return (
-    <section className="block pt-24 pb-12 bg-formContact bg-center bg-no-repeat relative z-30">
+    <section id="contact" className="block pt-24 pb-12 bg-formContact bg-center bg-no-repeat relative z-30">
       <div className="container mx-auto px-[15px] z-20 relative">
         <div className="row justify-center mb-12">
           <div className="col lg:col-12">

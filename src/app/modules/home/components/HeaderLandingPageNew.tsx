@@ -23,7 +23,7 @@ export const  HeaderLandingPageNew = () => {
       <div className="bg-transparent">
         <div className="container mx-auto pr-[15px] pl-[15px]">
           <nav className="p-0 xl:flex-row xl:justify-start xl:flex-nowrap relative flex items-center justify-between">
-            <Link to="/" className="block text-3xl leading-none">
+            <Link to="" className="block text-3xl leading-none">
               <img src={Logo} alt="" className='max-h-[50px]' />
             </Link>
             <div className="lg:flex basis-auto flex-grow items-center hidden">
@@ -34,7 +34,7 @@ export const  HeaderLandingPageNew = () => {
               </ul>
               <div>
                 <Link to='/register' className="ml-[30px] py-[9px] px-[29px] bg-transparent font-semibold rounded-full
-                transition-all duration-300 text-lg cursor-pointer overflow-visible border border-gray-800 text-gray-800 opacity-80 inline-block">{t("check in")}</Link>
+                transition-all duration-300 text-base cursor-pointer overflow-visible border border-gray-800 text-gray-800 opacity-80">{t("check in")}</Link>
               </div>
             </div>
             <button className='relative inline-block py-5 px-[25px] text-2xl lg:hidden text-gray-800 outline-none'

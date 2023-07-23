@@ -1,18 +1,18 @@
 export const NavarDespacho = [
   {
     title: "title1",
-    url: "",
+    url: "#plans",
     id: 10,
   },
   {
     title: "title2",
-    url: "",
+    url: "#contact",
     id: 20,
   },
   
   {
     title: "title3",
-    url: "",
+    url: "#affil",
     id: 30,
   },
   {
