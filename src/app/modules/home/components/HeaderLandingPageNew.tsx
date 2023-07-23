@@ -23,7 +23,7 @@ export const  HeaderLandingPageNew = () => {
       <div className="bg-transparent">
         <div className="container mx-auto pr-[15px] pl-[15px]">
           <nav className="p-0 xl:flex-row xl:justify-start xl:flex-nowrap relative flex items-center justify-between">
-            <Link to="" className="block text-3xl leading-none">
+            <Link to="/" className="block text-3xl leading-none">
               <img src={Logo} alt="" className='max-h-[50px]' />
             </Link>
             <div className="lg:flex basis-auto flex-grow items-center hidden">
