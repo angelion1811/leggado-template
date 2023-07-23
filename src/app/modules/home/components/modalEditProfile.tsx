@@ -10,11 +10,11 @@ export const EditProfile = ({ close }:Props) => {
   const Icon = edit
   
   return (
-    <div className="mx-auto mt-[10%] md:mt-[3%] max-w-[70%] md:max-w-[27rem] min-h-[38rem] md:min-h-[36rem] bg-white rounded-[2rem]">
-      <div className="m-auto">
+    <div className="w-[100%] h-[100] flex justify-center">
+      <div className="w-[80%] md:w-[28%] bg-white rounded-[2rem]">
         
         <div className="flex">
-          <h1 className="w-[90%] pl-3 text-main text-xl font-bold">Ajustes</h1>
+          <h1 className="w-[90%] pl-8 text-main text-xl font-bold">Ajustes</h1>
           <button onClick={() => close()} className="w-[10%] text-main text-xl">x</button>
         </div>
         
@@ -65,7 +65,7 @@ export const EditProfile = ({ close }:Props) => {
               <option value=""></option>
             </select>
             
-            <label htmlFor="deathInsurance" className="text-base text-main font-bold">Seguro de Decesos</label>
+            {/*<label htmlFor="deathInsurance" className="text-base text-main font-bold">Seguro de Decesos</label>
             <select name="deathInsurance" className="w-[65%] md:w-[20%] outline-none border-2">
               <option value="si">si</option>
               <option value="no">no</option>
@@ -75,7 +75,7 @@ export const EditProfile = ({ close }:Props) => {
             <select name="will" className="w-[65%] md:w-[20%] outline-none border-2">
               <option value="si">si</option>
               <option value="no">no</option>
-            </select>
+            </select>*/}
 
             <input className="ml-[38%] md:ml-36 mt-5 mb-5 md:mt-1 bg-main py-1 rounded-md text-white w-[25%]" type="submit" value="Guardar" />
           </div>

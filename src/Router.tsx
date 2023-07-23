@@ -23,7 +23,7 @@ import { Plans } from "./app/modules/home/components/plans";
 import { Settings } from "./app/modules/home/components/Settings";
 import { StartSuperAdmin } from "./app/modules/home/components/StartSuperAdmin";
 import { Layoutdashboard } from "./_core/layout/core/index4";
-import { Dashboad } from "./app/modules/home/components/Dashboard";
+//import { Dashboad } from "./app/modules/home/components/Dashboard";
 import { Beneficiariesguia } from "./app/modules/home/components/Beneficiaries copy";
 import Propertiesguia from "./app/modules/DashBoardUser/pages/Propertiesguia";
 import { FaithOfLifeguia } from "./app/modules/home/components/FaithOfLife copy";
