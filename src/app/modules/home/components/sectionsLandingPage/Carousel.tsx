@@ -33,7 +33,7 @@ export const SectionCarousel = () => {
               infiniteLoop={true}
               showThumbs={false}
               showStatus={false}
-              autoPlay={false}
+              autoPlay={true}
               centerMode={true}
               centerSlidePercentage={75}
               onChange={(index) => setSelected(index)}
