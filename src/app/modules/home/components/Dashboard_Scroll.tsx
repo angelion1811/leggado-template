@@ -5,6 +5,11 @@ import { ReactComponent as Share } from "../../../../assets/media/svg/share.svg"
 import {DonutChart} from "../components/DonutChart"
 import {LinesChart2} from "../components/LineChart2"
 export const Dashboad_Scroll = () => {
+    const copiar = () =>{
+      navigator.clipboard.writeText('https://leggado.digital/admin')
+      alert("link copiado")
+    }
+
   return (
     <>
       
@@ -161,34 +166,35 @@ export const Dashboad_Scroll = () => {
             </div>
         </div>
 
-        <div className="row mt-10 m-0 p-0 gap-[10%] justify-center">
-            <div className="col-8 min-h-[8vh] bg-white rounded-3xl drop-shadow-md">
-              <div className="row m-0 p-0 h-[100%]">
+        <div className="row mt-10 m-0 p-0 justify-center">
+            <div className="col-10 bg-white rounded-3xl drop-shadow-md">
+              <div className="row m-0 p-0 justify-center items-center">
                 
-              <div className="invisible md:visible col-2 ">
-                  <div className="row m-0 h-[100%] p-0 justify-center items-center">
-                    <div className="col-8 h-[73%] m-0 p-0 rounded-full flex justify-center items-center">
-                        <Copy className="w-[50%] h-[50%] fill-main"/>
+              <div className="col-1">
+                  <div className="row m-2 p-0 justify-center cursor-pointer"
+                  onClick={()=> copiar()}>
+                    <div className="col-8 md:col-4 m-0 p-0 flex justify-center items-center">
+                        <Copy className="w-[100%] h-[100%] fill-main"/>
                     </div>
                   </div>
                 </div>
 
-                <div className="col-12 md:col-8 text-[3.6vw] md:text-[1.7vw] text-main font-bold flex justify-center items-center">
-                  <h1 className="">https://leggado.digital/admin</h1>
+                <div className="col-7 md:col-9 flex justify-center items-center">
+                  <h1 id="leggado" className="h1 text-[3vw] md:text-[1.7vw] text-main font-bold">https://leggado.digital/admin</h1>
                 </div>
                 
                 <div className="invisible md:visible col-1">
-                  <div className="row m-0 h-[100%] p-0 justify-center items-center">
-                    <div className="col-8 h-[30%] lg:h-[45%] m-0 p-0 rounded-full bg-main flex justify-center items-center">
-                        <Copy className="w-[50%] h-[50%] fill-white"/>
+                  <div className="row m-2 p-0 justify-center cursor-pointer">
+                    <div className="col-6 m-0 p-0 rounded-full bg-main flex justify-center items-center">
+                        <Copy className="w-[100%] h-[50%] fill-white"/>
                     </div>
                   </div>
                 </div>
                   
-                <div className=" invisible md:visible col-1">
-                  <div className="row m-0 h-[100%] p-0 justify-center items-center">
-                    <div className="col-8 h-[30%] lg:h-[45%] m-0 p-0 rounded-full bg-main flex justify-center items-center">
-                        <Share className="w-[50%] h-[50%] fill-white"/>
+                <div className="col-1">
+                  <div className="row m-0 md:m-2 p-0 justify-center cursor-pointer">
+                    <div className="col-8 md:col-6 m-0 p-0 rounded-full bg-main flex justify-center items-center">
+                        <Share className="w-[100%] h-[50%] fill-white"/>
                     </div>
                   </div>
                 </div>
