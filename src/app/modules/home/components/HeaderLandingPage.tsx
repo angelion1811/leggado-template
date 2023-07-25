@@ -25,7 +25,7 @@ export const HeaderLandingPage = () => {
             </Link>
             <div className="lg:flex basis-auto flex-grow items-center hidden">
               <ul className="xl:flex-row ml-auto flex pl-0 mb-0 list-none">
-                {routes.indexOf("Despacho") >= 0
+                {routes.indexOf("despacho") >= 0
                   ? NavarDespacho.map(({ id, title, url }) => (
                       <LinkHeaderLandingPage key={id} title={t(title)} url={url} />)) 
                   : NavarData.map(({ id, title, url }) => (

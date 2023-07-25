@@ -42,7 +42,7 @@ const Router = () => {
       <Routes>
         <Route path="/" element={<LandingPage />} 
         />
-        <Route path="/Despacho" element={<LandingPageDespacho />} 
+        <Route path="/despacho" element={<LandingPageDespacho />} 
         />
         <Route path="/aviso-legal" element={<AvisoLegalPage />} 
         />
