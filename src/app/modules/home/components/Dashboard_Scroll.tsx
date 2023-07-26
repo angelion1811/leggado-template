@@ -60,7 +60,7 @@ export const  Dashboad_Scroll = () => {
                 <div className="col col-11">
                 
                   <div className="row justify-start">
-                    <div className="col-10 p-2 pl-1">
+                    <div className="col-12 p-2 pl-1 ">
                       <h1 className="text-base xl:text-[1.5vw]  font-bold font-sans text-main">Estadísticas de ganancias</h1>
                     </div>
                   </div>
@@ -121,41 +121,41 @@ export const  Dashboad_Scroll = () => {
                   <div className="row justify-center">
 
                     <div className="col-4 pl-0">
-                      <div className="row">
-                        <div className="col col-1 justify-center items-center">
+                      <div className="row px-0">
+                        <div className="un_one col col-1 justify-center items-center">
                           <span className="text-center text-3xl text-[#4B9E65] font-bold">
                           •
                           </span>
                         </div>
                         <div className="col col-7 mx-0 px-0">
-                          <p className="font-bold text-main text-xs md:text-md">Ingreso</p>
-                          <p className="font-bold text-[#4B9E65] text-lg ">5.265</p>
+                          <p className="font-bold text-main text-[0.7rem] md:text-md">Ingreso</p>
+                          <p className="font-bold text-[#4B9E65] text-[0.7rem] md:text-lg ">5.265</p>
                         </div>
                       </div>
                     </div>
                     <div className="col-4 pl-0">
-                      <div className="row">
-                        <div className="col col-1 justify-center items-center">
+                      <div className="row px-0">
+                        <div className="un_one col col-1 justify-center items-center">
                           <span className="text-center text-3xl text-[#312976] font-bold">
                           •
                           </span>
                         </div>
                         <div className="col col-7 mx-0 px-0">
-                          <p className="font-bold text-main text-xs md:text-md">Ventas </p>
-                          <p className="font-bold text-[#312976] text-lg ">1.199</p>
+                          <p className="font-bold text-main text-[0.7rem] md:text-md">Ventas </p>
+                          <p className="font-bold text-[#312976] text-[0.7rem] md:text-lg">1.199</p>
                         </div>
                       </div>
                     </div>
                     <div className="col-4 pl-0">
-                      <div className="row">
-                        <div className="col col-1 justify-center items-center">
+                      <div className="row px-0">
+                        <div className="un_one col col-1  justify-center items-center">
                           <span className="text-center text-3xl text-[#F1A300] font-bold">
                           •
                           </span>
                         </div>
                         <div className="col col-7 mx-0 px-0">
-                          <p className="font-bold text-main text-xs md:text-md">Compartido </p>
-                          <p className="font-bold text-[#F1A300] text-lg ">19.535</p>
+                          <p className="font-bold text-main text-[0.7rem] md:text-md">Compartido </p>
+                          <p className="font-bold text-[#F1A300] text-[0.7rem] md:text-lg">19.535</p>
                         </div>
 
                       </div>

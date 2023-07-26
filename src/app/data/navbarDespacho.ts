@@ -5,16 +5,17 @@ export const NavarDespacho = [
     id: 10,
   },
   {
-    title: "title2",
-    url: "#contact",
-    id: 20,
-  },
-  
-  {
     title: "title3",
     url: "#affil",
+    id: 20,
+  },
+  {
+    title: "title2",
+    url: "#contact",
     id: 30,
   },
+  
+ 
   {
     title: "title4",
     url: "/login",
