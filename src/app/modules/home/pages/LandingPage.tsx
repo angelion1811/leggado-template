@@ -18,7 +18,7 @@ export const LandingPage = () => {
   return (
     <>
       <HeaderLandingPage />
-      <main className="overflow-x-hidden">
+      <main className=" overflow-x-hidden overflow-y-auto">
         <SectionHome />
         {/*<SectionFreeTrials />*/}
         <SectionInformative />
