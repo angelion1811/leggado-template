@@ -55,8 +55,8 @@ export const  Dashboad_Scroll = () => {
 
         <div className="row mt-10 m-0 p-0 gap-[100%] md:gap-[3%] justify-center">
 
-          <div className="col-12 xl:col-7 bg-white rounded-3xl drop-shadow-md "> 
-              <div  className="row  justify-center">
+          <div className="col-12 xl:col-7 bg-white rounded-3xl drop-shadow-md overflow-auto"> 
+              <div  className="row justify-center">
                 <div className="col col-11">
                 
                   <div className="row justify-start">
@@ -93,8 +93,8 @@ export const  Dashboad_Scroll = () => {
                       </div>*/}
                   </div>
 
-                  <div className="row justify-center">
-                    <div className="col col-12 ">
+                  <div className="row min-w-[29rem] md: justify-center">
+                    <div className="col col-12">
                       <div className="row justify-center">
                         
                           <LinesChart2/>
