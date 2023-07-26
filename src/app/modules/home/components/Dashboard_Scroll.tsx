@@ -6,7 +6,9 @@ import {DonutChart} from "../components/DonutChart"
 import {LinesChart2} from "../components/LineChart2"
 export const  Dashboad_Scroll = () => {
     const copiar = () =>{
+      alert("Copiado");
       navigator.clipboard.writeText('https://leggado.digital/admin')
+
     }
 
   return (
@@ -92,8 +94,8 @@ export const  Dashboad_Scroll = () => {
                   </div>
 
                   <div className="row justify-center">
-                    <div className="col col-12">
-                      <div className="row justify-center">
+                    <div className="col col-12 ">
+                      <div className="row justify-center min-h-[600px]">
                         
                           <LinesChart2/>
                         
@@ -105,7 +107,7 @@ export const  Dashboad_Scroll = () => {
             </div>
             
           </div>
-          <div className="col-10 xl:col-4 mt-2 md:mt-5 xl:mt-0 bg-white rounded-3xl drop-shadow-md"> 
+          <div className="col-12 xl:col-4 mt-2 md:mt-5 xl:mt-0 bg-white rounded-3xl drop-shadow-md"> 
               <div  className="row justify-center">
                 <div className="col-10 p-2 pl-1">
                   <h1 className="text-base xl:text-[1.5vw]  font-bold font-sans text-main">DESCRIPCIÓN GENERAL</h1>
@@ -118,40 +120,40 @@ export const  Dashboad_Scroll = () => {
                 <div className="col col-12 justify-center py-2">
                   <div className="row justify-center">
 
-                    <div className="col-3">
+                    <div className="col-4 pl-0">
                       <div className="row">
                         <div className="col col-1 justify-center items-center">
                           <span className="text-center text-3xl text-[#4B9E65] font-bold">
                           •
                           </span>
                         </div>
-                        <div className="col col-8 mx-0 px-0">
+                        <div className="col col-7 mx-0 px-0">
                           <p className="font-bold text-main text-xs md:text-md">Ingreso</p>
                           <p className="font-bold text-[#4B9E65] text-lg ">5.265</p>
                         </div>
                       </div>
                     </div>
-                    <div className="col-3 ">
+                    <div className="col-4 pl-0">
                       <div className="row">
                         <div className="col col-1 justify-center items-center">
                           <span className="text-center text-3xl text-[#312976] font-bold">
                           •
                           </span>
                         </div>
-                        <div className="col col-8 mx-0 px-0">
+                        <div className="col col-7 mx-0 px-0">
                           <p className="font-bold text-main text-xs md:text-md">Ventas </p>
                           <p className="font-bold text-[#312976] text-lg ">1.199</p>
                         </div>
                       </div>
                     </div>
-                    <div className="col-3 ">
+                    <div className="col-4 pl-">
                       <div className="row">
                         <div className="col col-1 justify-center items-center">
                           <span className="text-center text-3xl text-[#F1A300] font-bold">
                           •
                           </span>
                         </div>
-                        <div className="col col-8 mx-0 px-0">
+                        <div className="col col-7 mx-0 px-0">
                           <p className="font-bold text-main text-xs md:text-md">Compartido </p>
                           <p className="font-bold text-[#F1A300] text-lg ">19.535</p>
                         </div>
@@ -182,7 +184,7 @@ export const  Dashboad_Scroll = () => {
                   <h1 id="leggado" className="h1 text-[3vw] md:text-[1.7vw] text-main font-bold">https://leggado.digital/admin</h1>
                 </div>
                 
-                <div className="col-1">
+                <div className="col-1"  onClick={()=> copiar()}>
                   <div className="row m-0 md:m-2 p-0 justify-center cursor-pointer">
                     <div className="col-8 md:col-6 m-0 p-0 rounded-full bg-main flex justify-center items-center">
                         <Copy className="w-[100%] h-[50%] fill-white"/>
