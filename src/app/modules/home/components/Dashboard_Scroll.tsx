@@ -184,7 +184,7 @@ export const  Dashboad_Scroll = () => {
                   <h1 id="leggado" className="h1 text-[3vw] md:text-[1.7vw] text-main font-bold">https://leggado.digital/admin</h1>
                 </div>
                 
-                <div className="col-1"  onClick={()=> copiar()}>
+                <div className="col-1 ml-4 md:ml-0"  onClick={()=> copiar()}>
                   <div className="row m-0 md:m-2 p-0 justify-center cursor-pointer">
                     <div className="col-8 md:col-6 m-0 p-0 rounded-full bg-main flex justify-center items-center">
                         <Copy className="w-[100%] h-[50%] fill-white"/>
