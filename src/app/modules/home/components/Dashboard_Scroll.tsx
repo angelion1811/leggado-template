@@ -95,7 +95,7 @@ export const  Dashboad_Scroll = () => {
 
                   <div className="row justify-center">
                     <div className="col col-12 ">
-                      <div className="row justify-center min-h-[600px]">
+                      <div className="row justify-center">
                         
                           <LinesChart2/>
                         
@@ -146,7 +146,7 @@ export const  Dashboad_Scroll = () => {
                         </div>
                       </div>
                     </div>
-                    <div className="col-4 pl-">
+                    <div className="col-4 pl-0">
                       <div className="row">
                         <div className="col col-1 justify-center items-center">
                           <span className="text-center text-3xl text-[#F1A300] font-bold">
