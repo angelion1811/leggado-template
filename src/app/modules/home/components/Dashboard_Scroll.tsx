@@ -122,7 +122,7 @@ export const  Dashboad_Scroll = () => {
 
                     <div className="col-4 pl-0">
                       <div className="row px-0">
-                        <div className="un_one col col-1 justify-center items-center">
+                        <div className="col col-1 justify-center items-center">
                           <span className="text-center text-3xl text-[#4B9E65] font-bold">
                           •
                           </span>
@@ -135,7 +135,7 @@ export const  Dashboad_Scroll = () => {
                     </div>
                     <div className="col-4 pl-0">
                       <div className="row px-0">
-                        <div className="un_one col col-1 justify-center items-center">
+                        <div className="col col-1 justify-center items-center">
                           <span className="text-center text-3xl text-[#312976] font-bold">
                           •
                           </span>
@@ -148,7 +148,7 @@ export const  Dashboad_Scroll = () => {
                     </div>
                     <div className="col-4 pl-0">
                       <div className="row px-0">
-                        <div className="un_one col col-1  justify-center items-center">
+                        <div className="col col-1  justify-center items-center">
                           <span className="text-center text-3xl text-[#F1A300] font-bold">
                           •
                           </span>
