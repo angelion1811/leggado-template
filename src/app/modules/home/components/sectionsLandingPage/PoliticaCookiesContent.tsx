@@ -10,7 +10,7 @@ export const PoliticaCookiesContent = () => {
   const {t} = useTranslation("PoliticaCookies")
   
   return (
-    <section className="pb-14 pt-6 block bg-white">
+    <section className="pb-14 pt-6 block bg-[red]">
       <div className="container mx-auto px-[5px]">
         <div className="row">
           <div className="col md:col-12">

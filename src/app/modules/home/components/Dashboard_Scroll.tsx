@@ -4,7 +4,7 @@ import { ReactComponent as Copy } from "../../../../assets/media/svg/copy.svg";
 import { ReactComponent as Share } from "../../../../assets/media/svg/share.svg";
 import {DonutChart} from "../components/DonutChart"
 import {LinesChart2} from "../components/LineChart2"
-export const Dashboad_Scroll = () => {
+export const  Dashboad_Scroll = () => {
     const copiar = () =>{
       navigator.clipboard.writeText('https://leggado.digital/admin')
     }
@@ -53,7 +53,7 @@ export const Dashboad_Scroll = () => {
 
         <div className="row mt-10 m-0 p-0 gap-[100%] md:gap-[3%] justify-center">
 
-          <div className="col-10 xl:col-7 bg-white rounded-3xl drop-shadow-md "> 
+          <div className="col-12 xl:col-7 bg-white rounded-3xl drop-shadow-md "> 
               <div  className="row  justify-center">
                 <div className="col col-11">
                 
@@ -182,15 +182,15 @@ export const Dashboad_Scroll = () => {
                   <h1 id="leggado" className="h1 text-[3vw] md:text-[1.7vw] text-main font-bold">https://leggado.digital/admin</h1>
                 </div>
                 
-                <div className="invisible md:visible col-1">
-                  <div className="row m-2 p-0 justify-center cursor-pointer">
-                    <div className="col-6 m-0 p-0 rounded-full bg-main flex justify-center items-center">
+                <div className="col-1">
+                  <div className="row m-0 md:m-2 p-0 justify-center cursor-pointer">
+                    <div className="col-8 md:col-6 m-0 p-0 rounded-full bg-main flex justify-center items-center">
                         <Copy className="w-[100%] h-[50%] fill-white"/>
                     </div>
                   </div>
                 </div>
                   
-                <div className="col-1">
+                <div className="invisible md:visible  col-1">
                   <div className="row m-0 md:m-2 p-0 justify-center cursor-pointer">
                     <div className="col-8 md:col-6 m-0 p-0 rounded-full bg-main flex justify-center items-center">
                         <Share className="w-[100%] h-[50%] fill-white"/>
