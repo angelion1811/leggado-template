@@ -171,7 +171,7 @@ export const  Dashboad_Scroll = () => {
             <div className="col-10 bg-white rounded-3xl drop-shadow-md">
               <div className="row m-0 p-0 justify-center items-center">
                 
-              <div className="col-1">
+              <div className="invisible md:visible col-1">
                   <div className="row m-2 p-0 justify-center cursor-pointer"
                   onClick={()=> copiar()}>
                     <div className="col-8 md:col-4 m-0 p-0 flex justify-center items-center">
