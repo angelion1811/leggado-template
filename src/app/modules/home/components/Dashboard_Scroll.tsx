@@ -1,7 +1,7 @@
 import { DashboardCards } from "./DashboardCards";
 import { DashboardCardInfo } from "../../../data/DashboardCardInfo";
 import { ReactComponent as Copy } from "../../../../assets/media/svg/copy.svg";
-import { ReactComponent as Share } from "../../../../assets/media/svg/share.svg";
+//import { ReactComponent as Share } from "../../../../assets/media/svg/share.svg";
 import {DonutChart} from "../components/DonutChart"
 import {LinesChart2} from "../components/LineChart2"
 export const  Dashboad_Scroll = () => {
@@ -192,13 +192,13 @@ export const  Dashboad_Scroll = () => {
                   </div>
                 </div>
                   
-                <div className="invisible md:visible  col-1">
+               {/* <div className="invisible md:visible  col-1">
                   <div className="row m-0 md:m-2 p-0 justify-center cursor-pointer">
                     <div className="col-8 md:col-6 m-0 p-0 rounded-full bg-main flex justify-center items-center">
                         <Share className="w-[100%] h-[50%] fill-white"/>
                     </div>
                   </div>
-                </div>
+                    </div>*/}
 
               </div>
             </div>
