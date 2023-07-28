@@ -25,7 +25,7 @@ export const Propertiesguia = () =>{
                     <div className="mx-auto row flex justify-center">
                             
                             {PropertiesCardInfo.first.map((elem) => (
-                                <PropertiesCards title={elem.title} Icon={elem.Icon} cantidad={elem.cantidad} OpenModal={()=>{}}/>
+                                <PropertiesCards title={elem.title} Icon={elem.Icon} cantidad={elem.cantidad} OpenModal=''/>
                             ))}
 
                     </div>

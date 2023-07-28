@@ -12,7 +12,7 @@ export const ModalTutoStep4 = ({link, close, }:Props) => {
   return (
     
     <div className="box-content relative mx-auto w-[100%] min-h-[50rem]">
-      <div className="box-container fixed left-[10rem] md:left-[35rem] top-[25rem]  md:top-[21rem] w-[18rem] md:w-[25%] h-[10rem] md:h-[12rem] bg-white rounded-[2rem]">
+      <div className="box-container fixed left-[5rem] md:left-[35rem] top-[25rem]  md:top-[21rem] w-[18rem] md:w-[25%] h-[10rem] md:h-[12rem] bg-white rounded-[2rem]">
         <div className="row justify-center">
           <div className="col-11">
             <p className="py-[1.5rem] text-main font-bold text-[1rem] pl-[1.1rem]">

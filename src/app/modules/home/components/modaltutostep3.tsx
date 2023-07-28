@@ -1,7 +1,7 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
 
 import { Link } from "react-router-dom";
-import boton from "../../../../assets/media/images/Leggado-boton.png";
+import boton from "../../../../assets/media/images/Leggado-boton1.png";
 
 interface Props {
   link: string;
@@ -12,7 +12,7 @@ export const ModalTutoStep3 = ({link, close, }:Props) => {
   return (
     
     <div className="box-content relative mx-auto w-[100%] min-h-[50rem]">
-      <div className="box-container fixed min-h-[9rem] right-[5rem] md:right-[13rem] top-[15rem]  md:top-[20rem] w-[17rem] md:w-[25rem] h-[22rem] md:h-[15rem] bg-white rounded-[2rem]">
+      <div className="box-container fixed min-h-[9rem] right-[5rem] md:right-[20rem] top-[10rem]  md:top-[20rem] w-[17rem] md:w-[25rem] h-[22rem] md:h-[15rem] bg-white rounded-[2rem]">
         <div className="row justify-center">
           <div className="col-11">
             <p className="py-[3rem] text-main font-bold text-[1.3rem] text-center">
@@ -51,8 +51,8 @@ export const ModalTutoStep3 = ({link, close, }:Props) => {
         </div>
       </div>
 
-      <div className="box-container fixed top-[40rem] md:top-[34rem] right-[5rem] md:right-[4rem] w-[8rem] md:w-[8rem] h-[8rem] md:h-[8rem] rounded-full bg-[rgb(245,241,29,0.3)] overflow-hidden">
-        <img src={boton} alt="" className="w-[120%] h-[8rem]"/>
+      <div className="box-container fixed top-[38rem] md:top-[33rem] right-[5rem] md:right-[4rem] w-[15rem] md:w-[13rem] h-[5rem] md:h-[3rem] bg-[rgb(245,241,29,0.3)] overflow-hidden">
+        <img src={boton} alt="" className="w-full h-full"/>
       </div>
     </div>
   );

@@ -51,6 +51,7 @@ export const Beneficiariesguia = () => {
                   <th className="text-xs lg:text-lg font-bold">Teléfono</th>
                   <th className="text-xs lg:text-lg font-bold">Tipo de acceso</th>
                   <th className="text-xs lg:text-lg font-bold">Correo electrónico</th>
+                  <th className="text-xs lg:text-lg font-bold">Contraseña</th>
                   <th className="text-xs lg:text-lg font-bold"></th>
                   
                 </tr>
@@ -70,8 +71,8 @@ export const Beneficiariesguia = () => {
 
           <div className="relative bottom-0 w-full h-24">
             
-            <button className="box-border h-14 w-14 absolute inset-y-5 right-20 rounded-full bg-main text-white text-xl"
-            onClick={()=>openModal()}>+</button>
+            <button className="box-border h-9 w-[10.5rem] absolute inset-y-5 right-[2rem] md:right-20 rounded-md bg-main text-white text-lg"
+            onClick={()=>openModal()}>Añadir Beneficiario</button>
 
           </div>
 
