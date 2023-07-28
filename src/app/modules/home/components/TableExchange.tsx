@@ -19,6 +19,7 @@ export const TableExchange = ({ edit }:Props) => {
                 <th className="un_one text-xs  lg:text-base font-bold text-main">Datos de acceso (email de registro)</th>
                 <th className="un_first text-xs  lg:text-base font-bold text-main">Ubicación de la contraseña</th>
                 <th className="text-xs  lg:text-base font-bold text-main">Beneficiario</th>
+                <th className="un_first text-xs lg:text-base font-bold text-main">Valor</th>
             
               </tr>
             </thead>
@@ -26,7 +27,7 @@ export const TableExchange = ({ edit }:Props) => {
             <tbody className="container mx-auto border-t overflow-auto">
 
             
-                <ContentTableExchanges Plataforma="CRYPTO.COM" Datos="seisdedos@hotmail.com" Ubicacion="Libreta de tapa negra" benef="María Vívas" edit= {edit} />
+                <ContentTableExchanges Plataforma="CRYPTO.COM" Datos="seisdedos@hotmail.com" Ubicacion="Libreta de tapa negra" benef="María Vívas" val={25150}  edit= {edit} />
             </tbody>
 
           </table>

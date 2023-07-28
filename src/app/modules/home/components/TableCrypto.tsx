@@ -18,6 +18,7 @@ export const TableCrypto = ({ edit }:Props) => {
                 <th className="text-xs  lg:text-base font-bold text-main ">Nombre y tipo</th>
                 <th className="un_first text-xs  lg:text-base font-bold text-main">Ubicación (clave semilla)</th>
                 <th className="text-xs  lg:text-base font-bold text-main">Beneficiario</th>
+                <th className="un_first text-xs lg:text-base font-bold text-main">Valor</th>
             
               </tr>
             </thead>
@@ -25,7 +26,7 @@ export const TableCrypto = ({ edit }:Props) => {
             <tbody className="container mx-auto border-t overflow-auto">
 
             
-                <ContentTableCrypto Nombre="Paypal" Ubicacion="Libreta negra" benef="María Vívas" edit= {edit} />
+                <ContentTableCrypto Nombre="Paypal" Ubicacion="Libreta negra" benef="María Vívas" val={25150}  edit= {edit} />
             </tbody>
 
           </table>

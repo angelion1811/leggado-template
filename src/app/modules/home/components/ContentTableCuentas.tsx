@@ -4,9 +4,10 @@ interface prop {
   Entidad: string;
   Oficina: string;
   edit: any;
+  val: number;
   benef: string;
 }
-export const ContentTableCuentas = ({Entidad, Oficina, benef, edit} : prop) => {
+export const ContentTableCuentas = ({Entidad, Oficina, benef, val, edit} : prop) => {
   
 
 
@@ -16,6 +17,7 @@ export const ContentTableCuentas = ({Entidad, Oficina, benef, edit} : prop) => {
       <td className="h-[5] text-xs lg:text-sm text-center ">{Entidad}</td>
       <td className="un_one h-[5] text-xs lg:text-sm text-center">{Oficina}</td>
       <td className="h-[5] text-xs lg:text-sm text-center">{benef}</td>
+      <td className="un_one h-[5] text-xs lg:text-sm text-center">{val}€</td>
       <td className="h-[5] text-xs lg:text-sm text-center flex justify-center">
         <div className="bg-main text-white cursor-pointer rounded-md w-[40%]"
         onClick={()=>edit()}>

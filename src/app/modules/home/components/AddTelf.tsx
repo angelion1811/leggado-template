@@ -6,8 +6,8 @@ interface Props {
 export const  AddTelf  = ({ closeAgg }:Props) => {
   
   return (
-    <div className="box-content mx-auto md:ml-[21%]  w-[77%] h-[37rem]">
-      <div className="box-container relative mx-auto top-[15%] w-[100%] md:w-[40%] h-[70%] bg-white rounded-[2rem]">
+    <div className="box-content mx-auto w-[77%] h-[37rem]">
+      <div className="box-container relative mx-auto top-[15%] w-[100%] md:w-[40%] h-[75%] bg-white rounded-[2rem]">
         
         <div className="flex w-full">
           <h1 className="w-[85%] pl-[38%] md:pl-[42%] text-main text-xl font-bold">Añadir</h1>
@@ -26,6 +26,9 @@ export const  AddTelf  = ({ closeAgg }:Props) => {
 
           <label htmlFor="Puk" className="mt-2 font-bold text-main text-xl">Código PUK</label> 
           <input type="number" pattern="[0-9]" id="Puk" className="shadow-xl border border-gray-400 rounded-md w-[60%] appearance-none outline-none"/>
+
+          <label htmlFor="valor" className="mt-2 font-bold text-main text-xl">Valor</label> 
+          <input type="number" pattern="[0-9]" id="valor" className="shadow-xl border border-gray-400 rounded-md w-[60%] appearance-none outline-none"/>
 
           <label htmlFor="benef" className="mt-2 font-bold text-main text-xl">beneficiario</label>
           <select id="benef" className="py-0.5 shadow-xl border border-gray-400 rounded-md w-[60%] outline-none">

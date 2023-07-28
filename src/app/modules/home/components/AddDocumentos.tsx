@@ -7,7 +7,7 @@ export const AddDocumentos = ({ closeAgg }:Props) => {
   
   return (
     <div className="box-content mx-auto md:ml-[21%]  w-[77%] h-[37rem]">
-      <div className="box-container relative mx-auto top-[15%] w-[100%] md:w-[40%] h-[65%] bg-white rounded-[2rem]">
+      <div className="box-container relative mx-auto top-[15%] w-[100%] md:w-[40%] h-[70%] bg-white rounded-[2rem]">
         
         <div className="flex w-full">
           <h1 className="w-[85%] pl-[38%] md:pl-[42%] text-main text-xl font-bold">Añadir</h1>
@@ -20,6 +20,10 @@ export const AddDocumentos = ({ closeAgg }:Props) => {
 
           <label htmlFor="" className="mt-2 font-bold text-main text-xl">Tipo de Documento</label> 
           <input type="text" id="" className="shadow-xl border border-gray-400 rounded-md w-[60%] appearance-none outline-none"/>
+          
+
+          <label htmlFor="valor" className="mt-2 font-bold text-main text-xl">Valor</label> 
+          <input type="number" pattern="[0-9]" id="valor" className="shadow-xl border border-gray-400 rounded-md w-[60%] appearance-none outline-none"/>
 
           <label htmlFor="" className="mt-2 font-bold text-main text-xl">Nota que recibira la persona beneficiaria</label> 
           <input type="text" id="" className="shadow-xl border border-gray-400 rounded-md w-[60%] h-[5rem] appearance-none outline-none"/>

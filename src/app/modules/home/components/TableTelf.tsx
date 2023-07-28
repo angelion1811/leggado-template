@@ -20,6 +20,7 @@ export const TableTelf = ({ edit }:Props) => {
                 <th className="un_first text-xs  lg:text-base font-bold text-main">Código PIN</th>
                 <th className="un_first text-xs  lg:text-base font-bold text-main">Código PUK</th>
                 <th className="un_last text-xs  lg:text-base font-bold text-main">Beneficiario</th>
+                <th className="un_first text-xs  lg:text-base font-bold text-main">Valor</th>
                 <th className="text-xs  lg:text-base font-bold text-main"></th>
             
               </tr>
@@ -28,7 +29,7 @@ export const TableTelf = ({ edit }:Props) => {
             <tbody className="container mx-auto border-t overflow-auto">
 
             
-                <ContentTableTelf Dispositivo="Iphone X" Desbloqueo="jandlkadñ" Codigo_PIN="1111" Codigo_PUK="300" Beneficiario="No especificado" edit= {edit}/>
+                <ContentTableTelf Dispositivo="Iphone X" Desbloqueo="jandlkadñ" Codigo_PIN="1111" Codigo_PUK="300" val={25150}  Beneficiario="No especificado" edit= {edit}/>
             </tbody>
 
           </table>

@@ -32,8 +32,8 @@ export const FaithOfLife = () => {
         <h1 className="text-sm lg:text-xl font-bold font-sans text-main ">FE DE VIDA</h1>
       </div>
       
-      <div className="mx-auto mt-2 mb-4 overflow-auto w-[95%] min-h-[20rem]">
-        <table className="mt-2 w-[100%] h-auto table-fixed">
+      <div className="mx-auto mt-2 mb-4 overflow-auto w-[95%] min-h-[15rem] md:min-h-[20rem]">
+        <table className="mt-2 table-fixed ">
           
           <thead className="border-b border-main">
             <tr>
@@ -43,7 +43,7 @@ export const FaithOfLife = () => {
             </tr>
           </thead>
 
-          <tbody className="container mx-auto border-t border-main">
+          <tbody className="border-t border-main">
 
             {InfoLife.map((elem) => (
               <TableLife Date={elem.Date} hours={elem.hours} type={elem.type}/>
@@ -55,7 +55,7 @@ export const FaithOfLife = () => {
         </table>
       </div>
 
-      <div className="px-2 md:px-10 flex w-full h-24 justify-between">
+      <div className="px-2 md:px-10 flex flex-wrap md:flex-no-warp w-full h-24 justify-center sm:justify-between">
 
         <button className="h-7 w-[8rem] md:w-24 rounded-md bg-main text-white text-[1rem] md:text-xs"
         onClick={()=>openModal2()}>

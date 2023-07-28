@@ -24,6 +24,9 @@ export const AddExchange= ({ closeAgg }:Props) => {
           <label htmlFor="ubic" className="mt-2 font-bold text-main text-xl">Ubicación de la contraseña</label> 
           <input type="text" id="ubic" className="shadow-xl border border-gray-400 rounded-md w-[60%] appearance-none outline-none"/>
 
+          <label htmlFor="valor" className="mt-2 font-bold text-main text-xl">Valor</label> 
+          <input type="number" pattern="[0-9]" id="valor" className="shadow-xl border border-gray-400 rounded-md w-[60%] appearance-none outline-none"/>
+
           <label htmlFor="benef" className="mt-2 font-bold text-main text-xl">beneficiario</label>
           <select id="benef" className="py-0.5 shadow-xl border border-gray-400 rounded-md w-[60%] outline-none">
             <option>No especificado</option>

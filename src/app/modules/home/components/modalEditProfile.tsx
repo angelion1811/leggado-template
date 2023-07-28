@@ -65,7 +65,7 @@ export const EditProfile = ({ close }:Props) => {
               <option value=""></option>
             </select>
             
-            {/*<label htmlFor="deathInsurance" className="text-base text-main font-bold">Seguro de Decesos</label>
+            <label htmlFor="deathInsurance" className="text-base text-main font-bold">Seguro de Decesos</label>
             <select name="deathInsurance" className="w-[65%] md:w-[20%] outline-none border-2">
               <option value="si">si</option>
               <option value="no">no</option>
@@ -75,7 +75,7 @@ export const EditProfile = ({ close }:Props) => {
             <select name="will" className="w-[65%] md:w-[20%] outline-none border-2">
               <option value="si">si</option>
               <option value="no">no</option>
-            </select>*/}
+            </select>
 
             <input className="ml-[38%] md:ml-36 mt-5 mb-5 md:mt-1 bg-main py-1 rounded-md text-white w-[25%]" type="submit" value="Guardar" />
           </div>

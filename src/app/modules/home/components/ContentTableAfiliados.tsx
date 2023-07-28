@@ -4,10 +4,11 @@ interface prop {
   Plataforma: string;
   Datos: string;
   benef: string;
+  val: number;
   edit: any;
   Ubicacion: string;
 }
-export const ContentTableAfiliados = ({Plataforma, Datos, benef, Ubicacion, edit} : prop) => {
+export const ContentTableAfiliados = ({Plataforma, Datos, benef, val, Ubicacion, edit} : prop) => {
   
 
 
@@ -18,6 +19,7 @@ export const ContentTableAfiliados = ({Plataforma, Datos, benef, Ubicacion, edit
       <td className="h-[5] text-xs lg:text-sm text-center">{Datos}</td>
       <td className="un_one h-[5] text-xs lg:text-sm text-center">{Ubicacion}</td>
       <td className="un_first h-[5] text-xs lg:text-sm text-center">{benef}</td>
+      <td className="un_first h-[5] text-xs lg:text-sm text-center">{val}€</td>
       <td className="h-[5] text-xs lg:text-sm text-center flex justify-center">
         <div className="bg-main text-white cursor-pointer rounded-md w-[40%]"
         onClick={()=>edit()}>

@@ -17,8 +17,8 @@ export const TableInmuebles = ({ edit }:Props) => {
               <tr>
                 <th className="text-xs lg:text-base font-bold text-main ">Pais</th>
                 <th className="un_one text-xs lg:text-base font-bold text-main ">Direccion</th>
-                <th className="un_first text-xs lg:text-base font-bold text-main ">Valor</th>
                 <th className="text-xs lg:text-base font-bold text-main">Hipoteca</th>
+                <th className="un_first text-xs lg:text-base font-bold text-main ">Valor</th>
             
               </tr>
             </thead>
@@ -26,7 +26,7 @@ export const TableInmuebles = ({ edit }:Props) => {
             <tbody className="container mx-auto border-t overflow-auto">
 
             
-                <ContentTableInmuebles Pais="" Direccion="" Valor="" Hipoteca=""  edit= {edit}/>
+                <ContentTableInmuebles Pais="" Direccion="" Valor={1520} Hipoteca=""  edit= {edit}/>
             </tbody>
 
           </table>

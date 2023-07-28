@@ -19,6 +19,7 @@ export const TableAfiliados = ({ edit }:Props) => {
                 <th className="un_one text-xs  lg:text-base font-bold text-main">Datos de acceso (email de registro)</th>
                 <th className="un_first text-xs  lg:text-base font-bold text-main">Ubicación de la contraseña</th>
                 <th className="text-xs  lg:text-base font-bold text-main">Beneficiario</th>
+                <th className="un_first text-xs  lg:text-base font-bold text-main">valor</th>
             
               </tr>
             </thead>
@@ -26,7 +27,7 @@ export const TableAfiliados = ({ edit }:Props) => {
             <tbody className="container mx-auto border-t overflow-auto">
 
             
-                <ContentTableAfiliados Plataforma="" Datos="seisdedos@hotmail.com" benef="María Vívas" Ubicacion="Libreta negra" edit= {edit}/>
+                <ContentTableAfiliados Plataforma="" Datos="seisdedos@hotmail.com" benef="María Vívas" Ubicacion="Libreta negra"  val={25150}  edit= {edit}/>
             </tbody>
 
           </table>

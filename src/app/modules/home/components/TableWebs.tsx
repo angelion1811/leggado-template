@@ -15,10 +15,12 @@ export const TableWebs = ({ edit }:Props) => {
             
             <thead>
               <tr>
-                <th className=" text-xs  lg:text-base font-bold text-main ">Url de ADMIN</th>
+                <th className="w-[50%] md:w-[20%] text-xs  lg:text-base font-bold text-main ">Url de ADMIN</th>
                 <th className="un_one w-[20%] text-xs  lg:text-base font-bold text-main">Datos de acceso (email de registro)</th>
                 <th className="un_first w-[20%] text-xs  lg:text-base font-bold text-main">Ubicación de la contraseña</th>
                 <th className="un_last w-[10%] text-xs  lg:text-base font-bold text-main">Beneficiario</th>
+                <th className="un_first text-xs lg:text-base font-bold text-main">Valor</th>
+            
             
               </tr>
             </thead>
@@ -26,7 +28,7 @@ export const TableWebs = ({ edit }:Props) => {
             <tbody className="container mx-auto border-t overflow-auto">
 
             
-                <ContentTableWebs Url="montandomelo.online/wp-admin" Datos="seisdedos@hotmail.com" benef="María Vívas" Ubicacion="Libreta negra" edit= {edit}/>
+                <ContentTableWebs Url="montandomelo.online/wp-admin" Datos="seisdedos@hotmail.com" benef="María Vívas" Ubicacion="Libreta negra" val={25150} edit= {edit}/>
             </tbody>
 
           </table>

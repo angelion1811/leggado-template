@@ -20,6 +20,7 @@ export const TableCuentas = ({ edit }:Props) => {
                 <th className="text-xs  lg:text-base font-bold text-main ">Entidad</th>
                 <th className="un_one text-xs  lg:text-base font-bold text-main">Oficina (dirección)</th>
                 <th className="text-xs  lg:text-base font-bold text-main">Beneficiario</th>
+                <th className="un_first text-xs  lg:text-base font-bold text-main">Valor</th>
             
               </tr>
             </thead>
@@ -27,7 +28,7 @@ export const TableCuentas = ({ edit }:Props) => {
             <tbody className="container mx-auto border-t overflow-auto">
 
             
-                <ContentTableCuentas Entidad="CAIXA (DESPACHO)" Oficina="	ES81 2100 4417 7313 0034 8073" benef="María Vívas" edit= {edit}/>
+                <ContentTableCuentas Entidad="CAIXA (DESPACHO)" Oficina="	ES81 2100 4417 7313 0034 8073" val={25150} benef="María Vívas" edit= {edit}/>
             </tbody>
 
           </table>

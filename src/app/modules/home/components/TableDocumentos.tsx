@@ -18,6 +18,7 @@ export const TableDocumentos = ({ edit }:Props) => {
                 <th className="text-xs  lg:text-base font-bold text-main ">Documentos Importantes</th>
                 <th className="un_first text-xs  lg:text-base font-bold text-main">Tipo de Documento</th>
                 <th className="text-xs  lg:text-base font-bold text-main">Nota que recibira la persona beneficiaria</th>
+                <th className="un_first text-xs lg:text-base font-bold text-main">Valor</th>
             
               </tr>
             </thead>
@@ -25,7 +26,7 @@ export const TableDocumentos = ({ edit }:Props) => {
             <tbody className="container mx-auto border-t overflow-auto">
 
             
-                <ContentTableDocumentos Documento=""  Tipo="" Nota="" edit= {edit}/>
+                <ContentTableDocumentos Documento=""  val={25150}  Tipo="" Nota="" edit= {edit}/>
             </tbody>
 
           </table>

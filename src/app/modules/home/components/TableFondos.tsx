@@ -20,6 +20,7 @@ export const TableFondos = ({ edit }:Props) => {
                 <th className="un_first text-xs  lg:text-base font-bold text-main ">Datos de acceso (email de registro)</th>
                 <th className="un_one text-xs  lg:text-base font-bold text-main">Ubicación de la contraseña</th>
                 <th className="text-xs  lg:text-base font-bold text-main">Beneficiario</th>
+                <th className="un_first text-xs  lg:text-base font-bold text-main">Valor</th>
             
               </tr>
             </thead>
@@ -27,7 +28,7 @@ export const TableFondos = ({ edit }:Props) => {
             <tbody className="container mx-auto border-t overflow-auto">
 
             
-                <ContentTableFondos Empresa="" Datos="" benef="María Vívas" Ubicacion="Libreta negra" edit= {edit}/>
+                <ContentTableFondos Empresa="" Datos="" benef="María Vívas" val={25150} Ubicacion="Libreta negra" edit= {edit}/>
             </tbody>
 
           </table>

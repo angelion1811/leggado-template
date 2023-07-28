@@ -18,6 +18,7 @@ export const TableDeudas = ({ edit }:Props) => {
                 <th className="text-xs  lg:text-base font-bold text-main ">Explicación</th>
                 <th className=" un_first text-xs  lg:text-base font-bold text-main">Ubicación de la documentación (si procede)</th>
                 <th className="text-xs  lg:text-base font-bold text-main">Beneficiario</th>
+                <th className="un_first text-xs  lg:text-base font-bold text-main">Valor</th>
             
               </tr>
             </thead>
@@ -25,7 +26,7 @@ export const TableDeudas = ({ edit }:Props) => {
             <tbody className="container mx-auto border-t overflow-auto">
 
             
-                <ContentTableDeudas Explicacion="" benef="María Vívas" Ubicacion="Libreta negra" edit= {edit}/>
+                <ContentTableDeudas Explicacion=""  val={25150}  benef="María Vívas" Ubicacion="Libreta negra" edit= {edit}/>
             </tbody>
 
           </table>

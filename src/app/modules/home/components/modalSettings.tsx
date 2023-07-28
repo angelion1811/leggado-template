@@ -21,6 +21,7 @@ export const Settings = ({ close }:Props) => {
           <select id="relation" className="shadow-xl border border-gray-400 rounded-md w-[60%] md:w-[45%] outline-none">
             <option>Semanal</option>
             <option>Mensual</option>
+            <option>Trimestral</option>
             <option>Anual</option>
           </select>
           

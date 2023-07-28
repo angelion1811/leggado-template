@@ -20,6 +20,7 @@ export const TableDominios = ({ edit }:Props) => {
                 <th className="un_first text-xs  lg:text-base font-bold text-main">Datos de acceso (email de registro)</th>
                 <th className="un_first text-xs  lg:text-base font-bold text-main">Ubicación de la contraseña</th>
                 <th className="text-xs  lg:text-base font-bold text-main">Beneficiario</th>
+                <th className="un_first text-xs lg:text-base font-bold text-main">Valor</th>
             
               </tr>
             </thead>
@@ -27,7 +28,7 @@ export const TableDominios = ({ edit }:Props) => {
             <tbody className="container mx-auto border-t overflow-auto">
 
             
-                <ContentTableDominios Dominio="Social 4 Sevilla" Registrador="Mauri and Co. SL" Datos="paco@mauriandco.com" benef="María Vívas" Ubicacion="Libreta negra" edit= {edit}/>
+                <ContentTableDominios Dominio="Social 4 Sevilla" Registrador="Mauri and Co. SL" Datos="paco@mauriandco.com" benef="María Vívas" Ubicacion="Libreta negra" val={25150} edit= {edit}/>
             </tbody>
 
           </table>

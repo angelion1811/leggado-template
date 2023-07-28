@@ -3,11 +3,12 @@
 interface prop {
   Gestor: string;
   Datos: string;
+  val: number;
   benef: string;
   edit: any;
   Ubicacion: string;
 }
-export const ContentTablePassword = ({Gestor, Datos, benef, Ubicacion, edit} : prop) => {
+export const ContentTablePassword = ({Gestor, val,Datos, benef, Ubicacion, edit} : prop) => {
   
 
 
@@ -18,6 +19,7 @@ export const ContentTablePassword = ({Gestor, Datos, benef, Ubicacion, edit} : p
       <td className="un_first h-[5] text-xs lg:text-sm text-center ">{Datos}</td>
       <td className="un_one h-[5] text-xs lg:text-sm text-center">{Ubicacion}</td>
       <td className="h-[5] text-xs lg:text-sm text-center">{benef}</td>
+      <td className="un_first h-[5] text-xs lg:text-sm text-center">{val}€</td>
       <td className="h-[5] text-xs lg:text-sm text-center flex justify-center">
         <div className="bg-main text-white cursor-pointer rounded-md w-[40%]"
         onClick={()=>edit()}>

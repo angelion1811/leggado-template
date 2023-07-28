@@ -20,9 +20,4 @@ export const InfoLife:  InfoLife[] = [
     hours: "4:00pm",
     type: "Email"
   },
-  { 
-    Date: "02-05-07",
-    hours: "4:00pm",
-    type: "Email"
-  },
 ];

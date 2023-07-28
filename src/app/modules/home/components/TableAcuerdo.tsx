@@ -17,6 +17,7 @@ export const TableAcuerdo = ({ edit }:Props) => {
               <tr>
                 <th className="text-xs  lg:text-base font-bold text-main ">Acuerdo</th>
                 <th className="un_first text-xs  lg:text-base font-bold text-main">Beneficiario</th>
+                <th className="un_first text-xs lg:text-base font-bold text-main">Valor</th>
             
               </tr>
             </thead>
@@ -24,7 +25,7 @@ export const TableAcuerdo = ({ edit }:Props) => {
             <tbody className="container mx-auto border-t overflow-auto">
 
             
-                <ContentTableAcuerdo Acuerdo="montandomelo.online/wp-admin" benef="María Vívas" edit= {edit}/>
+                <ContentTableAcuerdo Acuerdo="montandomelo.online/wp-admin" val={25150}  benef="María Vívas" edit= {edit}/>
             </tbody>
 
           </table>

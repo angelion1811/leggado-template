@@ -20,6 +20,7 @@ export const TableEmpresa = ({ edit }:Props) => {
                 <th className="un_first text-xs  lg:text-base font-bold text-main">Participación (porcentaje)</th>
                 <th className="un_last text-xs  lg:text-base font-bold text-main">Correo electrónico (socios)</th>
                 <th className="text-xs  lg:text-base font-bold text-main">Beneficiario</th>
+                <th className="un_first text-xs  lg:text-base font-bold text-main">Valor</th>
             
               </tr>
             </thead>
@@ -27,7 +28,7 @@ export const TableEmpresa = ({ edit }:Props) => {
             <tbody className="container mx-auto border-t overflow-auto">
 
             
-                <ContentTableEmpresa Nombre="YOUNG AND REBEL SL" CIF="B90369968" Participacion="" Correo="ceo@opositores.net" benef="María Vívas" edit= {edit}/>
+                <ContentTableEmpresa Nombre="YOUNG AND REBEL SL" CIF="B90369968" Participacion="" Correo="ceo@opositores.net" benef="María Vívas" val={25150}  edit= {edit}/>
             </tbody>
 
           </table>

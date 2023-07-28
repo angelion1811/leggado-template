@@ -62,6 +62,8 @@ const Router = () => {
         />
         <Route path="/Register" element={<Register />} />
 
+        
+
         <Route path="/dashboard/usuario/summary" element={<Layout><Summary /></Layout>} 
         />
         <Route path="/dashboard/usuario/summary." element={<Layout><Summaryguia/></Layout>} 
@@ -80,6 +82,9 @@ const Router = () => {
         />
         <Route path="/dashboard/admin" element={ <LayoutAdmin><></></LayoutAdmin> } 
         />
+
+
+
         <Route path="/dashboard/admin/start" element={ <LayoutAdmin> <Start/> </LayoutAdmin> } 
         />
         <Route path="/dashboard/admin/affiliates" element={ <LayoutAdmin><Affiliates /></LayoutAdmin>} 
@@ -95,6 +100,7 @@ const Router = () => {
         <Route path="/dashboard/admin/plans" element={ <LayoutAdmin> <Plans /> </LayoutAdmin> } 
         />
 
+
         
         <Route path="/dashboard/superadmin/start" element={ <LayoutSuperAdmin> <StartSuperAdmin/> </LayoutSuperAdmin> } 
         />
@@ -107,6 +113,8 @@ const Router = () => {
         <Route path="/dashboard/superadmin/plans" element={ <LayoutSuperAdmin> <Plans /> </LayoutSuperAdmin> } 
         />  
 
+
+        
         <Route path="/dashboard/affiliates" element={<Layoutdashboard> <Dashboad_Scroll/> </Layoutdashboard>}
         />
       
