@@ -51,7 +51,7 @@ export const ModalTutoStep3 = ({link, close, }:Props) => {
         </div>
       </div>
 
-      <div className="box-container fixed top-[38rem] md:top-[33rem] right-[5rem] md:right-[4rem] w-[15rem] md:w-[13rem] h-[5rem] md:h-[3rem] bg-[rgb(245,241,29,0.3)] overflow-hidden">
+      <div className="box-container fixed top-[38rem] md:top-[36rem] right-[5rem] md:right-[4rem] w-[15rem] md:w-[13rem] h-[5rem] md:h-[3rem] bg-[rgb(245,241,29,0.3)] overflow-hidden">
         <img src={boton} alt="" className="w-full h-full"/>
       </div>
     </div>

@@ -1,7 +1,7 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
 
 import { Link } from "react-router-dom";
-import tuerca from "../../../../assets/media/images/Leggado-tuerca.png";
+import tuerca from "../../../../assets/media/images/Leggado-tuerca1.png";
 
 interface Props {
   link: string;
@@ -19,15 +19,14 @@ export const ModalTutoStep5 = ({link, close, }:Props) => {
               Por ultimo, vamos a configurar los datos
               para generar la fe de vida.
             </p>
-
-            <p className="ml-[1rem] mb-[0.5rem] mt-[0.6rem] text-main font-bold text-[1rem] ">
+<p className="ml-[1rem] mb-[0.5rem] mt-[0.6rem] text-main font-bold text-[1rem] ">
               La fe de vida es la única forma que tenemos
               de saber que todo va bien.
             </p>
             
             <hr className="bg-main ml-[1.1rem] md:ml-0 h-[0.13rem] w-[85%] md:w-[100%] "/>
             
-            <div className="row mt-[4rem] md:mt-[2rem] justify-center md:justify-around">
+            <div className="row mt-[2rem] md:mt-[2rem] justify-center md:justify-around">
               
               <div className="col-2">
                 <p className="text-[1rem]">4/5</p>
@@ -56,8 +55,8 @@ export const ModalTutoStep5 = ({link, close, }:Props) => {
         </div>
       </div>
 
-      <div className="box-container fixed top-[34rem] md:top-[28rem] right-[4rem] md:right-[2rem] w-[8rem] md:w-[8rem] h-[8rem] md:h-[8rem] rounded-full bg-[rgb(245,241,29,0.3)] overflow-hidden">
-        <img src={tuerca} alt="" className="w-[100%] h-[8rem]"/>
+      <div className="box-container fixed top-[32rem] md:top-[30rem] right-[6.8rem] md:right-[3rem] w-[12rem] md:w-[12rem] h-[3rem] md:h-[3rem] bg-[rgb(245,241,29,0.3)] overflow-hidden">
+        <img src={tuerca} alt="" className="w-[100%] h-[3rem]"/>
       </div>
     </div>
   );

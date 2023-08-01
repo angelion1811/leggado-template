@@ -33,7 +33,7 @@ export const FaithOfLife = () => {
       </div>
       
       <div className="mx-auto mt-2 mb-4 overflow-auto w-[95%] min-h-[15rem] md:min-h-[20rem]">
-        <table className="mt-2 table-fixed ">
+        <table className="mt-2  h-auto table-fixed w-[100%] ">
           
           <thead className="border-b border-main">
             <tr>

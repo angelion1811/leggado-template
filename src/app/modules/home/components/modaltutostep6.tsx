@@ -1,7 +1,7 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
 
 import { Link } from "react-router-dom";
-import volundates from "../../../../assets/media/images/Leggado-voluntades.png"
+import volundates from "../../../../assets/media/images/Leggado-voluntades1.png"
 import volundatesMovil from "../../../../assets/media/images/Leggado-voluntades-movil.jpeg"
 
 interface Props {
@@ -24,7 +24,7 @@ export const ModalTutoStep6 = ({ close  }:Props) => {
               
               <hr className="bg-main h-[0.13rem] w-[100%] md:w-[100%] "/>
               
-              <div className="row mt-[4rem] md:mt-[2rem] justify-center md:justify-evenly ">
+              <div className="row mt-[2rem] md:mt-[2rem] justify-center md:justify-evenly ">
         
                 <div className="col-2">
                   <p className="text-[1rem]">5/5</p>
@@ -49,11 +49,11 @@ export const ModalTutoStep6 = ({ close  }:Props) => {
 
           </div>
           </div>
-          <div className="box-container fixed top-[0rem] w-[100%] p-0 bg-[red]  visible md:invisible">
+          <div className="box-container fixed top-[0rem] left-0 w-[100%] p-0 bg-[red]  visible md:invisible">
             <img src={volundatesMovil} alt="" className="w-[100%]"/>
           </div>
 
-          <div className="box-container md:block fixed  md:bottom-[4rem] lg:bottom-[4rem] md:left-[2.6rem] w-[15rem] md:w-[13rem] h-[10rem] md:h-[80px] rounded-full bg-white overflow-hidden invisible md:visible">
+          <div className="box-container md:block fixed  md:bottom-[4rem] lg:bottom-[4rem] md:left-[2.6rem] w-[15rem] md:w-[13rem] h-[10rem] md:h-[80px] bg-white overflow-hidden invisible md:visible">
             <img src={volundates} alt="" className="w-[13rem] h-[80px]"/>
           </div>
       </div>

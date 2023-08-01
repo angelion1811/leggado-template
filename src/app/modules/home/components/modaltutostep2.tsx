@@ -52,7 +52,7 @@ export const ModalTutoStep2 = ({link, close, closeStep}:Props) => {
         </div>
       </div>
 
-      <div className="box-container fixed top-[7rem] md:top-[4rem] lg:top-[1rem] right-[2rem] md:right-[1.5%] w-[15rem] md:w-[19rem] h-[4rem] md:h-[70px] rounded-full bg-white overflow-hidden">
+      <div className="box-container fixed top-[6rem] md:top-[4rem] lg:top-[1rem] right-[2rem] md:right-[1.5%] w-[15rem] md:w-[19rem] h-[4rem] md:h-[70px] rounded-full bg-white overflow-hidden">
         <img src={perfil} alt="" className="w-[19rem] h-[70px]"/>
       </div>
     </div>
