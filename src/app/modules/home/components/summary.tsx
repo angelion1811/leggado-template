@@ -54,13 +54,13 @@ export const Summary = () => {
           
         </section>
         
-        <form className="absolute -bottom-8 md:bottom-8 right-20 md:right-10 w-[15rem] md:w-[13rem]">
-          <div>
+        <form className="relative md:absolute -bottom-[1.5rem] md:bottom-8 -right-[2rem] md:right-10 w-[15rem] md:w-[13rem]">
+          <div className="text-center">
             <label className="text-base text-[1rem] xl:text-[1vw] font-bold font-sans text-main" htmlFor="sugge">¿Alguna sugerencia?</label> <br/>
-              <div className="ml-8">
-                <input className="p-1 pr-10 drop-shadow-[7px_10px_0_rgba(0,0,0,0.3)] border border-gray-400 rounded-md w-[110%]  outline-none" type="text" />
+              <div className="">
+                <input className="p-1 pr-10 drop-shadow-[7px_10px_0_rgba(0,0,0,0.3)] border border-gray-400 rounded-md w-[100%]  outline-none" type="text" />
 
-                <button className="absolute top-[2rem] -right-[0.8rem]">
+                <button className="absolute top-[2rem] -right-[0rem]">
                     <Send className="w-[1.8rem] h-[1rem] fill-main "/>
                 </button>
               </div>
