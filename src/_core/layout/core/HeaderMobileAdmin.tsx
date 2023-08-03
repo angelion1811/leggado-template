@@ -11,7 +11,7 @@ export const HeaderMobileAdmin = () => {
   return (
     <div className="mobile-menu border-gray-600 md:hidden bg-main">
       <div className="mobile-menu-bar">
-        <Link to="" className="flex mr-auto pl-1 pt-4">
+        <Link to="/" className="ml-4 flex mr-auto pl-1 pt-4">
           <img alt="" className="w-36" src={Logo} />
         </Link>
         <a className="pr-3 pt-4" href="javascript:;" onClick={() => setCollapsed((prev) => !prev)}>
