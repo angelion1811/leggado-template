@@ -58,7 +58,7 @@ function closeModal2() {setOpen2(false)}*/}
               </div>
             </div> 
 
-            <div className="h-[68vh]">
+            <div className="">
               <TablePayments cant = {cant} search={query} delete=""/>
             </div>
           </div>

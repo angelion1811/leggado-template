@@ -22,7 +22,7 @@ export const  LayoutSuperAdmin = ({ children }: Props) => {
       <HeaderMobileSuperAdmin />
       <TopNavbarAdmin />
         
-        <div className="bg-white m-0 flex min-h-[100vh] md:min-h-[92vh] ">
+        <div className="bg-white m-0 flex min-h-[100vh] md:min-h-[90vh] ">
           <NavbarSuperAdmin/>
           <ContentUsers2>
             {children}

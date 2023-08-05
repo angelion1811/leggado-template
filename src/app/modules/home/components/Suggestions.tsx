@@ -32,7 +32,7 @@ export const Suggestions = () => {
             </div>
           </div> 
 
-          <div className="h-[68vh]">
+          <div className="">
             <TableSuggestions cant = {cant} search="" />
           </div>
         </div>

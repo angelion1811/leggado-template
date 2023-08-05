@@ -26,10 +26,10 @@ export const ContentTableUsers = ({ID, Name, Register, Email, Subscription, Affi
       <td className="px-2 h-[2.2rem] text-xs lg:text-sm text-center">{Sub}</td>
       <td className="un_first px-2 h-[2.2rem] text-xs lg:text-sm text-center">{aff}</td>
       <td className="px-2 h-[2.2rem] text-xs lg:text-sm text-center text-white w-[10%] h-px">
-        <button className="bg-main rounded-md px-1 py-1 my-1 lg:px-5 lg:py-0.1">{faith_life}</button>
+        <button className="bg-main rounded-md px-1 py-1 my-1 lg:px-2 lg:py-0.1">{faith_life}</button>
       </td>
-      <td className="px-2 h-[5] text-xs lg:text-sm text-center text-white w-[10%] h-px">
-        <button className="bg-main rounded-md px-1 py-1 lg:px-5 lg:py-0.1"
+      <td className="px-2 text-xs lg:text-sm text-center text-white w-[10%] h-px">
+        <button className="bg-main rounded-md px-1 py-1 lg:px-2 lg:py-0.1"
         onClick={()=>edit()}>Editar</button>
       </td>
     </tr>
