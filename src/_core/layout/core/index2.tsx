@@ -20,10 +20,10 @@ export const  LayoutAdmin = ({ children }: Props) => {
     <div className="app2 bg-white">
       <HeaderMobileAdmin />
       <TopNavbarAdmin />
-      <div className="bg-white m-0 flex min-h-[100vh] md:min-h-[92vh] ">
+      <div className="bg-white m-0 flex min-h-[100vh] md:min-h-[90vh] ">
           <NavbarAdmin />
           <ContentUsers2>
-           {children}
+            {children}
           </ContentUsers2>
           </div>
       </div>
