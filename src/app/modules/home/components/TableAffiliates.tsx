@@ -50,7 +50,7 @@ export const TableAffiliates = ({cant, search, edit}: prop ) => {
             </table>
           </div>
 
-          <nav className="box-container w-[98%] h-[5%]  absolute bottom-10 flex justify-between text-main">
+          <nav className="box-container w-[95%] h-[5%]  absolute bottom-10 flex justify-between text-main">
             <h1>Mostrando {firstIndex+1}-{lastIndex > InfoAffiliates.length ? `${InfoAffiliates.length}` : `${lastIndex}`} de {InfoAffiliates.length}</h1>
             
             

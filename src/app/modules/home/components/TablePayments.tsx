@@ -53,7 +53,7 @@ export const TablePayments = ({cant, search }: prop ) => {
             </table>
           </div>
 
-          <nav className="box-container w-[98%] h-[5%]  absolute bottom-10 flex justify-between text-main">
+          <nav className="box-container w-[95%] h-[5%]  absolute bottom-10 flex justify-between text-main">
             <h1>Mostrando {firstIndex+1}-{lastIndex > InfoPayments.length ? `${InfoPayments.length}` : `${lastIndex}`} de {InfoPayments.length}</h1>
             
             

@@ -7,16 +7,18 @@ interface Props {
 export const EditTableUsersNew = ({closeEdit}:Props) => {
 
   return (
-    <div className="box-content mx-auto md:ml-[21%]  w-[77%] h-[95vh] md:h-[95vh] md:h-[90vh]">
-      <div className="box-container relative mx-auto top-1 w-[100%] md:w-[40%] h-[100%] bg-white rounded-[2rem]">
+    <div className="w-[100%] h-[100] flex justify-center">
+      <div className="w-[100%] md:w-[40%] bg-white rounded-[2rem]">
         
-        <div className="flex w-full">
-          <h1 className="w-[90%] pl-[38%] md:pl-[42%] text-main text-xl font-bold">Editar</h1>
-          <button onClick={() => closeEdit()} className="w-[20%] md:w-[10%] text-main text-xl">x</button>
+        <div className="row px-5">
+          <div className="col col-12 flex justify-between px-5 pb-5">
+            <h1 className="text-main text-xl font-bold">Editar</h1>
+            <button onClick={() => closeEdit()} className="w-[20%] md:w-[10%] text-main text-xl">x</button>
+          </div>
         </div>
         
         <form className="ml-5 mr-0.5">
-          <div className="h-[78vh] md:h-[78vh] lg:h-[80vh] grid gap-1 overflow-auto" >
+          <div className="h-[78vh] md:h-[78vh] lg:h-[70vh] grid gap-1 overflow-auto" >
           <label htmlFor="name" className="mt-2 font-bold text-main text-xl">Nombre y Apellido</label>          
           <input type="text" id="name" className="shadow-xl border border-gray-400 rounded-md w-[60%] md:w-[45%] outline-none"/>
 
@@ -74,10 +76,17 @@ export const EditTableUsersNew = ({closeEdit}:Props) => {
           </select>
           </div>
 
-          <div className="relative top-7 left-[35%] md:left-[40%] text-center w-[30%] md:w-[25%] h-[100%] bg-main rounded-md">
-            <input className="text-white cursor-pointer" type="submit" value="Agregar" />
-          </div>
+          <div className="row my-5">
+              <div className="col col-12 flex justify-center">
+                <div className="text-center w-[30%] md:w-[25%] h-[100%] bg-main rounded-md">
+                  <input className="text-white cursor-pointer" type="submit" value="Editar" />
+                </div>
+              </div>
+            </div>
+
         </form>
+
+
       </div>
     </div>
   );
