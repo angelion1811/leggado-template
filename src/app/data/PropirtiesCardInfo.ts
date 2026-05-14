@@ -21,123 +21,144 @@ import {ReactComponent as inmueble} from "../../assets/media/svg/DASHBOARD USUAR
 
 
 export const PropertiesCardInfo = {
+  
   first: [
     {
       title: "Correos electronicos",
       Icon: Email,
       cantidad: "€1,520",
+      modal:""
     },
     {
       title: "Telefonos moviles",
       Icon: Telf,
       cantidad: "€1,520",
+      modal: ""
     },
     {
       title: "Cuentas Bancarias Tradicionales",
       Icon: Bank,
       cantidad: "€1,520",
+      modal: ""
     },
     
     {
       title: "NeoBanco (Banca Digital)",
       Icon: NeoBanco,
       cantidad: "€1,520",
+      modal: ""
     },
     
     {
       title: "Crypto",
       Icon: Crypto,
       cantidad: "€1,520",
+      modal: ""
     },
     
     {
       title: "Exchange",
       Icon: Exchange,
       cantidad: "€1,520",
+      modal: ""
     },
     
     {
       title: "Hosting",
       Icon: Hosting,
       cantidad: "€1,520",
+      modal: ""
     },
     
     {
       title: "Webs",
       Icon: Webs,
       cantidad: "€1,520",
+      modal: ""
     },
     
     {
       title: "Acuerdos Privados",
       Icon: Acuerdo,
       cantidad: "€1,520",
+      modal: ""
     },
     
     {
       title: "Empresas y sociedades",
       Icon: Empr,
       cantidad: "€1,520",
+      modal: ""
     },
     
     {
       title: "Afiliados",
       Icon: Affi,
       cantidad: "€1,520",
+      modal: ""
     },
     
     {
       title: "Deudas con terceros",
       Icon: Deudas,
       cantidad: "€1,520",
+      modal: ""
     },
     
     {
       title: "Dominios",
       Icon: Domnios,
       cantidad: "€1,520",
+      modal: ""
     },
     
     {
       title: "Fondos Indexados",
       Icon: Fondos,
       cantidad: "€1,520",
+      modal: ""
     },
     
     {
       title: "Clientes (Trabajos Pendiente)",
       Icon: Cliente,
       cantidad: "€1,520",
+      modal: ""
     },
     
     {
       title: "Redes Sociales",
       Icon: Redes,
       cantidad: "€1,520",
+      modal: ""
     },
     
     {
       title: "Gestores de Contraseña",
       Icon: Password,
       cantidad: "€1,520",
+      modal: ""
     },
     
     {
       title: "Aplicaciones Lifetime",
       Icon: App,
       cantidad: "€1,520",
+      modal: ""
     },
     
     {
       title: "Documentos Importantes",
       Icon: Docum,
       cantidad: "€1,520",
+      modal: ""
     },
     
     {
       title: "Inmuebles",
       Icon: inmueble,
       cantidad: "€1,520",
+      modal: ""
     },
   ]
 }

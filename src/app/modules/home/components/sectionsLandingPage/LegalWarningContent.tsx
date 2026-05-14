@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 
-export const LegalWarningContent = () => {
+export const  LegalWarningContent = () => {
   
   const {t} = useTranslation("LegalWarningContent")
   const angel = <span className= "font-bold"> Ángel Seisdedos Gavira</span>,
@@ -52,16 +52,16 @@ export const LegalWarningContent = () => {
             {t("section2.Paragraph3/1")} {usuario}{t("section2.Paragraph3/2")} {pagina}{t("section2.Paragraph3/3")} {pagina}{t("section2.Paragraph3/4")} {usuario}{t("section2.Paragraph3/5")} {angel}{t("section2.Paragraph3/6")} {usuario}{t("section2.Paragraph3/7")}
             </p>
             
-            <li className="text-main font-medium text-lg mb-2 flex items-center justify-start mt-8">
+            <li className="ml-7 text-main font-medium text-lg mb-2 flex items-center justify-start mt-8">
               <p>
-                <span className="h-3 w-3 bg-home block mr-2 absolute -left-4" />
-                {t("section2.list1/1")}{angel}{t("section2.list1/2")}
+                <span className="h-3 w-3 bg-home block mr-2 absolute left-4" />
+                {t("section2.list1/1")}{angel} que lo ques{t("section2.list1/2")}
               </p>
             </li>
 
-            <li className="text-main font-medium text-lg mb-2 flex items-center justify-start mt-8">
+            <li className="ml-7 text-main font-medium text-lg mb-2 flex items-center justify-start mt-8">
               <p>
-                <span className="h-3 w-3 bg-home block mr-2 absolute -left-4" />
+                <span className="h-3 w-3 bg-home block mr-2 absolute left-4" />
                 {t("section2.list2/1")}{angel}{t("section2.list2/2")}
               </p> 
             </li>

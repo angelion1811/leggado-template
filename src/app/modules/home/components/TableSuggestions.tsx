@@ -20,18 +20,18 @@ export const TableSuggestions = ({cant, search}: prop ) => {
 
   return (
     
-    <section className="m-0 px-3 h-full">
+    <section className="m-0 px-3">
         
-        <div className="relative h-[90%]">
-          <div className="max-h-[310px] overflow-auto">
-            <table className="mt-8 w-[40rem] md:w-full h-auto table-fixed ">
+        <div className="">
+          <div className="max-h-[500px] md:max-h-[330px] overflow-auto">
+            <table className="mt-5 w-full">
               
               <thead>
                 <tr>
-                  <th className="text-xs w-[10%] lg:text-lg font-bold text-main ">ID</th>
+                  <th className="un_one text-xs w-[10%] lg:text-lg font-bold text-main ">ID</th>
                   <th className="text-xs w-[15%] lg:text-lg font-bold text-main">Usuarios</th>
-                  <th className="text-xs w-[10%] lg:text-lg font-bold text-main">Fecha</th>
-                  <th className="text-xs w-[10%] lg:text-lg font-bold text-main">Hora</th>
+                  <th className="un_one text-xs w-[10%] lg:text-lg font-bold text-main">Fecha</th>
+                  <th className="un_one text-xs w-[10%] lg:text-lg font-bold text-main">Hora</th>
                   <th className="text-xs w-[55%] lg:text-lg font-bold text-main">Sugerencias</th>
               
                 </tr>
@@ -48,7 +48,7 @@ export const TableSuggestions = ({cant, search}: prop ) => {
             </table>
           </div>
 
-          <nav className="box-container w-full h-[5%]  absolute bottom-0 flex justify-between text-main">
+          <nav className="box-container w-[95%] h-[5%]  absolute bottom-10 flex justify-between text-main">
             <h1>Mostrando {firstIndex+1}-{lastIndex > InfoSuggestions.length ? `${InfoSuggestions.length}` : `${lastIndex}`} de {InfoSuggestions.length}</h1>
             
             

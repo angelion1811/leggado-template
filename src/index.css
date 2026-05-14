@@ -4,7 +4,7 @@
 
 @layer components {
   .row {
-    @apply flex flex-wrap -mx-4;
+    @apply flex flex-wrap;
   }
 
   .col {
@@ -121,5 +121,4 @@
   background: #454545 !important;
   outline: 0;
 }
-
 

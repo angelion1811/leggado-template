@@ -1,6 +1,12 @@
+/* eslint-disable @typescript-eslint/no-explicit-any */
 
 import { ContentTableEmail } from "./ContentTableEmail";
-export const TableEmail = () => {
+
+interface Props {
+  edit: any; 
+}
+
+export const TableEmail = ({ edit }:Props) => {
 
   return (
     
@@ -11,10 +17,10 @@ export const TableEmail = () => {
             
             <thead>
               <tr>
-                <th className="text-xs  lg:text-base font-bold text-main ">Correo</th>
-                <th className="text-xs  lg:text-base font-bold text-main">Ubicacion de la contraseña</th>
-                <th className="text-xs  lg:text-base font-bold text-main">Beneficiario</th>
-                <th className="text-xs  lg:text-base font-bold text-main">Valor</th>
+                <th className="text-xs lg:text-base font-bold text-main ">Correo</th>
+                <th className="un_one text-xs lg:text-base font-bold text-main">Ubicacion de la contraseña</th>
+                <th className="un_last text-xs lg:text-base font-bold text-main">Beneficiario</th>
+                <th className="un_first text-xs lg:text-base font-bold text-main">Valor</th>
             
               </tr>
             </thead>
@@ -22,17 +28,10 @@ export const TableEmail = () => {
             <tbody className="container mx-auto border-t overflow-auto">
 
             
-                <ContentTableEmail correo="jperez25@gmail.com" ubi="libreta tapa negra" benef="María Vívas" val={25150} />
+                <ContentTableEmail correo="jperez25@gmail.com" ubi="libreta tapa negra" benef="María Vívas" val={25150} edit= {edit}/>
             </tbody>
 
           </table>
-
-          <div className="absolute inset-x-0 bottom-0 w-full h-24">
-            
-            <button className="box-border h-14 w-14 absolute inset-y-5 right-20 rounded-full bg-main text-white text-xl"
-            >+</button>
-
-          </div>
 
         </div>
 

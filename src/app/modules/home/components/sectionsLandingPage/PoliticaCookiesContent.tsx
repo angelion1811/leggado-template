@@ -10,7 +10,7 @@ export const PoliticaCookiesContent = () => {
   const {t} = useTranslation("PoliticaCookies")
   
   return (
-    <section className="pb-14 pt-6 block bg-white">
+    <section className="pb-14 pt-6 block bg-[white]">
       <div className="container mx-auto px-[5px]">
         <div className="row">
           <div className="col md:col-12">
@@ -109,7 +109,7 @@ export const PoliticaCookiesContent = () => {
             
             {
             InfoTable.map(elem => (
-              <Table title = {elem.title} subtitle={elem.subtitle} description= {elem.description} link = {elem.link} details = {elem.details} table = {elem.table}/>
+              <Table title = {elem.title} description= {elem.description} link = {elem.link} link2 = {elem.link2}  details1 = {elem.details1} details2 = {elem.details2} details3 = {elem.details3}  table = {elem.table}/>
             ))
           }
 
@@ -160,28 +160,28 @@ export const PoliticaCookiesContent = () => {
               {t("title9_Paragraph1")}
             </p>
 
-            <li className="text-main font-medium text-lg mb-2 flex items-center justify-start mt-8">
-              <span className="h-3 w-3 bg-home block mr-2 absolute -left-4" />
+            <li className="ml-7 text-main font-medium text-lg mb-2 flex items-center justify-start mt-8">
+              <span className="h-3 w-3 bg-home block mr-2 absolute left-4" />
               {t("section9.li1")}
             </li>
-            <li className="text-main font-medium text-lg mb-2 flex items-center justify-start mt-8">
-              <span className="h-3 w-3 bg-home block mr-2 absolute -left-4" />
+            <li className="ml-7 text-main font-medium text-lg mb-2 flex items-center justify-start mt-8">
+              <span className="h-3 w-3 bg-home block mr-2 absolute left-4" />
               {t("section9.li2")}
             </li>
-            <li className="text-main font-medium text-lg mb-2 flex items-center justify-start mt-8">
-              <span className="h-3 w-3 bg-home block mr-2 absolute -left-4" />
+            <li className="ml-7 text-main font-medium text-lg mb-2 flex items-center justify-start mt-8">
+              <span className="h-3 w-3 bg-home block mr-2 absolute left-4" />
               {t("section9.li3")}
             </li>
-            <li className="text-main font-medium text-lg mb-2 flex items-center justify-start mt-8">
-              <span className="h-3 w-3 bg-home block mr-2 absolute -left-4" />
+            <li className="ml-7 text-main font-medium text-lg mb-2 flex items-center justify-start mt-8">
+              <span className="h-3 w-3 bg-home block mr-2 absolute left-4" />
               {t("section9.li4")}
             </li>
-            <li className="text-main font-medium text-lg mb-2 flex items-center justify-start mt-8">
-              <span className="h-3 w-3 bg-home block mr-2 absolute -left-4" />
+            <li className="ml-7 text-main font-medium text-lg mb-2 flex items-center justify-start mt-8">
+              <span className="h-3 w-3 bg-home block mr-2 absolute left-4" />
               {t("section9.li5")}
             </li>
-            <li className="text-main font-medium text-lg mb-2 flex items-center justify-start mt-8">
-              <span className="h-3 w-3 bg-home block mr-2 absolute -left-4" />
+            <li className="ml-7 text-main font-medium text-lg mb-2 flex items-center justify-start mt-8">
+              <span className="h-3 w-3 bg-home block mr-2 absolute left-4" />
               {t("section9.li6")}
             </li>
 

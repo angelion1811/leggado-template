@@ -12,7 +12,7 @@ export const ModalTutoStep4 = ({link, close, }:Props) => {
   return (
     
     <div className="box-content relative mx-auto w-[100%] min-h-[50rem]">
-      <div className="box-container fixed left-[1rem] md:left-[35rem] top-[25rem]  md:top-[21rem] w-[18rem] md:w-[25%] h-[10rem] md:h-[12rem] bg-white rounded-[2rem]">
+      <div className="box-container fixed left-[5rem] md:left-[35rem] top-[29rem]  md:top-[21rem] w-[18rem] md:w-[25%] h-[10rem] md:h-[12rem] bg-white rounded-[2rem]">
         <div className="row justify-center">
           <div className="col-11">
             <p className="py-[1.5rem] text-main font-bold text-[1rem] pl-[1.1rem]">
@@ -21,13 +21,13 @@ export const ModalTutoStep4 = ({link, close, }:Props) => {
             
             <hr className="bg-main ml-[1.1rem] md:ml-[1.1rem] h-[0.13rem] w-[85%] md:w-[90%] "/>
             
-            <div className="row mt-[1.3rem] md:mt-[2rem] justify-center gap-2 lg:gap-0 lg:justify-around">
+            <div className="row mt-[1.3rem] md:mt-[2rem] justify-center gap-8 lg:gap-0 lg:justify-around">
               
               <div className="col-2 ">
                 <p className="text-[1rem]">3/5</p>
               </div>
 
-              <div className="row justify-start  lg:gap-9">
+              <div className="row justify-start gap-3 lg:gap-9">
                 <div className="col-4 md:col-2 flex justify-center">
                   <Link className="text-center"
                   to={close}>
@@ -50,7 +50,7 @@ export const ModalTutoStep4 = ({link, close, }:Props) => {
         </div>
       </div>
 
-      <div className="box-container fixed top-[14rem] md:top-[10rem] lg:top-[8rem] left-[5rem] md:left-[20rem] lg:left-[22rem] xl:left-[21rem] w-[50%] md:w-[18%] lg:w-[15%] xl:w-[20%] h-[10.5rem] md:h-[12rem] rounded-[1.5rem] bg-[rgb(245,241,29,0.3)] overflow-hidden">
+      <div className="box-container fixed top-[14rem] md:top-[10rem] lg:top-[8rem] left-[4.5rem] md:left-[19rem] lg:left-[18rem] xl:left-[20rem] w-[65%] md:w-[20%] lg:w-[20%] xl:w-[22%] h-[10.5rem] md:h-[12rem] rounded-[1.5rem] bg-[rgb(245,241,29,0.3)] overflow-hidden">
         <img src={bien} alt="" className="w-[100%] h-[100%]"/>
       </div>
     </div>

@@ -10,17 +10,17 @@ export const EditProfile = ({ close }:Props) => {
   const Icon = edit
   
   return (
-    <div className="mx-auto mt-[10%] md:mt-[3%] max-w-[70%] md:max-w-[27rem] h-[30rem] md:h-[32rem]">
-      <div className="m-auto w-full h-full bg-white rounded-xl">
+    <div className="w-[100%] h-[100] flex justify-center">
+      <div className="w-[80%] md:w-[28%] bg-white rounded-[2rem]">
         
         <div className="flex">
-          <h1 className="w-[90%] pl-3 text-main text-xl font-bold">Ajustes</h1>
+          <h1 className="w-[90%] pl-8 text-main text-xl font-bold">Ajustes</h1>
           <button onClick={() => close()} className="w-[10%] text-main text-xl">x</button>
         </div>
         
         <form className="h-full" >
           
-          <div className=" h-22 md:flex justify-center">
+          <div className="mb-4 md:mb-0 h-22 md:flex justify-center">
             <div className=" flex justify-center">
             <Icon2 className=" w-10 md:w-12"/>
             </div>
@@ -32,7 +32,7 @@ export const EditProfile = ({ close }:Props) => {
               </div>
           </div>
 
-          <div className=" px-2 md:pl-[30%] md:mt-1 h-[78%] md:h-[85%] flex flex-col overflow-y-scroll">
+          <div className=" px-2 md:pl-[30%] md:mt-1 h-[78%] md:h-[85%] flex flex-col ">
             <label htmlFor="DNI" className="text-base text-main font-bold">Documento de indentificacion</label>
             <input type="text" name="DNI" className="w-[65%] md:w-[40%] outline-none border-2"/>
 
@@ -76,6 +76,8 @@ export const EditProfile = ({ close }:Props) => {
               <option value="si">si</option>
               <option value="no">no</option>
             </select>
+
+            <input className="ml-[38%] md:ml-36 mt-5 mb-5 md:mt-1 bg-main py-1 rounded-md text-white w-[25%]" type="submit" value="Guardar" />
           </div>
           
         </form>

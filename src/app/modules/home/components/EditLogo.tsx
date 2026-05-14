@@ -7,12 +7,11 @@ interface Props {
 export const EditLogo = ({ close }:Props) => {
 
   return (
-    <div className="box-content mx-auto md:ml-[21%]  w-[77%] h-[37rem]">
-      <div className="box-container relative mx-auto top-[15%] w-[100%] md:w-[90%] h-[74%] bg-white rounded-xl ">
+    <div className="w-[20rem] md:w-[30rem] h-[65%] md:h-[50%] bg-white rounded-[2rem]">
 
           <div className="row m-0 p-0">
-            <h1 className="col-11 text-main text-center text-xl md:text-[2rem] font-bold">Cambiar Logo</h1>
-            <button onClick={() => close()} className="col-1 text-main text-xl">x</button>
+            <h1 className="col-10 pl-16 text-main text-center text-xl md:text-[2rem] font-bold">Cambiar Logo</h1>
+            <button onClick={() => close()} className="col-2 text-main text-xl">x</button>
           </div>
 
           <div className="row m-0 p-0 h-full">
@@ -23,12 +22,12 @@ export const EditLogo = ({ close }:Props) => {
                 <div className="row m-0 p-0 h-full items-center">
                     <div className="col-12 md:col-12 h-[70%] md:h-[50%] m-0 p-0">
                       
-                      <div className="row m-0 p-0 h-[20%] md:h-[10%] justify-center">
+                      <div className="row m-0 p-0 h-[20%] md:h-[10%] mb-1 justify-center">
                         <div className="col-10 m-0 p-0">
-                          <h1 className="text-gray-500 text-[0.8rem]">Vista previa:</h1>
+                          <h1 className="text-gray-500 text-[0.8rem] ">Vista previa:</h1>
                         </div>
                       </div>
-                      <div className="row m-0 p-0 h-[100%] h-[90%] justify-center">
+                      <div className="row m-0 p-0 h-[100%] h-[90%] justify-center mt">
                         <div className="col-10 m-0 p-0 bg-gray-600 border-2 border-solid border-main">
 
                         </div>
@@ -73,7 +72,7 @@ export const EditLogo = ({ close }:Props) => {
 
 
       </div>
-    </div>
+    
   );
 };	
 

@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-explicit-any */
 
 interface Props {
   title: string;
@@ -43,8 +44,7 @@ export const StartCards = ({ title, cantidad, Icon, text, porcentaje, signo}: Pr
                 <div className="col-6 md:col-9 m-0 p-0 mb-2 md:mb-7">
                   <h1 className={` ${text} font-bold text-[7vw] md:text-[2vw]`}>{cantidad}</h1>
                   <div className="flex flex-wrap">
-                  <h2 className={`${tex} font-bold text-[5vw] md:text-[1vw]`}>{porcentaje}%</h2>
-                  <h2 className="text-gray-500 font-light text-[5vw] md:text-[1vw]">{opt}</h2>
+                  <h2 className={`${tex} font-bold text-[5vw] md:text-[1vw]`}>{porcentaje}% <span className="text-gray-500 font-light">{opt}</span></h2>
                 </div>
                 </div>
               </div>

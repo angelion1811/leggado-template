@@ -5,10 +5,10 @@ export const PrivacityContent = () => {
   const {t} = useTranslation("Privacity")
   
   return (
-    <section className="pb-14 pt-6 block bg-white">
+    <section className="pb-14 pt-6 pl-5 block">
       <div className="container mx-auto px-[5px]">
         <div className="row">
-          <div className="col md:col-12">
+          <div className="col md:col-12 ">
             <h2 className="text-3xl font-bold transition-all duration-300 text-main pt-16 pb-8">
               {t('title1')}
             </h2>

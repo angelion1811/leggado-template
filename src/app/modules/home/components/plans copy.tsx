@@ -16,7 +16,7 @@ export const Plans = () => {
             </ModalUsers>
 
     <div className="row m-1 p-0 h-[97%] bg-[red]">
-        <div className="col-12 ">
+        <div className="col-12">
 
           <div className="row m-5 p-0 h-[1400px] md:h-[93%] bg-[white] rounded-[3rem] shadow-[0_5px_30px_rgb(0,0,0,0.5)]">
             <div className="col-12 ">

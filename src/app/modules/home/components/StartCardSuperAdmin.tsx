@@ -36,7 +36,7 @@ export const StartCardSuperAdmin = ({ title, cantidad, Icon, text, porcentaje, s
                 <div className="col-3 m-0 p-0 ">
                   <div className="relative w-full h-[100%] flex justify-center items-center overflow-hidden">
                 
-                    <Icon className="absolute w-[60%] top-1 md:top-0"/>
+                    <Icon className="absolute w-[50%] top-1 md:top-0"/>
                   
 
                   </div>

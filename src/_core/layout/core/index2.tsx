@@ -6,7 +6,7 @@ import { NavbarAdmin } from "./NavbarAdmin";
 import { TopNavbarAdmin } from "./TopNavbarAdmin";
 import { HeaderMobileAdmin } from "./HeaderMobileAdmin";
 
-export const LayoutAdmin = ({ children }: Props) => {
+export const   LayoutAdmin = ({ children }: Props) => {
   useEffect(() => {
     const html = document.querySelector("html");
     html?.classList.add("main");
@@ -17,17 +17,15 @@ export const LayoutAdmin = ({ children }: Props) => {
   }, []);
 
   return (
-    <div className="app2">
-
+    <div className="app2 bg-white">
       <HeaderMobileAdmin />
       <TopNavbarAdmin />
-        
-        <div className="bg-white m-0 flex min-h-[93vh] ">
+      <div className="bg-white m-0 flex min-h-[100vh] md:min-h-[90vh] ">
           <NavbarAdmin />
           <ContentUsers2>
-           {children}
+            {children}
           </ContentUsers2>
           </div>
-    </div>
+      </div>
   );
 };

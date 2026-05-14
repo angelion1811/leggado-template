@@ -5,7 +5,6 @@ import { Link } from "react-router-dom"
 import { ModalUsers } from "../../../app/modules/home/components/modalUsers"
 import { EditProfile } from "../../../app/modules/home/components/modalEditProfile"
 import { ReactComponent as User} from "../../../assets/media/svg/users.svg"
-import { ReactComponent as Help} from "../../../assets/media/svg/help.svg"
 import { ReactComponent as Off} from "../../../assets/media/svg/off.svg"
 
 export const TopBarProfileDashboard = () => {
@@ -47,16 +46,8 @@ export const TopBarProfileDashboard = () => {
                 </div>
                 Mi perfil
               </button>
-              <Link className="border-t border-[rgb(148,163,184,0.5)] flex py-3 transition duration-300 ease-in-out hover:bg-[rgb(191,219,254,0.5)] text-white" to="">
-                <div className="row w-[2.5rem] m-0 p-0 justify-center items-center">
-                  <div className="col-6 m-0 p-0">
-                    <Help className="w-[100%] h-[100%] stroke-white"/>
-                  </div>
-                </div>
 
-                ¿Necesitas ayuda?
-              </Link>
-              <Link className="border-t border-[rgb(148,163,184,0.5)] flex py-3 transition duration-300 ease-in-out hover:bg-[rgb(191,219,254,0.5)] text-white" to="">
+              <Link className="border-t border-[rgb(148,163,184,0.5)] flex py-3 transition duration-300 ease-in-out hover:bg-[rgb(191,219,254,0.5)] text-white" to="/login">
                 <div className="row w-[2.5rem] m-0 p-0 justify-center items-center">
                   <div className="col-6 m-0 p-0">
                     <Off className="w-[100%] h-[100%] fill-white"/>

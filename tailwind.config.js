@@ -27,7 +27,8 @@ export default {
         '11/12': '91.666667%'
       },
       backgroundImage: {
-        formContact: "url('/src/assets/media/images/bg-form-contact.jpg')"
+        formContact: "url('/src/assets/media/images/bg-form-contact.jpg')",
+        formRegister: "url('/src/assets/media/images/bg-form-register.jpg')",
       }
 
     },

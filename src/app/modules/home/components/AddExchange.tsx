@@ -1,0 +1,62 @@
+/* eslint-disable @typescript-eslint/no-explicit-any */
+
+interface Props {
+  closeAgg: any;
+}
+export const AddExchange= ({ closeAgg }:Props) => {
+  
+  return (
+    <div className="box-content mx-auto md:ml-[21%]  w-[77%] h-[37rem]">
+      <div className="box-container relative mx-auto top-[15%] w-[100%] md:w-[40%] h-[65%] bg-white rounded-[2rem]">
+        
+        <div className="flex w-full">
+          <h1 className="w-[85%] pl-[38%] md:pl-[42%] text-main text-xl font-bold">Añadir</h1>
+          <button onClick={() => closeAgg()} className="w-[15%] text-main text-xl">x</button>
+        </div>
+        
+        <form className="ml-10 grid gap-1]">
+          <label htmlFor="platf" className="mt-2 font-bold text-main text-xl">Plataforma</label>          
+          <input type="text" id="platf" className="shadow-xl border border-gray-400 rounded-md w-[60%]  outline-none"/>
+
+          <label htmlFor="dato" className="mt-2 font-bold text-main text-xl">	Datos de acceso (email de registro)</label> 
+          <input type="text" id="dato" className="shadow-xl border border-gray-400 rounded-md w-[60%] appearance-none outline-none"/>
+
+          <label htmlFor="ubic" className="mt-2 font-bold text-main text-xl">Ubicación de la contraseña</label> 
+          <input type="text" id="ubic" className="shadow-xl border border-gray-400 rounded-md w-[60%] appearance-none outline-none"/>
+
+          <label htmlFor="valor" className="mt-2 font-bold text-main text-xl">Valor</label> 
+          <input type="number" pattern="[0-9]" id="valor" className="shadow-xl border border-gray-400 rounded-md w-[60%] appearance-none outline-none"/>
+
+          <label htmlFor="benef" className="mt-2 font-bold text-main text-xl">beneficiario</label>
+          <select id="benef" className="py-0.5 shadow-xl border border-gray-400 rounded-md w-[60%] outline-none">
+            <option>No especificado</option>
+          </select>
+
+          <div className="relative top-7 left-[35%] md:left-[32%] text-center w-[30%] md:w-[25%] h-[100%] bg-main rounded-md">
+            <input className="text-white cursor-pointer" type="submit" value="Agregar" />
+          </div>
+        </form>
+      </div>
+    </div>
+  );
+};
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

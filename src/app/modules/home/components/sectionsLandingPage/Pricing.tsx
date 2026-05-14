@@ -11,7 +11,7 @@ export const SectionPricing = () => {
 
 
   return (
-    <section className="py-28 block bg-white">
+    <section id="plans" className="py-28 block bg-white">
       <div className="container mx-auto px-[15px]">
         <div className="row justify-center">
           <div className="col lg:col-10">

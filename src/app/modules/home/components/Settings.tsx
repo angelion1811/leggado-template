@@ -9,6 +9,7 @@ import { EditFavicon } from "./EditFavicon";
 import { EditLogo } from "./EditLogo"
 import { EditPaymentMethod } from "./EditPaymentMethod"
 import { EditColor } from "./EditColor"
+import { Link } from "react-router-dom"
 
 
 export const Settings = () => {
@@ -25,7 +26,7 @@ export const Settings = () => {
     function closeModal() {setOpen(false)}
 
     const [isOpen2, setOpen2] = useState(false);
-    //function openModal2() {setOpen2(true)}
+    function openModal2() {setOpen2(true)}
     function closeModal2() {setOpen2(false)}
 
     const [isOpen3, setOpen3] = useState(false);
@@ -50,8 +51,8 @@ export const Settings = () => {
                 <EditColor close={closeModal4}/>
             </ModalUsers>
             
-            <div className="row m-5 p-0 h-full md:h-[80%]  jutify-center">
-                <div className="col-12 bg-white shadow-[0_0_20px_rgba(0,0,0,0.2)]  rounded-3xl ">
+            <div className="row m-5 p-0 h-full md:h-[90%]  jutify-center">
+                <div className="col-12 bg-white shadow-[0_0_20px_rgba(0,0,0,0.2)]  rounded-[2rem] ">
                     <div className="-mb-5 ">
                         <div className="p-1 pl-10">
                             <h1 className="text-2xl xl:text-2xl font-bold font-sans text-main">Ajustes</h1>
@@ -61,22 +62,23 @@ export const Settings = () => {
                     <div className="row m-0 pt-5 min-h-[px] h-full md:h-[90%] justify-center ">
                         
                         <div className="col-10 md:col-3 mx-[1%]">
-                            
-                            <button className="mt-3  box-container w-[100%] h-[80%] md:h-[80%] relative bg-white rounded-[2.5rem] shadow-[0_0_20px_rgba(0,0,0,0.5)] active:bg-blue-300"
-                            onClick={()=>open(`${urlSetting}/plans`)}>
+                            <Link to = {`${urlSetting}/plans`}>
+                                <div className="mt-3  box-container w-[100%] h-[80%] md:h-[80%] relative bg-white rounded-[2.5rem] shadow-[0_0_20px_rgba(0,0,0,0.5)] active:bg-blue-300">
+
                                 <div className="row m-0 h-[20%] p-0 justify-center items-center">
                                     <div className="col-10 h-[90%] m-0 p-0">
-                                        <h1 className="text-[4vw] md:text-[1.8vw] font-bold font-sans text-main">Modificar Planes</h1>
+                                        <h1 className="text-[4vw] md:text-[1.8vw] text-center font-bold font-sans text-main">Modificar Planes</h1>
                                     </div>
                                 </div>
 
                                 <div className="row m-0 h-[80%] p-0 justify-center items-center">
-                                    <div className="col-6 h-[35%] m-0 p-0">
+                                    <div className="col-6 h-[60%] m-0 p-0">
                                         <Icon1 className="w-[100%] h-[100%] "/>
                                     </div>
                                 </div>
                             
-                            </button>
+                                </div>
+                            </Link>
                         </div>
                     
                         <div className="col-10 md:col-3 mx-[1%]">
@@ -90,7 +92,7 @@ export const Settings = () => {
                                     </div>
 
                                     <div className="row m-0 h-[80%] p-0 justify-center items-center">
-                                        <div className="col-6 h-[35%] m-0 p-0">
+                                        <div className="col-6 h-[60%] m-0 p-0">
                                             <Icon2 className="w-[100%] h-[100%]"/>
                                         </div>
                                     </div>
@@ -100,7 +102,7 @@ export const Settings = () => {
                         <div className="col-10 md:col-3 mx-[1%]">
                             
                         <button className="mt-3  box-container w-[100%] h-[80%] md:h-[80%] relative bg-white rounded-[2.5rem] shadow-[0_0_20px_rgba(0,0,0,0.5)] active:bg-blue-300"
-                                onClick={()=>openModal4()}>
+                                onClick={()=>openModal2()}>
                                     <div className="row m-0 h-[20%] p-0 justify-center items-center">
                                         <div className="col-10 h-[90%] m-0 p-0">
                                             <h1 className="text-[4vw] md:text-[1.8vw] font-bold font-sans text-main">Cambiar Logo</h1>
@@ -108,7 +110,7 @@ export const Settings = () => {
                                     </div>
 
                                     <div className="row m-0 h-[80%] p-0 justify-center items-center">
-                                        <div className="col-7 h-[65%] m-0 p-0 flex justify-center">
+                                        <div className="col-7 h-[95%] m-0 p-0 flex justify-center">
                                             <Icon3 className="w-[100%] h-[78%]"/>
                                         </div>
                                     </div>
@@ -126,7 +128,7 @@ export const Settings = () => {
                                     </div>
 
                                     <div className="row m-0 h-[80%] p-0 justify-center items-center">
-                                        <div className="col-6 h-[35%] m-0 p-0">
+                                        <div className="col-6 h-[60%] m-0 p-0">
                                             <Icon4 className="w-[100%] h-[100%] "/>
                                         </div>
                                     </div>
@@ -139,12 +141,12 @@ export const Settings = () => {
                                 onClick={()=>openModal3()}>
                                     <div className="row m-0 h-[20%] p-0 justify-center items-center">
                                         <div className="col-10 h-[90%] m-0 p-0">
-                                            <h1 className="text-[4vw] md:text-[1.8vw] font-bold font-sans text-main">Cambiar favicon</h1>
+                                            <h1 className="text-[4vw] md:text-[1.6vw] font-bold font-sans text-main">Cambiar Metodo de Pago</h1>
                                         </div>
                                     </div>
 
                                     <div className="row m-0 h-[80%] p-0 justify-center items-center">
-                                        <div className="col-10 h-[38%] md:col-6 md:h-[35%] m-0 p-0">
+                                        <div className="col-10 h-[38%] md:col-6 md:h-[60%] m-0 p-0">
                                             <Icon5 className="w-[100%] h-[100%] "/>
                                         </div>
                                     </div>
@@ -173,7 +175,7 @@ export const Settings = () => {
                                     </div>
 
                                     <div className="row m-0 h-[80%] p-0 justify-center items-center">
-                                        <div className="col-6 h-[35%] m-0 p-0">
+                                        <div className="col-6 h-[60%] m-0 p-0">
                                             <Icon4 className="w-[100%] h-[100%] "/>
                                         </div>
                                     </div>

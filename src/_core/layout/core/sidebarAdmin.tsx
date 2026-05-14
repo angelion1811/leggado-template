@@ -5,10 +5,12 @@ import { MenuNavbarAdmin } from "../components/MenuNavbarAdmin";
 import { AjustesAdmin } from "../components/AjustesAdmin";
 
 export const SidebarAdmin = () => {
+  
   return (
     <>
       <ul className="pt-5">
         {sidebarDataAdmin.map((elem) => (
+          
           <MenuNavbarAdmin key={elem.id} item={elem}/>
         ))}
 
@@ -16,8 +18,8 @@ export const SidebarAdmin = () => {
       </ul>
       
       
-      <div className="absolute bottom-0">
-        <Link to="/salir" className="side-menu text-xl tooltipstered ">
+      <div className="absolute bottom-10 left-5">
+        <Link to="/login" className="side-menu text-xl tooltipstered ">
           <div className="side-menu__icon text-main">
             <ImExit stroke={"main"} />
           </div>

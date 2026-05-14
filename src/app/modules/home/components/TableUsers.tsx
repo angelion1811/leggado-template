@@ -23,27 +23,27 @@ export const TableUsers = ({cant, search, edit}: prop ) => {
 
   return (
     
-    <section className="m-0 px-3  h-full">
+    <section className="m-0 px-3">
         
-        <div className="relative h-[90%] ">
-          <div className="max-h-[310px] overflow-auto">
-            <table className="mt-8 md:w-full h-auto table-fixed">
+        <div className="">
+        <div className="max-h-[500px] md:max-h-[330px] overflow-auto">
+            <table className="mt-5 w-full">
               
               <thead>
-                <tr>
-                  <th className="px-2 text-xs w-[5%] lg:text-lg font-bold text-main ">ID</th>
+                <tr className="" >
+                  <th className="un_one px-2 text-xs w-[5%] lg:text-lg font-bold text-main ">ID</th>
                   <th className="px-2 text-xs w-[15%] lg:text-lg font-bold text-main">Nombre</th>
-                  <th className="px-2 text-xs w-[10%] lg:text-lg font-bold text-main">Registros</th>
-                  <th className="px-2 text-xs lg:text-lg font-bold text-main">Correo electronico</th>
-                  <th className="px-2 text-xs w-[10%] lg:text-lg font-bold text-main">Suscripción</th>
-                  <th className="px-2 text-xs w-[10%]  lg:text-lg font-bold text-main">Afiliado</th>
+                  <th className="un_one px-2 text-xs w-[10%] lg:text-lg font-bold text-main">Registros</th>
+                  <th className="un_one px-2 text-xs lg:text-lg font-bold text-main">Correo electronico</th>
+                  <th className="px-2 text-xs w-[15%] lg:text-lg font-bold text-main">Suscripción</th>
+                  <th className="un_first px-2 text-xs w-[10%]  lg:text-lg font-bold text-main">Afiliado</th>
                   <th className="px-2 text-xs w-[10%]  lg:text-lg font-bold text-main">Fe de vida</th>
                   <th className="px-2 text-xs w-[10%]  lg:text-lg font-bold text-main">Opciones</th>
               
                 </tr>
               </thead>
 
-              <tbody className="container mx-auto border-t">
+              <tbody className=" container mx-auto border-t overflow-auto">
 
                 {records.filter(info=> info.Name.toLocaleLowerCase().includes(search)).map( elem => (
                   <ContentTableUsers ID={elem.ID} Name={elem.Name} Register={elem.Register} Email={elem.Email} Subscription={elem.Subscription} Affiliate={elem.affiliate} Faith_of_life={elem.faith_of_life} edit={edit} />
@@ -54,7 +54,7 @@ export const TableUsers = ({cant, search, edit}: prop ) => {
             </table>
           </div>
 
-          <nav className="box-container w-full h-[5%]  absolute bottom-10 flex justify-between text-main">
+          <nav className="box-container w-[95%] h-[5%]  absolute bottom-10 flex justify-between text-main">
             <h1>Mostrando {firstIndex+1}-{lastIndex > InfoUsers.length ? `${InfoUsers.length}` : `${lastIndex}`} de {InfoUsers.length}</h1>
             
             

@@ -13,11 +13,11 @@ export const ContentTableSuggestions = ({ID, Name, Date, Hours, Suggestions} : p
   return (
     
     <tr className="border-t border-main">
-      <td className="px-2 h-[5] text-xs lg:text-sm text-center">{ID}</td>
-      <td className="px-2 h-[5] text-xs lg:text-sm text-center">{Name}</td>
-      <td className="px-2 h-[5] text-xs lg:text-sm text-center">{Date}</td>
-      <td className="px-2 h-[5] text-xs lg:text-sm text-center">{Hours}</td>
-      <td className="px-2 h-[5] text-xs lg:text-xs text-center line-clamp-2 overflow-y-scroll">{Suggestions}</td>
+      <td className="un_one px-2 h-[2.3rem] text-xs lg:text-sm text-center">{ID}</td>
+      <td className="px-2 h-[2.3rem] text-xs lg:text-sm text-center">{Name}</td>
+      <td className="un_one px-2 h-[2.3rem] text-xs lg:text-sm text-center">{Date}</td>
+      <td className="un_one px-2 h-[2.3rem] text-xs lg:text-sm text-center">{Hours}</td>
+      <td className="px-2 h-[2.3rem] text-xs lg:text-xs text-center line-clamp-2 overflow-y-scroll">{Suggestions}</td>
     </tr>
     
       

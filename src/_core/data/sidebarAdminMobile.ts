@@ -22,37 +22,37 @@ export const sidebarDataAdminMobile: SidebarOption[] = [
   {
     id: 10,
     title: "inicio",
-    url: "/dashboard/start",
+    url: "/dashboard/admin/start",
     Icon: MdDashboard,
   },
   {
     id: 20,
     title: "afiliados",
-    url: "/dashboard/affiliates",
+    url: "/dashboard/admin/affiliates",
     Icon: Afiliados,
   },
   {
     id: 30,
     title: "usuarios",
-    url: "/dashboard/users",
+    url: "/dashboard/admin/users",
     Icon: Usuarios,
   },
   {
     id: 40,
     title: "pagos",
-    url: "/dashboard/Payments",
+    url: "/dashboard/admin/Payments",
     Icon: Pagos,
   },
   {
     id: 50,
     title: "sugerencias",
-    url: "/dashboard/suggestions",
+    url: "/dashboard/admin/suggestions",
     Icon: Sugerencias,
   },
   {
     id: 60,
     title: "Ajustes",
-    url: "/dashboard/settings",
+    url: "/dashboard/admin/settings",
     Icon: Ajustes,
   },
 ];

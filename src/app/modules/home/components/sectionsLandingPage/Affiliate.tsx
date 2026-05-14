@@ -7,7 +7,7 @@ export const SectionAffiliate = () => {
   const {t} = useTranslation("Affiliate")
   
   return (
-    <section className="py-28 block bg-section">
+    <section id="affil" className="py-28 block bg-section">
       <div className="container mx-auto px-[15px]">
         <div className="row justify-center">
           <div className="col lg:col-12">

@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-explicit-any */
 /* eslint-disable @typescript-eslint/ban-types */
 import { InfoPayments } from "../../../data/InfoPayments";
 import { ContentTablePayments } from "./ContentTablePayments";
@@ -6,10 +7,10 @@ import { SetStateAction, useState } from "react"
 interface prop {
   cant: string;
   search: string;
-  edit: Function;
+  delete: any;
 }
 
-export const TablePayments = ({cant, search, edit}: prop ) => {
+export const TablePayments = ({cant, search }: prop ) => {
   
   const [CurrentPage, setCurrenPage] = useState(1)
   const recordsPerPage = parseInt(cant);
@@ -22,18 +23,18 @@ export const TablePayments = ({cant, search, edit}: prop ) => {
 
   return (
     
-    <section className="m-0 px-3 h-full">
+    <section className="m-0 px-3">
         
-        <div className="relative h-[90%] ">
-          <div className="max-h-[310px] overflow-auto">
-            <table className="mt-8 md:w-full h-auto table-fixed">
+        <div className="">
+          <div className="max-h-[500px] md:max-h-[330px] overflow-auto">
+            <table className="mt-5 w-full">
               
               <thead>
                 <tr>
-                  <th className="px-2 text-xs  lg:text-lg font-bold text-main ">ID</th>
+                  <th className="un_one px-2 text-xs  lg:text-lg font-bold text-main ">ID</th>
                   <th className="px-2 text-xs  lg:text-lg font-bold text-main">Usuarios</th>
-                  <th className="px-2 text-xs  lg:text-lg font-bold text-main">Fecha</th>
-                  <th className="px-2 text-xs  lg:text-lg font-bold text-main">Hora</th>
+                  <th className="un_one px-2 text-xs  lg:text-lg font-bold text-main">Fecha</th>
+                  <th className="un_one px-2 text-xs  lg:text-lg font-bold text-main">Hora</th>
                   <th className="px-2 text-xs  lg:text-lg font-bold text-main">Metodo</th>
                   <th className="px-2 text-xs  lg:text-lg font-bold text-main">Factura</th>
                   <th className="px-2 text-xs  lg:text-lg font-bold text-main">Opciones</th>
@@ -44,7 +45,7 @@ export const TablePayments = ({cant, search, edit}: prop ) => {
               <tbody className="container mx-auto border-t">
 
                 {records.filter(info=> info.Name.toLocaleLowerCase().includes(search)).map( elem => (
-                  <ContentTablePayments ID={elem.ID} Name={elem.Name} Date={elem.Date} Hours={elem.Hours} Method={elem.Method} invoice={elem.invoice} edit={edit} />
+                  <ContentTablePayments ID={elem.ID} Name={elem.Name} Date={elem.Date} Hours={elem.Hours} Method={elem.Method} invoice={elem.invoice} delete="" />
                 ))
                 }
               </tbody>
@@ -52,7 +53,7 @@ export const TablePayments = ({cant, search, edit}: prop ) => {
             </table>
           </div>
 
-          <nav className="box-container w-full h-[5%]  absolute bottom-10 flex justify-between text-main">
+          <nav className="box-container w-[95%] h-[5%]  absolute bottom-10 flex justify-between text-main">
             <h1>Mostrando {firstIndex+1}-{lastIndex > InfoPayments.length ? `${InfoPayments.length}` : `${lastIndex}`} de {InfoPayments.length}</h1>
             
             

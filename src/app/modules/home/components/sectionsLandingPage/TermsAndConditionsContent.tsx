@@ -32,21 +32,21 @@ export const TermsConditionsContent = () => {
             {t("section1.Paragraph1/1")}
             </p>
 
-            <li className="text-main font-medium text-lg mb-2 flex items-center justify-start mt-8">
-              <span className="h-3 w-3 bg-home block mr-2 absolute -left-4" />
+            <li className="ml-7 text-main font-medium text-lg mb-2 flex items-center justify-start mt-8">
+              <span className="h-3 w-3 bg-home block mr-2 absolute left-4" />
               {t("section1.li1")}
             </li>
-            <li className="text-main font-medium text-lg mb-2 flex items-center justify-start mt-8">
-              <span className="h-3 w-3 bg-home block mr-2 absolute -left-4" />
+            <li className="ml-7 text-main font-medium text-lg mb-2 flex items-center justify-start mt-8">
+              <span className="h-3 w-3 bg-home block mr-2 absolute left-4" />
               {t("section1.li2")}
             </li>
-            <li className="text-main font-medium text-lg mb-2 flex items-center justify-start mt-8">
-              <span className="h-3 w-3 bg-home block mr-2 absolute -left-4" />
+            <li className="ml-7 text-main font-medium text-lg mb-2 flex items-center justify-start mt-8">
+              <span className="h-3 w-3 bg-home block mr-2 absolute left-4" />
               {t("section1.li3")}
             </li>
-            <li className="text-main font-medium text-lg mb-2 flex items-center justify-start mt-8">
+            <li className="ml-7 text-main font-medium text-lg mb-2 flex items-center justify-start mt-8">
               <p>
-                <span className="h-3 w-3 bg-home block mr-2 absolute -left-4" />
+                <span className="h-3 w-3 bg-home block mr-2 absolute left-4" />
                 {t("section1.li4")} <Link to="angel@leggado.es"> angel@leggado.es</Link>
               </p>
             </li>
@@ -55,12 +55,12 @@ export const TermsConditionsContent = () => {
             {t("section1.Paragraph1/2")}
             </p>
             
-            <li className="text-main font-medium text-lg mb-2 flex items-center justify-start mt-8">
-              <span className="h-3 w-3 bg-home block mr-2 absolute -left-4" />
+            <li className="ml-7 text-main font-medium text-lg mb-2 flex items-center justify-start mt-8">
+              <span className="h-3 w-3 bg-home block mr-2 absolute left-4" />
               {t("section1.li5")}
             </li>
-            <li className="text-main font-medium text-lg mb-2 flex items-center justify-start mt-8">
-              <span className="h-3 w-3 bg-home block mr-2 absolute -left-4" />
+            <li className="ml-7 text-main font-medium text-lg mb-2 flex items-center justify-start mt-8">
+              <span className="h-3 w-3 bg-home block mr-2 absolute left-4" />
               {t("section1.li6")}
             </li>
 
@@ -410,16 +410,16 @@ export const TermsConditionsContent = () => {
               {t("section19.Paragraph19/1")}
             </p>
 
-            <li className="text-main font-medium text-lg mb-2 flex items-center justify-start mt-8">
-              <span className="h-3 w-3 bg-home block mr-2 absolute -left-4" />
+            <li className="ml-7 text-main font-medium text-lg mb-2 flex items-center justify-start mt-8">
+              <span className="h-3 w-3 bg-home block mr-2 absolute left-4" />
               {t("section19.li1")}
             </li>
-            <li className="text-main font-medium text-lg mb-2 flex items-center justify-start mt-8">
-              <span className="h-3 w-3 bg-home block mr-2 absolute -left-4" />
+            <li className="ml-7 text-main font-medium text-lg mb-2 flex items-center justify-start mt-8">
+              <span className="h-3 w-3 bg-home block mr-2 absolute left-4" />
               {t("section19.li2")}
             </li>
-            <li className="text-main font-medium text-lg mb-2 flex items-center justify-start mt-8">
-              <span className="h-3 w-3 bg-home block mr-2 absolute -left-4" />
+            <li className="ml-7 text-main font-medium text-lg mb-2 flex items-center justify-start mt-8">
+              <span className="h-3 w-3 bg-home block mr-2 absolute left-4" />
               {t("section19.li3")}
             </li>
 
