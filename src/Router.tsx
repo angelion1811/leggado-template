@@ -33,6 +33,7 @@ import { LoginEmail } from "./app/modules/home/pages/LoginEmail";
 import { BeneficiariesNew } from "./app/modules/home/components/Beneficiaries copy 2";
 import { LandingPageDespacho } from "./app/modules/home/pages/LandingPageDespacho";
 import { Dashboad_Scroll } from "./app/modules/home/components/Dashboard_Scroll";
+import RouteMapPage from "./app/modules/home/pages/RouteMapPage";
 
 const Router = () => {
   return (
@@ -41,6 +42,8 @@ const Router = () => {
     
       <Routes>
         <Route path="/" element={<LandingPage />} 
+        />
+        <Route path="/rutas" element={<RouteMapPage />}
         />
         <Route path="/despacho" element={<LandingPageDespacho />} 
         />
